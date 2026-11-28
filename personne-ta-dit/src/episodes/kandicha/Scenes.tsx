@@ -165,13 +165,14 @@ export const Accroche: React.FC = () => {
   return (
     <Scene id="accroche">
       {pieds ? (
-        <svg width={1080} height={1920} viewBox="0 0 1080 1920">
-          <FondEau id="acc" horizon={560} />
-          <ellipse cx={540} cy={1130} rx={330} ry={34} fill="#000" opacity={0.55} />
-          <g transform={`translate(0 ${interpolate(frame, [b[3], durationInFrames], [0, -70], SERRE)})`}>
-            <AichaFace x={540} y={1100} echelle={2.6} leve={0} yeux={0} />
-          </g>
-        </svg>
+        // La caméra descend le long de sa robe, jusqu'au sol : on ne voit pas encore ses pieds.
+        <AbsoluteFill style={{ translate: `0px ${-interpolate(frame, [b[3], durationInFrames], [120, 760], SERRE)}px` }}>
+          <svg width={1080} height={2700} viewBox="0 0 1080 2700" style={{ position: "absolute", top: 0 }}>
+            <FondEau id="acc" h={2700} horizon={1380} />
+            <ellipse cx={540} cy={1986} rx={260} ry={28} fill="#000" opacity={0.6} />
+            <AichaFace x={540} y={1960} echelle={1.5} leve={0.4} yeux={0} />
+          </svg>
+        </AbsoluteFill>
       ) : (
         <VuePromenade cx={interpolate(frame, [0, b[3]], [1250, 1600], SERRE)} zoom={interpolate(frame, [0, b[3]], [0.95, 1.7], SERRE)} sol={1210}>
           <AichaProfil x={1660} y={1420} echelle={1.16} />
@@ -190,7 +191,7 @@ export const Nom: React.FC = () => {
     <Scene id="nom">
       <AbsoluteFill style={{ scale: String(interpolate(frame, [0, 80], [1, 1.12], SERRE)), transformOrigin: "50% 45%" }}>
         <svg width={1080} height={1920} viewBox="0 0 1080 1920">
-          <FondEau id="nom" horizon={900} lune={[540, 470, 110]} />
+          <FondEau id="nom" horizon={900} lune={[850, 560, 70]} />
           <ellipse cx={540} cy={1500} rx={220} ry={24} fill="#000" opacity={0.55} />
           <AichaFace x={540} y={1470} echelle={1.02} leve={interpolate(frame, [b[1], b[1] + 26], [0, 0.6], SERRE)} yeux={0} />
         </svg>

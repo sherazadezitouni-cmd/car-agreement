@@ -71,7 +71,7 @@ export const Promenade: React.FC = () => {
       ))}
       <path d="M0 1470 H2200 M0 1680 H2200" stroke="#0c1330" strokeWidth={6} />
       <Lampadaire x={520} y={1330} />
-      <Lampadaire x={1640} y={1330} clignote />
+      <Lampadaire x={1850} y={1330} />
     </>
   );
 };
