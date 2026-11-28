@@ -1,4 +1,5 @@
 import { Audio } from "@remotion/media";
+import { createContext, useContext } from "react";
 import { AbsoluteFill, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { Aicha, Etoiles, NUIT, policeLegende } from "../../legendes/Kandicha";
 import { AichaFace, AichaProfil, HerosDos, HerosFace, HerosProfil } from "../../legendes/Persos";
@@ -79,19 +80,29 @@ const useRythme = (id: IdScene, secousses: readonly number[] = []) => {
   return { b, zoom, dx, dy, frame };
 };
 
+// Les coups de zoom et secousses de la scène en cours, pour les décors qui les appliquent eux-mêmes (VuePromenade).
+const Rythme = createContext({ zoom: 1, dx: 0, dy: 0 });
+
 // Habillage commun : fond, coups de zoom, vignette, voix, sous-titres.
+// `vue` : le décor est une VuePromenade, qui applique zoom et secousses dans sa caméra. Un zoom CSS par-dessus ce grand SVG
+// faisait bugger le rendu (bandes répétées sur quelques images).
 const Scene: React.FC<{
   readonly id: IdScene;
   readonly fond?: string;
   readonly secousses?: readonly number[];
   readonly flash?: number;
+  readonly vue?: boolean;
   readonly children: React.ReactNode;
-}> = ({ id, fond = "#121a3a", secousses = [], flash, children }) => {
+}> = ({ id, fond = "#121a3a", secousses = [], flash, vue = false, children }) => {
   const { zoom, dx, dy, frame } = useRythme(id, secousses);
   const eclat = flash === undefined ? 0 : interpolate(frame, [flash, flash + 2, flash + 10], [0, 0.55, 0], SERRE);
   return (
     <AbsoluteFill style={{ background: fond, overflow: "hidden" }}>
-      <AbsoluteFill style={{ scale: String(zoom), translate: `${dx}px ${dy}px` }}>{children}</AbsoluteFill>
+      {vue ? (
+        <Rythme.Provider value={{ zoom, dx, dy }}>{children}</Rythme.Provider>
+      ) : (
+        <AbsoluteFill style={{ scale: String(zoom), translate: `${dx}px ${dy}px` }}>{children}</AbsoluteFill>
+      )}
       <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 42%, transparent 42%, rgba(0,0,0,0.62) 100%)" }} />
       <AbsoluteFill style={{ background: NUIT.rouge, opacity: eclat }} />
       <Audio name={`Voix ${id}`} src={staticFile(voix[id].src)} />
@@ -101,22 +112,27 @@ const Scene: React.FC<{
 };
 
 // La promenade (décor large de 2200) vue par une caméra : `cx` = point du décor placé au centre de l'écran, `zoom` = grossissement.
+// La caméra bouge en changeant la `viewBox` d'un SVG de taille fixe (1080×1920) : un SVG géant redimensionné à chaque image
+// faisait bugger le rendu (la lune répétée plusieurs fois sur certaines images).
 const VuePromenade: React.FC<{ readonly cx: number; readonly zoom?: number; readonly sol?: number; readonly children: React.ReactNode }> = ({
   cx,
   zoom = 1.35,
   sol = 1200,
   children,
-}) => (
-  <svg
-    width={2200 * zoom}
-    height={1920 * zoom}
-    viewBox="0 0 2200 1920"
-    style={{ position: "absolute", left: 540 - cx * zoom, top: sol - 1500 * zoom }}
-  >
-    <Promenade />
-    {children}
-  </svg>
-);
+}) => {
+  const r = useContext(Rythme);
+  const z = zoom * r.zoom;
+  // Le coup de zoom se fait autour du centre de l'écran (540, 960) ; les secousses décalent la vue.
+  const x0 = cx - 540 / z - r.dx / z;
+  const y0 = 1500 - sol / zoom + (960 / zoom - 960 / z) - r.dy / z;
+  return (
+    <svg width={1080} height={1920} viewBox={`${x0} ${y0} ${1080 / z} ${1920 / z}`} style={{ position: "absolute", left: 0, top: 0 }}>
+      <rect x={-2000} y={1300} width={6200} height={2000} fill="#121a3a" />
+      <Promenade />
+      {children}
+    </svg>
+  );
+};
 
 const CielSimple: React.FC<{ readonly id: string; readonly h?: number; readonly lune?: readonly [number, number, number] }> = ({ id, h = 1920, lune }) => (
   <>
@@ -163,7 +179,7 @@ export const Accroche: React.FC = () => {
   const { durationInFrames } = useVideoConfig();
   const pieds = frame >= b[3];
   return (
-    <Scene id="accroche">
+    <Scene id="accroche" vue={!pieds}>
       {pieds ? (
         // La caméra descend le long de sa robe, jusqu'au sol : on ne voit pas encore ses pieds.
         <AbsoluteFill style={{ translate: `0px ${-interpolate(frame, [b[3], durationInFrames], [120, 760], SERRE)}px` }}>
@@ -307,7 +323,7 @@ export const Suivre: React.FC = () => {
     const t = interpolate(frame, [0, b[2]], [0, 1], SERRE);
     const sombre = interpolate(frame, [b[1], b[2]], [0, 0.85], SERRE);
     return (
-      <Scene id="suivre">
+      <Scene id="suivre" vue>
         <VuePromenade cx={700 + t * 520} zoom={1.3} sol={1200}>
           <AichaProfil x={1010 + t * 540} y={1420} echelle={1.16} miroir />
           <HerosProfil x={520 + t * 520} y={1500} echelle={1.05} tete={-4} vitesse={4.6} />
@@ -358,7 +374,7 @@ export const Soir: React.FC = () => {
   const { durationInFrames } = useVideoConfig();
   const t = interpolate(frame, [0, durationInFrames], [0, 1], SERRE);
   return (
-    <Scene id="soir">
+    <Scene id="soir" vue>
       <VuePromenade cx={420 + t * 560} zoom={1.45} sol={1210}>
         <HerosProfil x={330 + t * 560} y={1500} echelle={1.05} vitesse={4.8} />
       </VuePromenade>
@@ -395,7 +411,7 @@ export const Retourne: React.FC = () => {
   if (frame < b[1]) {
     const t = interpolate(frame, [0, b[1]], [0, 1], SERRE);
     return (
-      <Scene id="retourne">
+      <Scene id="retourne" vue>
         <VuePromenade cx={1330} zoom={1.4} sol={1210}>
           <AichaProfil x={1660} y={1420} echelle={1.16} tourne={interpolate(frame, [b[1] - 8, b[1]], [0, 1], SERRE)} />
           <HerosProfil x={900 + t * 190} y={1500} echelle={1.05} marche={interpolate(frame, [4, b[1] - 4], [1, 0], SERRE)} vitesse={6.5} />
@@ -460,7 +476,7 @@ export const Sourit: React.FC = () => {
   const pas2 = interpolate(frame, [b[4], b[4] + 12], [0, 1], SERRE);
   const enMarche = frame < b[3] ? interpolate(frame, [b[2], b[2] + 6], [0, 0.6], SERRE) : Math.max(Math.sin(pas1 * Math.PI), Math.sin(pas2 * Math.PI));
   return (
-    <Scene id="sourit">
+    <Scene id="sourit" vue>
       <VuePromenade cx={1400} zoom={1.55} sol={1210}>
         <AichaProfil x={1660} y={1420} echelle={1.16} tourne={1} />
         <HerosProfil x={1090 + interpolate(frame, [b[2], b[3]], [0, 60], SERRE) + pas1 * 110 + pas2 * 110} y={1500} echelle={1.05} marche={enMarche} tete={-6} vitesse={3.8} />
@@ -532,7 +548,7 @@ export const Cours: React.FC = () => {
   if (frame < b[2]) {
     const t = interpolate(frame, [0, b[2]], [0, 1], SERRE);
     return (
-      <Scene id="cours">
+      <Scene id="cours" vue>
         <VuePromenade cx={1500 - t * 1000} zoom={1.4} sol={1210}>
           <AichaProfil x={1760} y={1420} echelle={1.16} tourne={1} />
           <HerosProfil x={1420 - t * 1000} y={1500} echelle={1.05} miroir peur={1} vitesse={2.3} penche={16} amplitude={1.5} />

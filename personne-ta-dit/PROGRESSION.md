@@ -31,6 +31,8 @@ Le concept « Sam et son cerveau » (sketch + voix déjà générés) est en pau
 - Bruitages copiés en local dans `public/sfx/` (remotion.media n'est pas joignable pendant le rendu).
 - ElevenLabs : clé injectée par l'environnement. Lancer les scripts avec `ELEVENLABS_API_KEY=proxy-injected NODE_USE_ENV_PROXY=1`.
 - Rendu de l'épisode : `npx remotion render Kandicha out/legende-aicha-kandicha.mp4 --browser-executable=/opt/pw-browsers/chromium` (≈ 5 min).
+- BUG DE RENDU CONNU : ne jamais mettre de zoom CSS (`scale`) par-dessus le grand décor SVG de la promenade, ni redimensionner ce SVG à chaque image : certaines images sortent avec des bandes répétées (« la lune plusieurs fois »). La caméra passe par la `viewBox` (VuePromenade, Scene `vue`).
+- Contrôle après chaque rendu : `ffmpeg -i out/x.mp4 -vf "select='gt(scene,0.12)',showinfo" -an -f null -` → chaque image listée doit être un vrai changement de plan.
 - Polices et bruitages : rendre avec les fichiers locaux, le navigateur de rendu ne passe pas par le proxy.
 
 ## Calendrier
