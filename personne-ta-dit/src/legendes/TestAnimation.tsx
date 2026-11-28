@@ -5,7 +5,7 @@ import { AichaFace, AichaProfil, HerosFace, HerosProfil } from "./Persos";
 
 // Test d'animation (11 s, sans voix) : trois plans avec des personnages qui bougent.
 
-const Lampadaire: React.FC<{ readonly x: number; readonly y: number; readonly clignote?: boolean }> = ({ x, y, clignote = false }) => {
+export const Lampadaire: React.FC<{ readonly x: number; readonly y: number; readonly clignote?: boolean }> = ({ x, y, clignote = false }) => {
   const frame = useCurrentFrame();
   const allume = clignote ? (frame % 47 < 3 || (frame % 61 > 20 && frame % 61 < 23) ? 0.25 : 1) : 1;
   return (
@@ -20,7 +20,7 @@ const Lampadaire: React.FC<{ readonly x: number; readonly y: number; readonly cl
 };
 
 // Décor de la promenade au bord de l'eau, large de 2200 px (la caméra glisse dessus).
-const Promenade: React.FC = () => {
+export const Promenade: React.FC = () => {
   const frame = useCurrentFrame();
   return (
     <>

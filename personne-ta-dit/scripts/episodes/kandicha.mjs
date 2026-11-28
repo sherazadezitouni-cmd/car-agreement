@@ -1,9 +1,8 @@
-// Légendes du monde — épisode 1 : Aïcha Kandicha (Maroc).
+// Légendes du monde — épisode 1 : Aïcha Kandicha (Maroc). Version 2 : la règle, puis l'HISTOIRE (« ce soir, tu rentres seul… »).
 // Narrateur seul (voix de la chaîne). `dit` = ce qui est prononcé, `affiche` = sous-titre (mot entre *étoiles* = en rouge).
-// Sources : Wikipédia « Aisha Qandicha », Hespress, H24info, Le Petit Journal (voir BIBLE-FORMAT.md).
-// Mise en scène (non sourcé) : « ils ne dorment plus… » et la phrase finale.
-// Débit posé (1 = vitesse normale) : une légende se raconte lentement.
-export const vitesse = 1.0;
+// Un bloc = un plan ou une action à l'image : c'est ce qui donne le rythme.
+// Sources : Wikipédia « Aisha Qandicha », Hespress, H24info, Le Petit Journal. L'histoire du héros est une mise en scène.
+export const vitesse = 1.1;
 
 export const scenes = [
   {
@@ -23,62 +22,92 @@ export const scenes = [
     ],
   },
   {
-    id: "portrait",
+    id: "soldats",
     blocs: [
-      { dit: "De longs cheveux noirs.", affiche: "CHEVEUX *NOIRS*." },
-      { dit: "Une robe blanche.", affiche: "ROBE *BLANCHE*." },
-      { dit: "Un visage si beau", affiche: "UN VISAGE SI *BEAU*" },
-      { dit: "que tu oublies pourquoi tu marchais.", affiche: "QUE TU *OUBLIES*." },
-      { dit: "Elle vit près de l'eau.", affiche: "PRÈS DE *L'EAU*." },
-      { dit: "Les rivières, les puits, la mer.", affiche: "RIVIÈRES, PUITS, *MER*." },
-    ],
-  },
-  {
-    id: "legende",
-    blocs: [
-      { dit: "Certains racontent", affiche: "CERTAINS RACONTENT" },
-      { dit: "qu'elle a vraiment existé.", affiche: "QU'ELLE A *EXISTÉ*." },
-      { dit: "Au seizième siècle, près d'El Jadida,", affiche: "*XVIe SIÈCLE*, EL JADIDA" },
-      { dit: "une femme attirait les soldats portugais", affiche: "LES *SOLDATS* PORTUGAIS" },
-      { dit: "dans la nuit.", affiche: "DANS LA *NUIT*." },
+      { dit: "Certains disent qu'au seizième siècle,", affiche: "AU *XVIe SIÈCLE*," },
+      { dit: "elle attirait les soldats portugais dans la nuit.", affiche: "ELLE ATTIRAIT LES *SOLDATS*" },
       { dit: "Aucun ne revenait.", affiche: "*AUCUN* NE REVENAIT." },
     ],
   },
   {
-    id: "pire",
+    id: "suivre",
     blocs: [
-      { dit: "Mais voici le pire.", affiche: "MAIS VOICI *LE PIRE*." },
-      { dit: "Ceux qui la suivent aujourd'hui", affiche: "CEUX QUI LA *SUIVENT*" },
-      { dit: "ne disparaissent pas toujours.", affiche: "NE DISPARAISSENT PAS" },
-      { dit: "Ils rentrent chez eux.", affiche: "ILS *RENTRENT*." },
-      { dit: "Ils ne dorment plus.", affiche: "ILS NE *DORMENT* PLUS." },
-      { dit: "Ils ne parlent plus que d'elle.", affiche: "QUE *D'ELLE*." },
+      { dit: "Si tu la suis,", affiche: "SI TU LA *SUIS*," },
+      { dit: "tu ne reviens pas.", affiche: "TU NE *REVIENS* PAS." },
+      { dit: "Ou alors tu reviens…", affiche: "OU ALORS TU REVIENS…" },
+      { dit: "mais tu n'es plus jamais le même.", affiche: "PLUS JAMAIS *LE MÊME*." },
     ],
   },
   {
-    id: "faiblesse",
+    id: "sabots",
     blocs: [
       { dit: "Elle peut tout cacher.", affiche: "ELLE CACHE *TOUT*." },
       { dit: "Sauf une chose.", affiche: "SAUF *UNE CHOSE*." },
-      { dit: "Sous la robe,", affiche: "SOUS LA *ROBE*," },
-      { dit: "elle n'a pas des pieds de femme.", affiche: "PAS DES PIEDS DE *FEMME*." },
-      { dit: "Elle a des sabots.", affiche: "DES *SABOTS*." },
+      { dit: "Sous sa robe,", affiche: "SOUS SA *ROBE*," },
+      { dit: "elle a des sabots.", affiche: "DES *SABOTS*." },
     ],
   },
   {
-    id: "toi",
+    id: "soir",
     blocs: [
-      { dit: "Alors ce soir,", affiche: "ALORS *CE SOIR*," },
-      { dit: "si une inconnue te sourit au bord de l'eau,", affiche: "L'INCONNUE TE *SOURIT*" },
-      { dit: "ne regarde pas son visage.", affiche: "PAS SON *VISAGE*." },
-      { dit: "Baisse les yeux.", affiche: "*BAISSE* LES YEUX." },
+      { dit: "Ce soir, à El Jadida,", affiche: "CE SOIR, À *EL JADIDA*," },
+      { dit: "tu rentres seul, le long des remparts.", affiche: "TU RENTRES *SEUL*." },
+    ],
+  },
+  {
+    id: "devant",
+    blocs: [
+      { dit: "Devant toi, près de l'eau,", affiche: "*DEVANT* TOI," },
+      { dit: "une femme en robe blanche.", affiche: "UNE *FEMME* EN BLANC." },
+      { dit: "Elle te tourne le dos.", affiche: "ELLE TE TOURNE *LE DOS*." },
+    ],
+  },
+  {
+    id: "retourne",
+    blocs: [
+      { dit: "Tu ralentis.", affiche: "TU *RALENTIS*." },
+      { dit: "Elle se retourne.", affiche: "ELLE SE *RETOURNE*." },
+      { dit: "Tu n'as jamais vu un visage pareil.", affiche: "UN *VISAGE* PAREIL." },
+    ],
+  },
+  {
+    id: "sourit",
+    blocs: [
+      { dit: "Elle te sourit.", affiche: "ELLE TE *SOURIT*." },
+      { dit: "Elle te tend la main.", affiche: "ELLE TE TEND *LA MAIN*." },
+      { dit: "Et toi, tu avances.", affiche: "ET TOI, TU *AVANCES*." },
+      { dit: "Un pas.", affiche: "*UN* PAS." },
+      { dit: "Deux pas.", affiche: "*DEUX* PAS." },
+    ],
+  },
+  {
+    id: "souviens",
+    blocs: [
+      { dit: "Puis tu te souviens.", affiche: "TU TE *SOUVIENS*." },
+      { dit: "Tu baisses les yeux.", affiche: "TU *BAISSES* LES YEUX." },
+    ],
+  },
+  {
+    id: "revele",
+    blocs: [
+      { dit: "Sous la robe blanche…", affiche: "SOUS LA ROBE *BLANCHE*…" },
+      { dit: "deux sabots.", affiche: "*DEUX SABOTS*." },
+    ],
+  },
+  {
+    id: "cours",
+    blocs: [
+      { dit: "[fast] Tu cours.", affiche: "TU *COURS*." },
+      { dit: "Tu ne te retournes pas.", affiche: "NE TE *RETOURNE* PAS." },
+      { dit: "Tu claques ta porte.", affiche: "TU CLAQUES *TA PORTE*." },
+      { dit: "Tu respires.", affiche: "TU *RESPIRES*." },
     ],
   },
   {
     id: "fin",
     blocs: [
-      { dit: "Et si tu entends des sabots derrière toi…", affiche: "DES *SABOTS* DERRIÈRE TOI…" },
-      { dit: "[whispers] c'est que tu as regardé trop tard.", affiche: "*TROP TARD*." },
+      { dit: "Et dans le couloir, derrière toi…", affiche: "*DERRIÈRE* TOI…" },
+      { dit: "[whispers] tu entends des sabots.", affiche: "DES *SABOTS*." },
     ],
   },
 ];

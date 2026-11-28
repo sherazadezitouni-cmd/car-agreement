@@ -29,8 +29,8 @@ Chaque vidéo raconte une légende qui fait peur, d'un pays différent, à la de
 | La légende | D'où elle vient (« certains racontent… ») |
 | « Mais voici le pire » | La règle qui piège |
 | La faiblesse | Ce qui la trahit ou l'arrête |
-| Toi, ce soir | Retour à la 2e personne, consigne |
-| Fin | Une phrase qui glace, fin sèche |
+| L'HISTOIRE (moitié de la vidéo) | « Ce soir, à [ville], tu rentres seul… » : le héros rencontre la créature, applique (ou oublie) la règle |
+| Fin | Il se croit sauvé… une dernière image qui glace, fin sèche |
 
 ## Règles d'écriture
 - Phrases très courtes, présent, 2e personne. Narrateur seul.
@@ -43,7 +43,8 @@ Chaque vidéo raconte une légende qui fait peur, d'un pays différent, à la de
 - Dessin à plat, nuit : ciel #070b1d → #1b2752, lune crème #f1e9cf, silhouettes très sombres.
 - Une seule couleur vive : rouge #e23b3b pour le mot-clé du sous-titre.
 - Police : Oswald 700, majuscules, sous-titres de 2-3 mots en bas de l'écran.
-- Peu de mouvements : lents zooms, apparitions, un détail qui bouge.
+- Personnages ANIMÉS avec un visage (le héros « toi » marche, court, a peur ; la créature de face relève la tête, sourit) : jamais de silhouettes figées.
+- Du rythme : un plan ou une action par sous-titre (2-3 s), coup de zoom à chaque phrase, secousse + flash rouge sur les révélations.
 - Composants : src/legendes/Kandicha.tsx (NUIT, SousTitreLegende, Aicha, PlanRiviere, PlanSabots).
 - Avatar : à refaire (l'ancien avatar pastel de Sam ne convient plus).
 

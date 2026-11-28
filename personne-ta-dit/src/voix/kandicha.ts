@@ -7,21 +7,21 @@ export const voix = {
       {
         "text": "AU *MAROC*,",
         "startMs": 30,
-        "endMs": 990
+        "endMs": 910
       },
       {
         "text": "UNE FEMME *MAGNIFIQUE*",
-        "startMs": 990,
-        "endMs": 2150
+        "startMs": 910,
+        "endMs": 2030
       },
       {
         "text": "AU BORD DE *L'EAU*",
-        "startMs": 2150,
-        "endMs": 4670
+        "startMs": 2030,
+        "endMs": 4590
       },
       {
         "text": "REGARDE SES *PIEDS*.",
-        "startMs": 4670,
+        "startMs": 4590,
         "endMs": 6060
       }
     ]
@@ -42,117 +42,56 @@ export const voix = {
       }
     ]
   },
-  "portrait": {
-    "src": "voix/kandicha/portrait.mp3",
-    "durationInSeconds": 10.527,
+  "soldats": {
+    "src": "voix/kandicha/soldats.mp3",
+    "durationInSeconds": 5.642,
     "captions": [
       {
-        "text": "CHEVEUX *NOIRS*.",
+        "text": "AU *XVIe SIÈCLE*,",
         "startMs": 0,
-        "endMs": 1760
+        "endMs": 1920
       },
       {
-        "text": "ROBE *BLANCHE*.",
-        "startMs": 1760,
-        "endMs": 3280
-      },
-      {
-        "text": "UN VISAGE SI *BEAU*",
-        "startMs": 3280,
-        "endMs": 4560
-      },
-      {
-        "text": "QUE TU *OUBLIES*.",
-        "startMs": 4560,
-        "endMs": 6640
-      },
-      {
-        "text": "PRÈS DE *L'EAU*.",
-        "startMs": 6640,
-        "endMs": 8040
-      },
-      {
-        "text": "RIVIÈRES, PUITS, *MER*.",
-        "startMs": 8040,
-        "endMs": 10527
-      }
-    ]
-  },
-  "legende": {
-    "src": "voix/kandicha/legende.mp3",
-    "durationInSeconds": 8.673,
-    "captions": [
-      {
-        "text": "CERTAINS RACONTENT",
-        "startMs": 0,
-        "endMs": 933
-      },
-      {
-        "text": "QU'ELLE A *EXISTÉ*.",
-        "startMs": 933,
-        "endMs": 2480
-      },
-      {
-        "text": "*XVIe SIÈCLE*, EL JADIDA",
-        "startMs": 2480,
-        "endMs": 4720
-      },
-      {
-        "text": "LES *SOLDATS* PORTUGAIS",
-        "startMs": 4720,
-        "endMs": 6600
-      },
-      {
-        "text": "DANS LA *NUIT*.",
-        "startMs": 6600,
-        "endMs": 7560
+        "text": "ELLE ATTIRAIT LES *SOLDATS*",
+        "startMs": 1920,
+        "endMs": 4520
       },
       {
         "text": "*AUCUN* NE REVENAIT.",
-        "startMs": 7560,
-        "endMs": 8673
+        "startMs": 4520,
+        "endMs": 5642
       }
     ]
   },
-  "pire": {
-    "src": "voix/kandicha/pire.mp3",
-    "durationInSeconds": 8.594,
+  "suivre": {
+    "src": "voix/kandicha/suivre.mp3",
+    "durationInSeconds": 5.799,
     "captions": [
       {
-        "text": "MAIS VOICI *LE PIRE*.",
+        "text": "SI TU LA *SUIS*,",
         "startMs": 0,
-        "endMs": 1520
+        "endMs": 1120
       },
       {
-        "text": "CEUX QUI LA *SUIVENT*",
-        "startMs": 1520,
-        "endMs": 2880
+        "text": "TU NE *REVIENS* PAS.",
+        "startMs": 1120,
+        "endMs": 2240
       },
       {
-        "text": "NE DISPARAISSENT PAS",
-        "startMs": 2880,
-        "endMs": 4480
+        "text": "OU ALORS TU REVIENS…",
+        "startMs": 2240,
+        "endMs": 4000
       },
       {
-        "text": "ILS *RENTRENT*.",
-        "startMs": 4480,
-        "endMs": 5840
-      },
-      {
-        "text": "ILS NE *DORMENT* PLUS.",
-        "startMs": 5840,
-        "endMs": 7040
-      },
-      {
-        "text": "QUE *D'ELLE*.",
-        "startMs": 7040,
-        "endMs": 8594
+        "text": "PLUS JAMAIS *LE MÊME*.",
+        "startMs": 4000,
+        "endMs": 5799
       }
     ]
   },
-  "faiblesse": {
-    "src": "voix/kandicha/faiblesse.mp3",
-    "durationInSeconds": 6.034,
+  "sabots": {
+    "src": "voix/kandicha/sabots.mp3",
+    "durationInSeconds": 4.598,
     "captions": [
       {
         "text": "ELLE CACHE *TOUT*.",
@@ -165,61 +104,177 @@ export const voix = {
         "endMs": 2640
       },
       {
-        "text": "SOUS LA *ROBE*,",
+        "text": "SOUS SA *ROBE*,",
         "startMs": 2640,
-        "endMs": 3520
-      },
-      {
-        "text": "PAS DES PIEDS DE *FEMME*.",
-        "startMs": 3520,
-        "endMs": 5080
+        "endMs": 3600
       },
       {
         "text": "DES *SABOTS*.",
-        "startMs": 5080,
-        "endMs": 6034
+        "startMs": 3600,
+        "endMs": 4598
       }
     ]
   },
-  "toi": {
-    "src": "voix/kandicha/toi.mp3",
-    "durationInSeconds": 5.956,
+  "soir": {
+    "src": "voix/kandicha/soir.mp3",
+    "durationInSeconds": 4.127,
     "captions": [
       {
-        "text": "ALORS *CE SOIR*,",
+        "text": "CE SOIR, À *EL JADIDA*,",
+        "startMs": 0,
+        "endMs": 1920
+      },
+      {
+        "text": "TU RENTRES *SEUL*.",
+        "startMs": 1920,
+        "endMs": 4127
+      }
+    ]
+  },
+  "devant": {
+    "src": "voix/kandicha/devant.mp3",
+    "durationInSeconds": 4.598,
+    "captions": [
+      {
+        "text": "*DEVANT* TOI,",
+        "startMs": 0,
+        "endMs": 1880
+      },
+      {
+        "text": "UNE *FEMME* EN BLANC.",
+        "startMs": 1880,
+        "endMs": 3480
+      },
+      {
+        "text": "ELLE TE TOURNE *LE DOS*.",
+        "startMs": 3480,
+        "endMs": 4598
+      }
+    ]
+  },
+  "retourne": {
+    "src": "voix/kandicha/retourne.mp3",
+    "durationInSeconds": 4.676,
+    "captions": [
+      {
+        "text": "TU *RALENTIS*.",
         "startMs": 0,
         "endMs": 1280
       },
       {
-        "text": "L'INCONNUE TE *SOURIT*",
+        "text": "ELLE SE *RETOURNE*.",
         "startMs": 1280,
-        "endMs": 3440
+        "endMs": 2560
       },
       {
-        "text": "PAS SON *VISAGE*.",
-        "startMs": 3440,
-        "endMs": 5120
+        "text": "UN *VISAGE* PAREIL.",
+        "startMs": 2560,
+        "endMs": 4676
+      }
+    ]
+  },
+  "sourit": {
+    "src": "voix/kandicha/sourit.mp3",
+    "durationInSeconds": 5.956,
+    "captions": [
+      {
+        "text": "ELLE TE *SOURIT*.",
+        "startMs": 0,
+        "endMs": 1200
       },
       {
-        "text": "*BAISSE* LES YEUX.",
-        "startMs": 5120,
+        "text": "ELLE TE TEND *LA MAIN*.",
+        "startMs": 1200,
+        "endMs": 2400
+      },
+      {
+        "text": "ET TOI, TU *AVANCES*.",
+        "startMs": 2400,
+        "endMs": 4160
+      },
+      {
+        "text": "*UN* PAS.",
+        "startMs": 4160,
+        "endMs": 5280
+      },
+      {
+        "text": "*DEUX* PAS.",
+        "startMs": 5280,
         "endMs": 5956
+      }
+    ]
+  },
+  "souviens": {
+    "src": "voix/kandicha/souviens.mp3",
+    "durationInSeconds": 2.586,
+    "captions": [
+      {
+        "text": "TU TE *SOUVIENS*.",
+        "startMs": 0,
+        "endMs": 1520
+      },
+      {
+        "text": "TU *BAISSES* LES YEUX.",
+        "startMs": 1520,
+        "endMs": 2586
+      }
+    ]
+  },
+  "revele": {
+    "src": "voix/kandicha/revele.mp3",
+    "durationInSeconds": 2.429,
+    "captions": [
+      {
+        "text": "SOUS LA ROBE *BLANCHE*…",
+        "startMs": 0,
+        "endMs": 1680
+      },
+      {
+        "text": "*DEUX SABOTS*.",
+        "startMs": 1680,
+        "endMs": 2429
+      }
+    ]
+  },
+  "cours": {
+    "src": "voix/kandicha/cours.mp3",
+    "durationInSeconds": 3.944,
+    "captions": [
+      {
+        "text": "TU *COURS*.",
+        "startMs": 30,
+        "endMs": 697
+      },
+      {
+        "text": "NE TE *RETOURNE* PAS.",
+        "startMs": 697,
+        "endMs": 1897
+      },
+      {
+        "text": "TU CLAQUES *TA PORTE*.",
+        "startMs": 1897,
+        "endMs": 3097
+      },
+      {
+        "text": "TU *RESPIRES*.",
+        "startMs": 3097,
+        "endMs": 3944
       }
     ]
   },
   "fin": {
     "src": "voix/kandicha/fin.mp3",
-    "durationInSeconds": 4.049,
+    "durationInSeconds": 3.474,
     "captions": [
       {
-        "text": "DES *SABOTS* DERRIÈRE TOI…",
+        "text": "*DERRIÈRE* TOI…",
         "startMs": 0,
-        "endMs": 2400
+        "endMs": 2240
       },
       {
-        "text": "*TROP TARD*.",
-        "startMs": 2400,
-        "endMs": 4049
+        "text": "DES *SABOTS*.",
+        "startMs": 2240,
+        "endMs": 3474
       }
     ]
   }

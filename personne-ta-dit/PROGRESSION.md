@@ -8,9 +8,9 @@ Mode : Production (session Claude en ligne) · Plateformes : TikTok · Ordinateu
 | 2 | Chaîne | 🟡 | Nom choisi : Personne T'a Dit · @handle à vérifier (personnetadit) · compte TikTok PAS encore créé · chauffe 3 jours pas commencée |
 | 3 | Atelier | ✅ | Dossier : personne-ta-dit/ (branche claude/funny-darwin-ikigyn du dépôt car-agreement). Exemple rendu OK. Clé ElevenLabs enregistrée dans l'environnement « Studio video - Personne T'a Dit » : génération de voix et liste des voix OK (forfait payant actif). Musique non testée |
 | 4 | Univers visuel | ✅ | Style sombre à plat validé (src/legendes/Kandicha.tsx, aperçu out/apercu-legende.png). Avatar à refaire dans ce style (pas encore fait) |
-| 5 | Script épisode 1 | ✅ | Aïcha Kandicha (Maroc) validé → scripts/episodes/kandicha.mjs (≈ 70 s). procrastination.mjs et paie.mjs = anciens brouillons |
-| 6 | Voix et musique | ✅ | Narrateur = Antoine RINb2PsSYGXD07PG6mx3, vitesse 1.0. Voix off kandicha OK. PAS de musique dans la vidéo : l'élève l'ajoute elle-même sur TikTok |
-| 7 | Montage | 🟡 | 1re version (out/legende-aicha-kandicha.mp4) REJETÉE : « horrible », personnages figés de dos. L'élève veut des bonshommes qui BOUGENT comme @lenvers_ (héros avec visage qui marche, créature de face, plans variés toutes les 2-4 s, partie HISTOIRE « ce soir tu rentres seul… »). Fait : personnages articulés (src/legendes/Persos.tsx : HerosProfil, HerosFace, AichaFace, AichaProfil) + test 12 s (composition TestAnimation, out/test-animation.mp4) envoyé, avis en attente. Ensuite : réécrire le script avec une partie histoire, regénérer la voix, remonter tout l'épisode avec ces personnages |
+| 5 | Script épisode 1 | ✅ | Aïcha Kandicha v2 (règle + HISTOIRE du héros, écrite après le rejet de la v1, pas relue par l'élève avant montage) → scripts/episodes/kandicha.mjs |
+| 6 | Voix et musique | ✅ | Narrateur = Antoine RINb2PsSYGXD07PG6mx3, vitesse 1.1. Voix off v2 générée. PAS de musique : l'élève l'ajoute sur TikTok |
+| 7 | Montage | 🟡 | v1 (silhouettes figées) REJETÉE. Test animé validé (« A ») + demande : PLUS DE RYTHME. v2 rendue : out/legende-aicha-kandicha.mp4 (62 s, 13 scènes, un plan par sous-titre, personnages articulés src/legendes/Persos.tsx, décor src/legendes/TestAnimation.tsx). Envoyée, avis en attente. Pas de bruitages |
 | 8 | Publication | ⬜ | Liens : |
 | 9 | Routine | ⬜ | |
 | 10 | Bilan | ⬜ | |

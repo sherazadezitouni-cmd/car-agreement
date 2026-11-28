@@ -48,16 +48,21 @@ export const HerosProfil: React.FC<{
   readonly tete?: number;
   readonly peur?: number;
   readonly vitesse?: number;
-}> = ({ x, y, echelle = 1, marche = 1, tete = 0, peur = 0, vitesse = 5.2 }) => {
+  // Course : `penche` = buste incliné vers l'avant (degrés), `amplitude` = grandeur des foulées (1 = marche).
+  readonly penche?: number;
+  readonly amplitude?: number;
+  // `miroir` : il regarde (et marche) vers la gauche.
+  readonly miroir?: boolean;
+}> = ({ x, y, echelle = 1, marche = 1, tete = 0, peur = 0, vitesse = 5.2, penche = 3, amplitude = 1, miroir = false }) => {
   const frame = useCurrentFrame();
   const ph = frame / vitesse;
-  const s = Math.sin(ph) * marche;
-  const c = Math.cos(ph) * marche;
+  const s = Math.sin(ph) * marche * amplitude;
+  const c = Math.cos(ph) * marche * amplitude;
   const rebond = -Math.abs(Math.sin(ph)) * 7 * marche + Math.sin(frame / 16) * 2 * (1 - marche);
   const cligne = frame % 96 < 4 ? 0.15 : 1;
   const tremble = peur * Math.sin(frame * 1.9) * 1.6;
   return (
-    <g transform={`translate(${x + tremble} ${y}) scale(${echelle})`}>
+    <g transform={`translate(${x + tremble} ${y}) scale(${miroir ? -echelle : echelle} ${echelle})`}>
       <ellipse cx={0} cy={6} rx={78} ry={11} fill="#000" opacity={0.45} />
       <g transform={`translate(0 ${rebond})`}>
         {/* bras et jambe du fond */}
@@ -66,7 +71,7 @@ export const HerosProfil: React.FC<{
         {/* jambe de devant */}
         <Membre x={0} y={-176} haut={s * 30} bas={s * 30 - Math.max(0, -c) * 44} l1={88} l2={88} couleur={PANTALON} epaisseur={32} fin="pied" />
         {/* buste */}
-        <g transform={`rotate(${3 * marche} 0 -176)`}>
+        <g transform={`rotate(${penche * marche} 0 -176)`}>
           <path d="M-46 -176 L-50 -300 Q-48 -338 0 -340 Q48 -338 50 -300 L46 -176 Q0 -164 -46 -176 Z" fill={SWEAT} />
           <path d="M-46 -210 L46 -210 L46 -176 Q0 -164 -46 -176 Z" fill={SWEAT_OMBRE} />
           <path d="M-30 -340 Q0 -318 34 -338 Q30 -356 0 -356 Q-28 -356 -30 -340 Z" fill={SWEAT_OMBRE} />
@@ -249,16 +254,17 @@ export const AichaFace: React.FC<{
 };
 
 // Aïcha de profil (tournée vers la gauche), immobile au bord de l'eau : seuls ses cheveux et sa robe bougent.
-export const AichaProfil: React.FC<{ readonly x: number; readonly y: number; readonly echelle?: number; readonly tourne?: number }> = ({
-  x,
-  y,
-  echelle = 1,
-  tourne = 0,
-}) => {
+export const AichaProfil: React.FC<{
+  readonly x: number;
+  readonly y: number;
+  readonly echelle?: number;
+  readonly tourne?: number;
+  readonly miroir?: boolean;
+}> = ({ x, y, echelle = 1, tourne = 0, miroir = false }) => {
   const frame = useCurrentFrame();
   const vent = Math.sin(frame / 17);
   return (
-    <g transform={`translate(${x} ${y}) scale(${echelle})`}>
+    <g transform={`translate(${x} ${y}) scale(${miroir ? -echelle : echelle} ${echelle})`}>
       <ellipse cx={0} cy={6} rx={86} ry={11} fill="#000" opacity={0.45} />
       <path d={`M-30 -320 Q-74 -160 ${-62 + vent * 6} 0 L${70 + vent * 10} 0 Q60 -170 36 -320 Z`} fill={ROBE} />
       <path d={`M10 -322 Q44 -170 40 0 L${70 + vent * 10} 0 Q60 -170 36 -320 Z`} fill={ROBE_OMBRE} />
@@ -277,6 +283,28 @@ export const AichaProfil: React.FC<{ readonly x: number; readonly y: number; rea
         d={`M-36 -420 Q-30 -450 4 -448 Q54 -446 56 -400 Q${76 + vent * 10} -260 ${66 + vent * 22} -150 L${24 + vent * 16} -160 Q30 -300 8 -372 Q-10 -410 -36 -420 Z`}
         fill={NUIT.cheveux}
       />
+    </g>
+  );
+};
+
+// Le héros vu de dos (premier plan) : il avance en se balançant. `marche` 0 → 1.
+export const HerosDos: React.FC<{ readonly x: number; readonly y: number; readonly echelle?: number; readonly marche?: number }> = ({
+  x,
+  y,
+  echelle = 1,
+  marche = 1,
+}) => {
+  const frame = useCurrentFrame();
+  const pas = Math.sin(frame / 5) * marche;
+  return (
+    <g transform={`translate(${x + pas * 10} ${y - Math.abs(pas) * 14}) scale(${echelle}) rotate(${pas * 2})`}>
+      <path d="M-230 0 Q-240 -230 -150 -270 L150 -270 Q240 -230 230 0 Z" fill={SWEAT_OMBRE} />
+      <path d="M-110 -262 Q0 -330 110 -262 Q100 -180 0 -170 Q-100 -180 -110 -262 Z" fill={SWEAT} />
+      <rect x={-38} y={-330} width={76} height={70} fill={PEAU_OMBRE} />
+      <ellipse cx={-150} cy={-460} rx={22} ry={32} fill={PEAU_OMBRE} />
+      <ellipse cx={150} cy={-460} rx={22} ry={32} fill={PEAU_OMBRE} />
+      <ellipse cx={0} cy={-460} rx={146} ry={156} fill={PEAU} />
+      <path d="M-152 -430 Q-176 -640 0 -640 Q176 -640 152 -430 Q120 -330 0 -326 Q-120 -330 -152 -430 Z" fill={CHEVEUX} />
     </g>
   );
 };
