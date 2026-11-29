@@ -32,6 +32,11 @@ Chaque vidéo raconte une légende qui fait peur, d'un pays différent, à la de
 | L'HISTOIRE (moitié de la vidéo) | « Ce soir, à [ville], tu rentres seul… » : le héros rencontre la créature, applique (ou oublie) la règle |
 | Fin | Il se croit sauvé… une dernière image qui glace, fin sèche |
 
+## Deux formes d'épisode
+- Forme courte (≈ 60 s, épisode 1) : règle à la 2e personne, puis « ce soir, tu rentres seul… ».
+- Forme longue (≈ 90 s, épisode 2, d'après @dreadarchives1) : récit à la 1re personne avec un proche qui connaît la règle ;
+  règle + nom → la rencontre → la légende en pages de vieux livre → les protections et la nuit → le matin → épilogue qui retourne tout.
+
 ## Règles d'écriture
 - Phrases très courtes, présent, 2e personne. Narrateur seul.
 - Vérifier chaque légende sur plusieurs sources avant d'écrire ; ne garder que ce qui est confirmé ;
@@ -56,10 +61,10 @@ Chaque vidéo raconte une légende qui fait peur, d'un pays différent, à la de
 - Légende de la vidéo : question (« Et chez toi, c'est quoi la légende qu'on te racontait ? ») : fait commenter et donne des idées.
 
 ## Banque de sujets
-1. Aïcha Kandicha (Maroc) — épisode 1
+1. Aïcha Kandicha (Maroc) — épisode 1 (fait)
 2. Le Kelpie (Écosse)
 3. La Llorona (Mexique)
-4. L'Ankou (Bretagne)
+4. L'Ankou (Bretagne) — épisode 2 (fait)
 5. La Dame de midi (Pologne)
 6. La Banshee (Irlande)
 7. Le Wendigo (Canada, peuples algonquiens)

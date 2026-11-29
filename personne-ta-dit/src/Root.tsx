@@ -1,4 +1,5 @@
 import { Composition, Folder, Still } from "remotion";
+import { ShortAnkou, dureeAnkou } from "./episodes/ankou/Short";
 import { ShortKandicha, dureeKandicha } from "./episodes/kandicha/Short";
 import { ShortKevin } from "./episodes/kevin/Short";
 import { ShortTheo } from "./episodes/theo/Short";
@@ -40,6 +41,7 @@ export const RemotionRoot: React.FC = () => {
         <Still id="DemoFaitAvec" component={DemoFaitAvec} width={1080} height={1920} />
       </Folder>
       <Folder name="Legendes">
+        <Composition id="Ankou" component={ShortAnkou} durationInFrames={dureeAnkou(30)} fps={30} width={1080} height={1920} />
         <Composition id="TestAnimation" component={TestAnimation} durationInFrames={DUREE_TEST} fps={30} width={1080} height={1920} />
         <Composition id="Kandicha" component={ShortKandicha} durationInFrames={dureeKandicha(30)} fps={30} width={1080} height={1920} />
         <Still id="ApercuLegende" component={ApercuLegende} width={2180} height={1920} />

@@ -10,7 +10,7 @@ Mode : Production (session Claude en ligne) · Plateformes : TikTok · Ordinateu
 | 4 | Univers visuel | ✅ | Style sombre à plat validé (src/legendes/Kandicha.tsx, aperçu out/apercu-legende.png). Avatar à refaire dans ce style (pas encore fait) |
 | 5 | Script épisode 1 | ✅ | Aïcha Kandicha v2 (règle + HISTOIRE du héros, écrite après le rejet de la v1, pas relue par l'élève avant montage) → scripts/episodes/kandicha.mjs |
 | 6 | Voix et musique | ✅ | Narrateur = Antoine RINb2PsSYGXD07PG6mx3, vitesse 1.1. Voix off v2 générée. PAS de musique : l'élève l'ajoute sur TikTok |
-| 7 | Montage | 🟡 | v1 (silhouettes figées) REJETÉE. Test animé validé (« A ») + demande : PLUS DE RYTHME. v2 rendue : out/legende-aicha-kandicha.mp4 (62 s, 13 scènes, un plan par sous-titre, personnages articulés src/legendes/Persos.tsx, décor src/legendes/TestAnimation.tsx). Envoyée, avis en attente. Pas de bruitages |
+| 7 | Montage | 🟡 | Épisode 1 (Kandicha) : out/legende-aicha-kandicha.mp4 (62 s), bug de la lune corrigé, l'élève n'a pas redit si c'était bon et est passée à l'épisode 2. Épisode 2 (l'Ankou, Bretagne) : texte validé (scripts/episodes/ankou.mjs), voix générée, 11 scènes montées (src/episodes/ankou/, composition « Ankou », 87 s), rendu out/legende-ankou.mp4 en cours / à envoyer |
 | 8 | Publication | ⬜ | Liens : |
 | 9 | Routine | ⬜ | |
 | 10 | Bilan | ⬜ | |
@@ -46,6 +46,8 @@ L'élève n'a pas répondu sur la vidéo n°1 corrigée (bug de la lune) : elle 
 - Rendu de l'épisode : `npx remotion render Kandicha out/legende-aicha-kandicha.mp4 --browser-executable=/opt/pw-browsers/chromium` (≈ 5 min).
 - BUG DE RENDU CONNU : ne jamais mettre de zoom CSS (`scale`) par-dessus le grand décor SVG de la promenade, ni redimensionner ce SVG à chaque image : certaines images sortent avec des bandes répétées (« la lune plusieurs fois »). La caméra passe par la `viewBox` (VuePromenade, Scene `vue`).
 - Contrôle après chaque rendu : `ffmpeg -i out/x.mp4 -vf "select='gt(scene,0.12)',showinfo" -an -f null -` → chaque image listée doit être un vrai changement de plan.
+- NOUVEAU MOTEUR (à réutiliser pour les prochains épisodes) : src/legendes/Moteur.tsx (`Cadre` = un seul SVG, caméra par viewBox, sous-titres, voix ; `useBlocs` ; `entre`), src/legendes/Gens.tsx (PersoFace / PersoProfil avec un `Look` par personnage), src/legendes/Bretagne.tsx (décors + Ankou + charrette + pages de livre).
+- Vérification : une image par sous-titre (milieu de chaque bloc) avant le rendu complet ; rendu long (> 8 min) à lancer en arrière-plan.
 - Polices et bruitages : rendre avec les fichiers locaux, le navigateur de rendu ne passe pas par le proxy.
 
 ## Calendrier
