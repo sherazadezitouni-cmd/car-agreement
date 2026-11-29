@@ -6,7 +6,7 @@ import { ShortTheo } from "./episodes/theo/Short";
 import { DemoFaitAvec, DemoFront, DemoSerie, DemoSerieFilm } from "./formats/Demos";
 import { Avatar, Banniere, Miniature, MiniatureShort } from "./marque/Marque";
 import { ApercuLegende } from "./legendes/Kandicha";
-import { Logo, PropositionsLogo } from "./legendes/Logo";
+import { BanniereLegendes, Logo, PropositionsLogo } from "./legendes/Logo";
 import { DUREE_TEST, TestAnimation } from "./legendes/TestAnimation";
 import { PropositionsDA } from "./marque/PropositionsDA";
 import { PropositionsSam } from "./marque/PropositionsSam";
@@ -49,6 +49,7 @@ export const RemotionRoot: React.FC = () => {
       </Folder>
       <Folder name="Chaine">
         <Still id="Logo" component={Logo} width={800} height={800} defaultProps={{ variante: "horloge" as const }} />
+        <Still id="BanniereLegendes" component={BanniereLegendes} width={2560} height={1440} />
         <Still id="PropositionsLogo" component={PropositionsLogo} width={2400} height={920} />
         <Still id="PropositionsSam" component={PropositionsSam} width={2400} height={1500} />
         <Still id="PropositionsDA" component={PropositionsDA} width={3280} height={1920} />
