@@ -10,7 +10,7 @@ Mode : Production (session Claude en ligne) · Plateformes : TikTok · Ordinateu
 | 4 | Univers visuel | ✅ | Style sombre à plat validé (src/legendes/Kandicha.tsx, aperçu out/apercu-legende.png). Avatar à refaire dans ce style (pas encore fait) |
 | 5 | Script épisode 1 | ✅ | Aïcha Kandicha v2 (règle + HISTOIRE du héros, écrite après le rejet de la v1, pas relue par l'élève avant montage) → scripts/episodes/kandicha.mjs |
 | 6 | Voix et musique | ✅ | Narrateur = Antoine RINb2PsSYGXD07PG6mx3, vitesse 1.1. Voix off v2 générée. PAS de musique : l'élève l'ajoute sur TikTok |
-| 7 | Montage | 🟡 | Épisode 1 (Kandicha) : out/legende-aicha-kandicha.mp4 (62 s), bug de la lune corrigé, l'élève n'a pas redit si c'était bon et est passée à l'épisode 2. Épisode 2 (l'Ankou, Bretagne) : texte validé (scripts/episodes/ankou.mjs), voix générée, 11 scènes montées (src/episodes/ankou/, composition « Ankou », 87 s), rendu out/legende-ankou.mp4 en cours / à envoyer |
+| 7 | Montage | 🟡 | Épisode 1 (Kandicha) : out/legende-aicha-kandicha.mp4 (62 s), bug de la lune corrigé, l'élève n'a pas redit si c'était bon et est passée à l'épisode 2. Épisode 2 (l'Ankou, Bretagne) : texte validé (scripts/episodes/ankou.mjs), voix générée, 11 scènes montées (src/episodes/ankou/, composition « Ankou », 87 s), rendue : out/legende-ankou.mp4 (87 s, -13,2 LUFS, contrôle image par image OK), envoyée, avis en attente |
 | 8 | Publication | ⬜ | Liens : |
 | 9 | Routine | ⬜ | |
 | 10 | Bilan | ⬜ | |
