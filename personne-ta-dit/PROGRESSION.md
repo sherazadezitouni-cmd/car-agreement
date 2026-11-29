@@ -26,6 +26,19 @@ Mode : Production (session Claude en ligne) · Plateformes : TikTok · Ordinateu
   Le rendu 3D n'est PAS faisable avec l'atelier (2D) ; la structure d'histoire, si.
 Le concept « Sam et son cerveau » (sketch + voix déjà générés) est en pause tant que l'élève n'a pas choisi.
 
+## Référence pour la vidéo n°2 (envoyée le 29/11 : « inspire-toi de cette vidéo pour la suivante »)
+@dreadarchives1, Hachishakusama (Japon), 177 s, en anglais. Ce qui la distingue des références précédentes :
+- Récit à la 1re personne (« j'ai appris cette règle trop tard ») : une vraie histoire avec des personnages secondaires
+  (grands-parents, oncles), des dialogues courts cités, plusieurs lieux.
+- Structure : règle + nom (0-15 s) → la rencontre (15-45) → la légende racontée par la grand-mère, en CARTES ILLUSTRÉES
+  façon vieux livre + carte du village (45-75) → les protections (sel, amulette, « n'ouvre pas avant 7 h ») et la nuit
+  enfermé : horloge, coups à la fenêtre, fausse voix du grand-père, le sel qui noircit (75-120) → la fuite en camionnette,
+  elle marche à côté (120-155) → épilogue qui glace : une statue est cassée, « ma chambre est au 2e étage » (155-177).
+- Visuel : décors détaillés et colorés, scènes de JOUR aussi (pas seulement la nuit), beaucoup de personnages, objets
+  qui changent (sel, amulette), sous-titres 2-3 mots avec un mot rouge, carton titre avec le nom.
+- On NE reprend PAS cette légende, ses personnages ni ses phrases : on garde la structure et les procédés.
+L'élève n'a pas répondu sur la vidéo n°1 corrigée (bug de la lune) : elle est passée directement à la suivante.
+
 ## Notes techniques (pour Claude)
 - Session en ligne : rendre avec `--browser-executable=/opt/pw-browsers/chromium`.
 - Bruitages copiés en local dans `public/sfx/` (remotion.media n'est pas joignable pendant le rendu).
