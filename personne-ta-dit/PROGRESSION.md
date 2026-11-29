@@ -1,11 +1,11 @@
-# Progression — Personne T'a Dit
+# Progression — L'Heure des Légendes (ancien nom de travail : Personne T'a Dit ; le dossier s'appelle encore personne-ta-dit)
 
 Mode : Production (session Claude en ligne) · Plateformes : TikTok · Ordinateur : Mac
 
 | # | Étape | Statut | Notes |
 |---|---|---|---|
 | 1 | Concept | ✅ | « Légendes du monde » (légendes qui font peur, 2e personne). Voir BIBLE-FORMAT.md. Abandonnés : éducatif argent, « Sam et son cerveau » |
-| 2 | Chaîne | 🟡 | Nom : Personne T'a Dit · @handle à vérifier (personnetadit) · compte TikTok PAS encore créé (chauffe 3 jours pas commencée). Logo : 3 propositions rendues (marque-export/logo-yeux.png, logo-serrure.png, logo-lune.png ; planche out/propositions-logo.png), choix en attente. Bio : 3 propositions données dans la conversation, choix en attente. L'ancien avatar.png (Sam pastel) est périmé |
+| 2 | Chaîne | 🟡 | NOM CHOISI : « L'Heure des Légendes » (@lheuredeslegendes à vérifier par l'élève sur TikTok ET YouTube, non vérifiable d'ici). L'élève veut aussi une chaîne YouTube (elle la crée elle-même) : le nom ne doit PAS évoquer seulement la nuit (légendes « tout court »). Comptes PAS encore créés. Logo : 3 propositions autour de l'heure (marque-export/logo-horloge.png, logo-livre.png, logo-sablier.png ; planche out/propositions-logo.png), choix en attente. Bio : à réécrire avec le nouveau nom. Reste aussi : description YouTube + bannière 2560×1440 |
 | 3 | Atelier | ✅ | Dossier : personne-ta-dit/ (branche claude/funny-darwin-ikigyn du dépôt car-agreement). Exemple rendu OK. Clé ElevenLabs enregistrée dans l'environnement « Studio video - Personne T'a Dit » : génération de voix et liste des voix OK (forfait payant actif). Musique non testée |
 | 4 | Univers visuel | ✅ | Style sombre à plat validé (src/legendes/Kandicha.tsx, aperçu out/apercu-legende.png). Avatar à refaire dans ce style (pas encore fait) |
 | 5 | Script épisode 1 | ✅ | Aïcha Kandicha v2 (règle + HISTOIRE du héros, écrite après le rejet de la v1, pas relue par l'élève avant montage) → scripts/episodes/kandicha.mjs |

@@ -1,4 +1,4 @@
-# Bible du format — Légendes du monde (chaîne : Personne T'a Dit, nom à confirmer)
+# Bible du format — L'Heure des Légendes (légendes du monde, de jour comme de nuit)
 
 ## Le concept en une phrase
 Chaque vidéo raconte une légende qui fait peur, d'un pays différent, à la deuxième personne :

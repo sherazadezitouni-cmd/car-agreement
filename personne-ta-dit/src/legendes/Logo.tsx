@@ -1,8 +1,11 @@
 import { AbsoluteFill } from "remotion";
 import { NUIT, policeLegende } from "./Kandicha";
 
-// Photo de profil de la chaîne (800×800, recadrée en rond par TikTok) : trois propositions dans l'univers « légendes ».
-export type VarianteLogo = "yeux" | "serrure" | "lune";
+// Photo de profil de la chaîne « L'Heure des Légendes » (800×800, recadrée en rond) : trois propositions autour de l'heure.
+export type VarianteLogo = "horloge" | "livre" | "sablier";
+
+const CREME = NUIT.lune;
+const ENCRE = "#04060f";
 
 const Fond: React.FC<{ readonly id: string }> = ({ id }) => (
   <>
@@ -11,59 +14,71 @@ const Fond: React.FC<{ readonly id: string }> = ({ id }) => (
         <stop offset="0" stopColor="#22306a" />
         <stop offset="1" stopColor="#060a1c" />
       </radialGradient>
-      <radialGradient id={`halo-${id}`} cx="0.5" cy="0.5" r="0.5">
-        <stop offset="0" stopColor="#f1e9cf" stopOpacity="0.45" />
-        <stop offset="1" stopColor="#f1e9cf" stopOpacity="0" />
-      </radialGradient>
     </defs>
     <rect width={800} height={800} fill={`url(#fond-${id})`} />
   </>
 );
 
-// A — Deux yeux rouges dans le noir, sous la lune.
-const Yeux: React.FC = () => (
+const Graduations: React.FC<{ readonly r: number; readonly couleur: string }> = ({ r, couleur }) => (
+  <>
+    {Array.from({ length: 12 }, (_, i) => (
+      <path key={i} d={`M0 ${-r} v${i % 3 === 0 ? 46 : 24}`} stroke={couleur} strokeWidth={i % 3 === 0 ? 16 : 9} strokeLinecap="round" transform={`rotate(${i * 30})`} />
+    ))}
+  </>
+);
+
+// A — L'horloge qui regarde : un cadran, deux aiguilles, et un œil rouge au centre.
+const Horloge: React.FC = () => (
   <svg width={800} height={800} viewBox="0 0 800 800">
     <Fond id="a" />
-    <circle cx={400} cy={250} r={230} fill="url(#halo-a)" />
-    <circle cx={400} cy={250} r={96} fill={NUIT.lune} />
-    <circle cx={368} cy={226} r={17} fill="#ddd4b6" />
-    <circle cx={432} cy={286} r={11} fill="#ddd4b6" />
-    <path d="M0 470 Q200 400 400 450 Q600 400 800 470 L800 800 L0 800 Z" fill="#04060f" />
-    <path d="M270 590 Q320 548 372 590 Q320 622 270 590 Z" fill={NUIT.rouge} />
-    <path d="M428 590 Q480 548 530 590 Q480 622 428 590 Z" fill={NUIT.rouge} />
-    <ellipse cx={321} cy={588} rx={9} ry={20} fill="#04060f" />
-    <ellipse cx={479} cy={588} rx={9} ry={20} fill="#04060f" />
+    <g transform="translate(400 400)">
+      <circle r={292} fill={CREME} />
+      <circle r={292} fill="none" stroke={ENCRE} strokeWidth={18} />
+      <Graduations r={258} couleur={ENCRE} />
+      <path d="M0 0 L0 -196" stroke={ENCRE} strokeWidth={20} strokeLinecap="round" transform="rotate(-52)" />
+      <path d="M0 0 L0 -138" stroke={ENCRE} strokeWidth={26} strokeLinecap="round" transform="rotate(62)" />
+      <path d="M-88 0 Q0 -66 88 0 Q0 66 -88 0 Z" fill={ENCRE} />
+      <circle r={34} fill={NUIT.rouge} />
+      <circle r={13} fill={ENCRE} />
+    </g>
   </svg>
 );
 
-// B — Le trou de serrure : quelque chose regarde de l'autre côté.
-const Serrure: React.FC = () => (
+// B — Le livre de légendes : un livre ouvert, et l'horloge qui se lève au-dessus comme un astre.
+const Livre: React.FC = () => (
   <svg width={800} height={800} viewBox="0 0 800 800">
     <Fond id="b" />
-    <circle cx={400} cy={400} r={300} fill="#04060f" />
-    <circle cx={400} cy={400} r={300} fill="none" stroke={NUIT.lune} strokeWidth={14} />
-    <path d="M400 190 A112 112 0 0 1 470 388 L506 610 L294 610 L330 388 A112 112 0 0 1 400 190 Z" fill={NUIT.lune} />
-    <path d="M330 300 Q400 248 470 300 Q400 344 330 300 Z" fill="#04060f" />
-    <circle cx={400} cy={298} r={24} fill={NUIT.rouge} />
-    <circle cx={400} cy={298} r={9} fill="#04060f" />
+    <g transform="translate(400 330)">
+      <circle r={178} fill={CREME} />
+      <Graduations r={156} couleur={ENCRE} />
+      <path d="M0 0 L0 -112" stroke={ENCRE} strokeWidth={16} strokeLinecap="round" transform="rotate(-52)" />
+      <path d="M0 0 L0 -80" stroke={NUIT.rouge} strokeWidth={20} strokeLinecap="round" transform="rotate(62)" />
+      <circle r={16} fill={ENCRE} />
+    </g>
+    {/* le livre ouvert */}
+    <path d="M400 500 Q280 440 130 470 L130 650 Q280 620 400 680 Z" fill="#f4ecd6" stroke={ENCRE} strokeWidth={14} strokeLinejoin="round" />
+    <path d="M400 500 Q520 440 670 470 L670 650 Q520 620 400 680 Z" fill="#e3d6b6" stroke={ENCRE} strokeWidth={14} strokeLinejoin="round" />
+    <path d="M190 520 Q290 500 360 540 M190 570 Q290 550 360 590 M440 540 Q510 500 610 520 M440 590 Q510 550 610 570" stroke={ENCRE} strokeWidth={8} fill="none" strokeLinecap="round" opacity={0.6} />
+    <path d="M400 500 V680" stroke={ENCRE} strokeWidth={10} />
   </svg>
 );
 
-// C — La lune et les initiales.
-const Lune: React.FC = () => (
+// C — Le sablier : le temps d'une légende, le sable est rouge.
+const Sablier: React.FC = () => (
   <svg width={800} height={800} viewBox="0 0 800 800">
     <Fond id="c" />
-    <circle cx={400} cy={400} r={330} fill="url(#halo-c)" />
-    <circle cx={400} cy={400} r={236} fill={NUIT.lune} />
-    <circle cx={300} cy={300} r={34} fill="#ddd4b6" />
-    <circle cx={520} cy={500} r={22} fill="#ddd4b6" />
-    <text x={400} y={470} textAnchor="middle" fontFamily={policeLegende} fontWeight={700} fontSize={200} letterSpacing={6} fill="#060a1c">
-      P<tspan fill={NUIT.rouge}>T</tspan>D
-    </text>
+    <circle cx={400} cy={400} r={300} fill={ENCRE} />
+    <circle cx={400} cy={400} r={300} fill="none" stroke={CREME} strokeWidth={14} />
+    <rect x={250} y={170} width={300} height={36} rx={14} fill={CREME} />
+    <rect x={250} y={594} width={300} height={36} rx={14} fill={CREME} />
+    <path d="M282 206 H518 Q518 330 420 400 Q518 470 518 594 H282 Q282 470 380 400 Q282 330 282 206 Z" fill="#12183a" stroke={CREME} strokeWidth={14} strokeLinejoin="round" />
+    <path d="M318 290 H482 Q470 350 406 392 H394 Q330 350 318 290 Z" fill={NUIT.rouge} />
+    <path d="M400 396 V540" stroke={NUIT.rouge} strokeWidth={10} />
+    <path d="M316 588 Q330 500 400 486 Q470 500 484 588 Z" fill={NUIT.rouge} />
   </svg>
 );
 
-const VARIANTES = { yeux: Yeux, serrure: Serrure, lune: Lune } as const;
+const VARIANTES = { horloge: Horloge, livre: Livre, sablier: Sablier } as const;
 
 export const Logo: React.FC<{ readonly variante: VarianteLogo }> = ({ variante }) => {
   const V = VARIANTES[variante];
@@ -74,10 +89,10 @@ export const Logo: React.FC<{ readonly variante: VarianteLogo }> = ({ variante }
   );
 };
 
-// Planche de comparaison : les trois logos, dans un rond comme sur TikTok, en grand et en tout petit.
+// Planche de comparaison : les trois logos, dans un rond comme sur TikTok et YouTube, en grand et en tout petit.
 export const PropositionsLogo: React.FC = () => (
   <AbsoluteFill style={{ background: "#101010", fontFamily: policeLegende }}>
-    {(["yeux", "serrure", "lune"] as const).map((v, i) => {
+    {(["horloge", "livre", "sablier"] as const).map((v, i) => {
       const V = VARIANTES[v];
       return (
         <div key={v} style={{ position: "absolute", left: 60 + i * 780, top: 60, width: 720, textAlign: "center" }}>
