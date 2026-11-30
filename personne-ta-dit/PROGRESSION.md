@@ -10,7 +10,7 @@ Mode : Production (session Claude en ligne) · Plateformes : TikTok · Ordinateu
 | 4 | Univers visuel | ✅ | Style sombre à plat validé (src/legendes/Kandicha.tsx, aperçu out/apercu-legende.png). Avatar à refaire dans ce style (pas encore fait) |
 | 5 | Script épisode 1 | ✅ | Aïcha Kandicha v2 (règle + HISTOIRE du héros, écrite après le rejet de la v1, pas relue par l'élève avant montage) → scripts/episodes/kandicha.mjs |
 | 6 | Voix et musique | ✅ | Narrateur = Antoine RINb2PsSYGXD07PG6mx3, vitesse 1.1. Voix off v2 générée. PAS de musique : l'élève l'ajoute sur TikTok |
-| 7 | Montage | 🟡 | Épisode 1 Kandicha : out/legende-aicha-kandicha.mp4 (62 s). Épisode 2 l'Ankou : out/legende-ankou.mp4 (87 s), envoyé, pas de retour de l'élève. Épisode 3 la Dame de midi (Pologne, légende de plein jour) : texte validé (scripts/episodes/midi.mjs), voix générée, 7 scènes montées (src/episodes/midi/, composition « DameDeMidi », 78 s, décors src/legendes/Champs.tsx), rendu out/legende-dame-de-midi.mp4 en cours / à envoyer |
+| 7 | Montage | 🟡 | Épisode 1 Kandicha : out/legende-aicha-kandicha.mp4 (62 s). Épisode 2 l'Ankou : out/legende-ankou.mp4 (87 s), envoyé, pas de retour de l'élève. Épisode 3 la Dame de midi (Pologne, légende de plein jour) : texte validé (scripts/episodes/midi.mjs), voix générée, 7 scènes montées (src/episodes/midi/, composition « DameDeMidi », 78 s, décors src/legendes/Champs.tsx), rendue : out/legende-dame-de-midi.mp4 (78 s, -13,4 LUFS, contrôle image par image OK), envoyée, avis en attente |
 | 8 | Publication | ⬜ | Liens : |
 | 9 | Routine | ⬜ | |
 | 10 | Bilan | ⬜ | |
