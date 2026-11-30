@@ -29,6 +29,41 @@ export const ENFANT: Look = {
   pantalon: "#2a3350",
 };
 
+// Le garçon de la moisson (quatorze ans) : chemise de lin, cheveux blonds en bataille.
+export const GARCON: Look = {
+  peau: "#e9c29b",
+  peauOmbre: "#d2a37b",
+  cheveux: "#c99a4a",
+  coiffure: "bataille",
+  haut: "#e8dfc8",
+  hautOmbre: "#cfc4a8",
+  pantalon: "#5b4a38",
+};
+
+// L'oncle : cheveux gris courts, chemise brique.
+export const ONCLE: Look = {
+  peau: "#d9a983",
+  peauOmbre: "#bf8c66",
+  cheveux: "#8f8f96",
+  coiffure: "court",
+  haut: "#a8513a",
+  hautOmbre: "#8a3f2c",
+  pantalon: "#3f3a35",
+  rides: true,
+};
+
+// Le médecin : blouse claire, lunettes.
+export const MEDECIN: Look = {
+  peau: "#e3c1a2",
+  peauOmbre: "#c9a283",
+  cheveux: "#3a2a22",
+  coiffure: "court",
+  haut: "#eef0f2",
+  hautOmbre: "#cfd4da",
+  pantalon: "#2a3350",
+  lunettes: true,
+};
+
 // La grand-mère : chignon gris, lunettes rondes, châle.
 export const GRAND_MERE: Look = {
   peau: "#e3c1a2",
@@ -116,7 +151,12 @@ export const PersoFace: React.FC<{
   readonly mains?: number;
   readonly yeuxFermes?: number;
   readonly sourire?: number;
-}> = ({ look, x, y, echelle = 1, peur = 0, regard = [0, 0], tete = 0, mains = 0, yeuxFermes = 0, sourire = 0 }) => {
+  // `parle` : la bouche s'ouvre et se ferme vite. `sueur` 0 → 1 : gouttes sur le front. `ligneCou` 0 → 1 : une fine ligne rouge autour du cou.
+  readonly parle?: boolean;
+  readonly sueur?: number;
+  readonly ligneCou?: number;
+  readonly chapeau?: string;
+}> = ({ look, x, y, echelle = 1, peur = 0, regard = [0, 0], tete = 0, mains = 0, yeuxFermes = 0, sourire = 0, parle = false, sueur = 0, ligneCou = 0, chapeau }) => {
   const frame = useCurrentFrame();
   const respire = Math.sin(frame / (14 - peur * 8)) * (3 + peur * 5);
   const cligne = yeuxFermes > 0.5 ? 0.06 : peur > 0.6 ? 1 : frame % 88 < 4 ? 0.12 : 1;
@@ -139,6 +179,7 @@ export const PersoFace: React.FC<{
         {look.chale ? <path d="M-236 -60 Q-240 -230 -150 -270 L0 -120 L150 -270 Q240 -230 236 -60 L120 0 L0 -60 L-120 0 Z" fill={look.chale} /> : null}
         <path d="M-90 -270 Q0 -214 90 -270 Q80 -306 0 -306 Q-80 -306 -90 -270 Z" fill={look.hautOmbre} />
         <rect x={-38} y={-330} width={76} height={70} fill={look.peauOmbre} />
+        {ligneCou > 0 ? <path d={`M-38 -296 Q0 -284 ${-38 + 76 * ligneCou} -296`} stroke="#e23b3b" strokeWidth={6} fill="none" strokeLinecap="round" /> : null}
         <g transform={`rotate(${tete} 0 -330)`}>
           <ellipse cx={-150} cy={-460} rx={22} ry={32} fill={look.peauOmbre} />
           <ellipse cx={150} cy={-460} rx={22} ry={32} fill={look.peauOmbre} />
@@ -157,12 +198,22 @@ export const PersoFace: React.FC<{
           ) : null}
           {look.rides ? <path d="M-104 -410 q14 10 26 0 M78 -410 q14 10 26 0 M-40 -560 q40 -10 80 0" stroke={look.peauOmbre} strokeWidth={5} fill="none" strokeLinecap="round" /> : null}
           <path d="M-6 -430 Q0 -410 10 -424" stroke={look.peauOmbre} strokeWidth={6} fill="none" strokeLinecap="round" />
-          {peur > 0.45 ? (
+          {parle ? (
+            <ellipse cx={0} cy={-366} rx={22} ry={6 + Math.abs(Math.sin(frame / 1.7)) * 20} fill="#3a1c1c" />
+          ) : peur > 0.45 ? (
             <ellipse cx={0} cy={-366} rx={16 + peur * 8} ry={8 + peur * 18} fill="#3a1c1c" />
           ) : (
             <path d={`M-26 ${-370 - sourire * 6} Q0 ${-362 + sourire * 20} 26 ${-370 - sourire * 6}`} stroke="#6b3d2e" strokeWidth={7} fill="none" strokeLinecap="round" />
           )}
-          {peur > 0.75 ? <path d="M118 -560 q14 22 0 34 q-14 -12 0 -34" fill="#9fd0e8" opacity={0.85} /> : null}
+          {peur > 0.75 || sueur > 0 ? <path d="M118 -560 q14 22 0 34 q-14 -12 0 -34" fill="#9fd0e8" opacity={0.85} /> : null}
+          {sueur > 0.5 ? <path d={`M-112 ${-540 + ((frame * 2) % 60)} q12 20 0 30 q-12 -10 0 -30`} fill="#9fd0e8" opacity={0.85} /> : null}
+          {chapeau ? (
+            <>
+              <ellipse cx={0} cy={-574} rx={230} ry={34} fill={chapeau} />
+              <path d="M-128 -580 Q-120 -700 0 -700 Q120 -700 128 -580 Z" fill={chapeau} />
+              <path d="M-128 -590 Q0 -566 128 -590" stroke="#8a5a3a" strokeWidth={16} fill="none" />
+            </>
+          ) : null}
         </g>
         {mains > 0 ? (
           <>
@@ -191,7 +242,9 @@ export const PersoProfil: React.FC<{
   readonly miroir?: boolean;
   readonly brasLeve?: number;
   readonly jupe?: boolean;
-}> = ({ look, x, y, echelle = 1, marche = 0, tete = 0, peur = 0, vitesse = 5.2, miroir = false, brasLeve = 0, jupe = false }) => {
+  readonly chapeau?: string;
+  readonly faucille?: boolean;
+}> = ({ look, x, y, echelle = 1, marche = 0, tete = 0, peur = 0, vitesse = 5.2, miroir = false, brasLeve = 0, jupe = false, chapeau, faucille = false }) => {
   const frame = useCurrentFrame();
   const ph = frame / vitesse;
   const s = Math.sin(ph) * marche;
@@ -225,8 +278,20 @@ export const PersoProfil: React.FC<{
               {look.lunettes ? <circle cx={0} cy={0} r={18} stroke="#2a2a33" strokeWidth={5} fill="none" /> : null}
             </g>
             {peur > 0.5 ? <ellipse cx={50} cy={-380} rx={7} ry={9} fill="#3a1c1c" /> : <path d="M40 -380 Q50 -376 58 -380" stroke="#6b3d2e" strokeWidth={4} fill="none" strokeLinecap="round" />}
+            {chapeau ? (
+              <>
+                <ellipse cx={8} cy={-454} rx={104} ry={15} fill={chapeau} />
+                <path d="M-46 -456 Q-42 -510 8 -510 Q58 -510 62 -456 Z" fill={chapeau} />
+              </>
+            ) : null}
           </g>
           <Membre x={4} y={-312} haut={brasDevant} bas={brasDevant + 12 + brasLeve * 10} l1={72} l2={66} couleur={look.haut} epaisseur={28} bout={look.peau} />
+          {faucille ? (
+            <g transform={`translate(${4 + Math.sin((brasDevant * Math.PI) / 180) * 72 + Math.sin(((brasDevant + 12) * Math.PI) / 180) * 66} ${-312 + Math.cos((brasDevant * Math.PI) / 180) * 72 + Math.cos(((brasDevant + 12) * Math.PI) / 180) * 66})`}>
+              <path d="M0 0 L20 -26" stroke="#5b3b25" strokeWidth={10} strokeLinecap="round" />
+              <path d="M20 -26 Q84 -70 96 4 Q70 -40 24 -18 Z" fill="#cfd6e4" />
+            </g>
+          ) : null}
         </g>
       </g>
     </g>

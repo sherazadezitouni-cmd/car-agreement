@@ -65,7 +65,7 @@ Chaque vidéo raconte une légende qui fait peur, d'un pays différent, à la de
 2. Le Kelpie (Écosse)
 3. La Llorona (Mexique)
 4. L'Ankou (Bretagne) — épisode 2 (fait)
-5. La Dame de midi (Pologne)
+5. La Dame de midi (Pologne) — épisode 3 (fait)
 6. La Banshee (Irlande)
 7. Le Wendigo (Canada, peuples algonquiens)
 8. Baba Yaga (Russie)
