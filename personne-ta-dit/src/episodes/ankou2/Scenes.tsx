@@ -27,11 +27,14 @@ const Dehors: React.FC<{ readonly charrette?: number }> = ({ charrette }) => (
 export const Regle: React.FC = () => {
   const s = voix.regle;
   const { b, frame } = useBlocs(s);
-  const xC = 300 + doux(frame, 0, b[4], 0, 700);
+  const xDe = (f: number) => 300 + doux(f, 0, b[4], 0, 700);
+  const xC = xDe(frame);
   const t = teteAnkou(1000);
+  // La caméra descend de la lande, SUIT la charrette pendant toute la phrase, puis file vers la fenêtre.
   const vue = glisse(frame, [
     [0, { x: 1300, y: 780, z: 0.95 }],
-    [b[2], { x: 1050, y: 1150, z: 1.25 }],
+    [b[1], { x: xDe(b[1]) + 160, y: 1150, z: 1.25 }],
+    [b[3] - 12, { x: xDe(b[3] - 12) + 120, y: 1160, z: 1.45 }],
     [b[3], { x: FENETRE.x + 48, y: 1110, z: 3 }],
     [b[4], { x: 1000, y: 1150, z: 1.9 }],
     [b[5], { x: t.x, y: t.y + 40, z: 2.9 }],
