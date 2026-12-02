@@ -44,7 +44,13 @@ Chaque vidéo raconte une légende qui fait peur, d'un pays différent, à la de
 - Respect des cultures : on raconte une légende, on ne se moque ni d'un pays ni d'une religion.
 - Peur par suggestion : pas de sang montré en gros plan, pas de violence détaillée.
 
-## Direction artistique
+## Direction artistique — STYLE 2 (à partir de l'épisode 4, d'après @dreadarchives1)
+- Petits personnages en pied (grosse tête ronde, petit corps, une coiffe reconnaissable) dans de grands décors détaillés et texturés (grain).
+- Très peu de coupes : une par scène de voix ; la caméra glisse et zoome doucement dans le décor.
+- Sous-titres petits, en minuscules, le mot prononcé s'allume en rouge.
+- Les pages du vieux livre restent la signature pour « ce que disait l'ancien ».
+
+## Direction artistique — style 1 (épisodes 1 à 3)
 - Dessin à plat, nuit : ciel #070b1d → #1b2752, lune crème #f1e9cf, silhouettes très sombres.
 - Une seule couleur vive : rouge #e23b3b pour le mot-clé du sous-titre.
 - Police : Oswald 700, majuscules, sous-titres de 2-3 mots en bas de l'écran.
@@ -62,7 +68,7 @@ Chaque vidéo raconte une légende qui fait peur, d'un pays différent, à la de
 
 ## Banque de sujets
 1. Aïcha Kandicha (Maroc) — épisode 1 (fait)
-2. Le Kelpie (Écosse)
+2. Le Kelpie (Écosse) — épisode 4 (fait, style 2)
 3. La Llorona (Mexique)
 4. L'Ankou (Bretagne) — épisode 2 (fait)
 5. La Dame de midi (Pologne) — épisode 3 (fait)
