@@ -1,4 +1,5 @@
 import { Composition, Folder, Still } from "remotion";
+import { CouvertureAnkou } from "./episodes/ankou/Couverture";
 import { ShortAnkou, dureeAnkou } from "./episodes/ankou/Short";
 import { CouvertureKandicha } from "./episodes/kandicha/Couverture";
 import { ShortKandicha, dureeKandicha } from "./episodes/kandicha/Short";
@@ -47,6 +48,7 @@ export const RemotionRoot: React.FC = () => {
         <Still id="DemoFaitAvec" component={DemoFaitAvec} width={1080} height={1920} />
       </Folder>
       <Folder name="Legendes">
+        <Composition id="CouvertureAnkou" component={CouvertureAnkou} durationInFrames={60} fps={30} width={1080} height={1920} />
         <Composition id="CouvertureKelpie" component={CouvertureKelpie} durationInFrames={60} fps={30} width={1080} height={1920} />
         <Composition id="Kelpie" component={ShortKelpie} durationInFrames={dureeKelpie(30)} fps={30} width={1080} height={1920} />
         <Composition id="CouvertureKandicha" component={CouvertureKandicha} durationInFrames={60} fps={30} width={1080} height={1920} />
