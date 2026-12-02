@@ -124,20 +124,10 @@ const Vagues: React.FC<{ readonly y: number }> = ({ y }) => {
 // 4. Ce que disait le grand-père : la caméra glisse d'une page du vieux livre à la suivante.
 export const GrandPere: React.FC = () => {
   const s = voix.grandpere;
-  const { b, frame } = useBlocs(s);
-  const centre = (k: number) => ({ x: k * 1100 + 540, y: 820, z: 1.02 });
-  const vue = glisse(frame, [
-    [0, centre(0)],
-    [b[1] - 8, centre(0)],
-    [b[1] + 4, centre(1)],
-    [b[2] - 8, centre(1)],
-    [b[2] + 4, centre(2)],
-    [b[3] - 8, centre(2)],
-    [b[3] + 4, centre(3)],
-    [b[4] - 8, centre(3)],
-    [b[4] + 4, centre(4)],
-    [b[4] + 60, { ...centre(4), z: 1.12 }],
-  ]);
+  const { b, i, frame } = useBlocs(s);
+  // On tourne les pages par des coupes nettes (un glissement rapide entre deux pages donnait des images abîmées au rendu) ;
+  // sur chaque page, la caméra avance très doucement.
+  const vue = { x: i * 1100 + 540, y: 820, z: 1.02 + (frame - b[i]) * 0.0012 };
   const plonge = doux(frame, b[4] + 8, b[4] + 50, 0, 1);
   return (
     <Monde scene={s} nom="grandpere" vue={vue} fond="#2a1a10" vignette={0.7}>

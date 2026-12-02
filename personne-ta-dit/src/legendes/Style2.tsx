@@ -136,7 +136,7 @@ export const Monde: React.FC<{
       <svg width={1080} height={1920} viewBox={`${cx - 540 / vue.z} ${cy - 960 / vue.z} ${1080 / vue.z} ${1920 / vue.z}`} style={{ position: "absolute", left: 0, top: 0 }}>
         {children}
       </svg>
-      <AbsoluteFill style={{ backgroundImage: `url(${staticFile("grain.png")})`, backgroundSize: "512px 512px", backgroundPosition: `${(frame % 3) * 170}px ${(frame % 2) * 230}px`, mixBlendMode: "overlay", opacity: 0.16 }} />
+      <AbsoluteFill style={{ backgroundImage: `url(${staticFile("grain.png")})`, backgroundSize: "512px 512px", mixBlendMode: "overlay", opacity: 0.16 }} />
       <AbsoluteFill style={{ background: `radial-gradient(ellipse at 50% 45%, transparent 48%, rgba(0,0,0,${vignette}) 100%)` }} />
       <AbsoluteFill style={{ background: flash ? flash[1] : "#fff", opacity: eclat }} />
       <AbsoluteFill style={{ background: "#000", opacity: noir }} />
