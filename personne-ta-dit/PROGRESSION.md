@@ -42,6 +42,9 @@ L'élève n'a pas répondu sur la vidéo n°1 corrigée (bug de la lune) : elle 
 ## Décision du 02/12 : STYLE 2 CONFIRMÉ
 L'élève a vu l'épisode 4 (le Kelpie) et a dit : « on reste sur ce style pour le futur ». Tous les prochains épisodes se font en style 2 (src/legendes/Style2.tsx). Couvertures : même gabarit pour tous (nom, règle avec un mot rouge, créature en grand, héros petit, étiquette du pays) dans couvertures/ ; faites : Kandicha, l'Ankou, Dame de midi, Kelpie (les quatre).
 
+## 02/12 (suite) : l'Ankou refait en style 2
+L'élève : « refais l'Ankou, les autres sont publiées » → Kandicha, Dame de midi et Kelpie sont EN LIGNE (comptes créés par l'élève ; identifiant exact non communiqué). L'Ankou v1 n'a pas été publié. Refonte : src/episodes/ankou2/ (composition « Ankou2 »), décors src/legendes/Bretagne2.tsx, même voix (src/voix/ankou2.ts = sous-titres en minuscules générés par scripts/sous-titres-minuscules.mjs), rendu out/legende-ankou-v2.mp4 (87 s) en cours / à envoyer. La couverture couvertures/ankou.png est encore dans l'ancien style.
+
 ## Notes techniques (pour Claude)
 - Session en ligne : rendre avec `--browser-executable=/opt/pw-browsers/chromium`.
 - Bruitages copiés en local dans `public/sfx/` (remotion.media n'est pas joignable pendant le rendu).

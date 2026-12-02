@@ -185,7 +185,7 @@ export const Charrette: React.FC<{
     <g transform={`translate(${x} ${y}) scale(${echelle})`}>
       <ellipse cx={120} cy={8} rx={520} ry={16} fill="#000" opacity={0.35} />
       <Cheval x={420} gros couleur={couleur} roule={roule} decalage={0} />
-      <Cheval x={520} gros={false} couleur={couleur === "#232a55" ? "#343c70" : "#1a1d30"} roule={roule} decalage={1.6} />
+      <Cheval x={520} gros={false} couleur={couleur === "#232a55" ? "#343c70" : couleur === "#46528e" ? "#5e6bb0" : "#1a1d30"} roule={roule} decalage={1.6} />
       <path d="M150 -190 L420 -220" stroke={couleur} strokeWidth={10} />
       <g transform={`translate(0 ${cahot})`}>
         {sansAnkou ? null : <Ankou x={-40} y={-200} echelle={0.95} tourne={tourne} chignon={chignon} yeux={yeux} />}

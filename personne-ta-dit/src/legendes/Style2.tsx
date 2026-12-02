@@ -130,7 +130,7 @@ export const Monde: React.FC<{
   });
   const cx = vue.x + dx / vue.z;
   const cy = vue.y + dy / vue.z;
-  const eclat = flash ? interpolate(frame, [flash[0], flash[0] + 2, flash[0] + 12], [0, 0.85, 0], SERRE) : 0;
+  const eclat = flash ? interpolate(frame, [flash[0], flash[0] + 2, flash[0] + 12], [0, flash[1] === "#ffffff" ? 0.85 : 0.4, 0], SERRE) : 0;
   return (
     <AbsoluteFill style={{ background: fond, overflow: "hidden" }}>
       <svg width={1080} height={1920} viewBox={`${cx - 540 / vue.z} ${cy - 960 / vue.z} ${1080 / vue.z} ${1920 / vue.z}`} style={{ position: "absolute", left: 0, top: 0 }}>
@@ -154,7 +154,10 @@ export type Tenue = {
   readonly haut: string;
   readonly bas: string;
   readonly cheveux: string;
-  readonly coiffe?: "casquette" | "bonnet" | "nattes" | "aucune";
+  readonly coiffe?: "casquette" | "bonnet" | "nattes" | "chignon" | "aucune";
+  // Rayures sur le haut (marinière) et châle sur les épaules.
+  readonly rayures?: string;
+  readonly chale?: string;
   readonly couleurCoiffe?: string;
   readonly barbe?: string;
   readonly lunettes?: boolean;
@@ -199,6 +202,8 @@ export const Petit: React.FC<{
         )}
         {/* corps */}
         <path d="M-40 -60 Q-44 -150 0 -154 Q44 -150 40 -60 Q0 -48 -40 -60 Z" fill={tenue.haut} stroke={C} strokeWidth={4} />
+        {tenue.rayures ? <path d="M-39 -128 H39 M-40 -104 H40 M-40 -80 H40" stroke={tenue.rayures} strokeWidth={9} /> : null}
+        {tenue.chale ? <path d="M-42 -100 Q-44 -150 0 -154 Q44 -150 42 -100 L0 -74 Z" fill={tenue.chale} stroke={C} strokeWidth={4} strokeLinejoin="round" /> : null}
         {/* bras */}
         {bras === "bas" ? (
           <>
@@ -236,6 +241,7 @@ export const Petit: React.FC<{
           ) : (
             <path d="M-60 -214 Q-64 -270 0 -270 Q64 -270 60 -214 Q30 -236 0 -232 Q-30 -236 -60 -214 Z" fill={tenue.cheveux} stroke={C} strokeWidth={4} />
           )}
+          {tenue.coiffe === "chignon" ? <circle cx={-6} cy={-282} r={24} fill={tenue.cheveux} stroke={C} strokeWidth={4} /> : null}
           {tenue.coiffe === "casquette" ? (
             <>
               <path d="M-62 -232 Q-58 -286 0 -286 Q58 -286 62 -232 Z" fill={tenue.couleurCoiffe} stroke={C} strokeWidth={4} />
