@@ -39,6 +39,9 @@ Le concept « Sam et son cerveau » (sketch + voix déjà générés) est en pau
 - On NE reprend PAS cette légende, ses personnages ni ses phrases : on garde la structure et les procédés.
 L'élève n'a pas répondu sur la vidéo n°1 corrigée (bug de la lune) : elle est passée directement à la suivante.
 
+## Décision du 02/12 : STYLE 2 CONFIRMÉ
+L'élève a vu l'épisode 4 (le Kelpie) et a dit : « on reste sur ce style pour le futur ». Tous les prochains épisodes se font en style 2 (src/legendes/Style2.tsx). Couvertures : même gabarit pour tous (nom, règle avec un mot rouge, créature en grand, héros petit, étiquette du pays) dans couvertures/ ; faites : Kandicha, Dame de midi, Kelpie ; reste l'Ankou.
+
 ## Notes techniques (pour Claude)
 - Session en ligne : rendre avec `--browser-executable=/opt/pw-browsers/chromium`.
 - Bruitages copiés en local dans `public/sfx/` (remotion.media n'est pas joignable pendant le rendu).
