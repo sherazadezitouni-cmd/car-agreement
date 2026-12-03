@@ -1,0 +1,42 @@
+{
+  "name": "studio-3d-atelier",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio",
+    "valider": "node tools/valider.mjs",
+    "planche": "node tools/planche.mjs",
+    "voix": "node tools/voix.mjs",
+    "rendu": "node tools/build-episode.mjs",
+    "typecheck": "tsc -p .",
+    "test": "node tools/qa.cjs selftest",
+    "audit": "node tools/qa.cjs audit"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^3.1.2",
+    "@react-three/fiber": "9.8.2",
+    "@react-three/postprocessing": "^3.2.1",
+    "@remotion/cli": "4.0.539",
+    "@remotion/google-fonts": "4.0.539",
+    "@remotion/media-utils": "4.0.539",
+    "@remotion/three": "4.0.539",
+    "postprocessing": "^6.39.3",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.539",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "@types/three": "0.180.0",
+    "typescript": "5.9.3",
+    "esbuild": "0.28.1"
+  },
+  "allowScripts": {
+    "esbuild@0.28.1": true,
+    "onnxruntime-node@1.21.0": true,
+    "protobufjs@7.6.6": true,
+    "sharp@0.34.5": true
+  }
+}

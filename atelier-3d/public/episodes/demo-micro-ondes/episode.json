@@ -1,0 +1,374 @@
+{
+ "slug": "demo-micro-ondes",
+ "title": "Le micro-ondes a été inventé par accident (Short)",
+ "format": "short",
+ "lang": "fr",
+ "banner": {
+  "top": "INVENTÉ PAR ACCIDENT",
+  "bottom": "LE MICRO-ONDES"
+ },
+ "voice": {
+  "id": "A_CHOISIR",
+  "provider": "elevenlabs",
+  "model": "eleven_v4",
+  "direction": "[français de France, conteur énergique et complice]",
+  "targetWpm": 190,
+  "tempoRange": [
+   1.0,
+   1.08
+  ],
+  "maxPause": 0.35
+ },
+ "music": [
+  {
+   "shot": 0,
+   "mood": "curious"
+  }
+ ],
+ "shots": [
+  {
+   "set": "void",
+   "vo": "Ton micro-ondes a été inventé… à cause d'une barre de chocolat.",
+   "actors": [
+    {
+     "id": "hero",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": 0,
+     "pose": "explain",
+     "face": "smirk",
+     "look": "camera",
+     "faces": [
+      {
+       "t": "@chocolat",
+       "face": "grin"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "pos": [
+     1.294,
+     1.63,
+     4.83
+    ],
+    "look": [
+     0.0,
+     1.364,
+     0.0
+    ],
+    "fov": 45,
+    "to": {
+     "pos": [
+      1.087,
+      1.63,
+      4.057
+     ],
+     "look": [
+      0.0,
+      1.391,
+      0.0
+     ]
+    }
+   },
+   "overlays": [
+    {
+     "type": "stamp",
+     "text": "PAR ACCIDENT",
+     "at": "@chocolat"
+    }
+   ],
+   "sfx": [
+    {
+     "t": "@chocolat",
+     "name": "pop"
+    }
+   ]
+  },
+  {
+   "set": "city",
+   "vo": "En 1945, Percy Spencer travaille sur des radars.",
+   "actors": [
+    {
+     "id": "scientist",
+     "pos": [
+      0,
+      0.15,
+      -8.5
+     ],
+     "rot": 0,
+     "pose": "explain",
+     "face": "focused",
+     "look": "camera"
+    }
+   ],
+   "camera": {
+    "pos": [
+     -2.463,
+     1.78,
+     -1.734
+    ],
+    "look": [
+     0.0,
+     1.459,
+     -8.5
+    ],
+    "fov": 42,
+    "to": {
+     "pos": [
+      -1.62,
+      1.78,
+      -1.485
+     ],
+     "look": [
+      0.0,
+      1.459,
+      -8.5
+     ]
+    }
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "ÉTATS-UNIS · 1945",
+     "at": "@1945"
+    }
+   ]
+  },
+  {
+   "set": "void",
+   "vo": "Un jour, il sent quelque chose couler dans sa poche.",
+   "actors": [
+    {
+     "id": "scientist",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": 10,
+     "pose": {
+      "reachR": {
+       "to": "pocket"
+      },
+      "head": [
+       25,
+       0,
+       0
+      ]
+     },
+     "face": "confused",
+     "faces": [
+      {
+       "t": "@couler",
+       "face": "surprised"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "pos": [
+     2.065,
+     1.43,
+     2.949
+    ],
+    "look": [
+     0.0,
+     1.419,
+     0.0
+    ],
+    "fov": 42,
+    "to": {
+     "pos": [
+      1.734,
+      1.43,
+      2.477
+     ],
+     "look": [
+      -0.0,
+      1.437,
+      0.0
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "t": "@couler",
+     "name": "gulp"
+    }
+   ]
+  },
+  {
+   "set": "void",
+   "vo": "Sa barre de chocolat a fondu. Sans feu, sans chaleur.",
+   "actors": [
+    {
+     "id": "scientist",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "rot": 0,
+     "pose": "shocked",
+     "face": "shocked",
+     "look": "camera"
+    }
+   ],
+   "camera": {
+    "pos": [
+     0.314,
+     1.43,
+     3.586
+    ],
+    "look": [
+     0.0,
+     1.419,
+     0.0
+    ],
+    "fov": 42,
+    "moveAt": [
+     0,
+     0.35
+    ],
+    "to": {
+     "pos": [
+      0.173,
+      1.43,
+      1.972
+     ],
+     "look": [
+      0.0,
+      1.469,
+      0.0
+     ]
+    }
+   },
+   "overlays": [
+    {
+     "type": "stamp",
+     "text": "FONDU !",
+     "at": "@fondu"
+    }
+   ],
+   "sfx": [
+    {
+     "t": "@fondu",
+     "name": "subdrop"
+    }
+   ]
+  },
+  {
+   "set": "home",
+   "vo": "Alors il teste avec du maïs… et le pop-corn éclate partout.",
+   "actors": [
+    {
+     "id": "scientist",
+     "pos": [
+      -2.4,
+      0,
+      0.5
+     ],
+     "rot": 0,
+     "pose": "cheer",
+     "face": "awe",
+     "faces": [
+      {
+       "t": "@eclate",
+       "face": "happy"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "pos": [
+     -3.694,
+     1.63,
+     5.33
+    ],
+    "look": [
+     -2.4,
+     1.364,
+     0.5
+    ],
+    "fov": 45,
+    "to": {
+     "pos": [
+      -3.979,
+      1.63,
+      6.392
+     ],
+     "look": [
+      -2.4,
+      1.328,
+      0.5
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "t": "@eclate",
+     "name": "pop"
+    }
+   ]
+  },
+  {
+   "vo": "Le premier micro-ondes pesait plus de trois cents kilos.",
+   "kind": "card",
+   "card": "stat",
+   "value": 340,
+   "unit": "KG",
+   "label": "LE PREMIER MICRO-ONDES (1947)"
+  },
+  {
+   "set": "home",
+   "vo": "Et toi, tu t'en sers pour réchauffer ta pizza. Abonne-toi pour d'autres inventions par accident.",
+   "actors": [
+    {
+     "id": "hero",
+     "pos": [
+      1.0,
+      0,
+      1.0
+     ],
+     "rot": -20,
+     "pose": "pointUp",
+     "face": "grin",
+     "look": "camera",
+     "hold": {
+      "L": "pizza"
+     }
+    }
+   ],
+   "camera": {
+    "pos": [
+     -0.231,
+     1.43,
+     4.383
+    ],
+    "look": [
+     1.0,
+     1.419,
+     1.0
+    ],
+    "fov": 42,
+    "to": {
+     "pos": [
+      -0.034,
+      1.43,
+      3.842
+     ],
+     "look": [
+      1.0,
+      1.437,
+      1.0
+     ]
+    }
+   },
+   "hold": 1.0
+  }
+ ]
+}
