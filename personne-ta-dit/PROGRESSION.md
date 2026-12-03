@@ -45,6 +45,9 @@ L'élève a vu l'épisode 4 (le Kelpie) et a dit : « on reste sur ce style pour
 ## 02/12 (suite) : l'Ankou refait en style 2
 L'élève : « refais l'Ankou, les autres sont publiées » → Kandicha, Dame de midi et Kelpie sont EN LIGNE (comptes créés par l'élève ; identifiant exact non communiqué). L'Ankou v1 n'a pas été publié. Refonte : src/episodes/ankou2/ (composition « Ankou2 »), décors src/legendes/Bretagne2.tsx, même voix (src/voix/ankou2.ts = sous-titres en minuscules générés par scripts/sous-titres-minuscules.mjs), rendue : out/legende-ankou-v2.mp4 (87 s, 35 Mo, -13,2 LUFS, aucune image suspecte), envoyée. Couverture couvertures/ankou.png refaite en style 2. Avis de l élève en attente.
 
+## 03/12 : épisode 5, le Chat de Noël (Islande)
+Référence envoyée : vidéo Krampus (@alexs.stories, 3 min 08). Repris : date + règle avec un objet + narrateur fautif + grand-mère protectrice + épilogue qui recommence. Texte validé (« a »), scripts/episodes/chat.mjs, voix générée (≈ 2 300 caractères, 2 min 05 de parole), src/episodes/chat/ (composition « ChatDeNoel », 131 s), décors src/legendes/Islande.tsx. Caméra : fonction `plan` (clé = « à partir de cette image, glisse vers cette vue ») — à préférer à `glisse` (qui ARRIVE à la clé, donc montre la phrase suivante trop tôt). Rendu out/legende-chat-de-noel.mp4 en cours / à envoyer. Couverture : à faire.
+
 ## Notes techniques (pour Claude)
 - Session en ligne : rendre avec `--browser-executable=/opt/pw-browsers/chromium`.
 - Bruitages copiés en local dans `public/sfx/` (remotion.media n'est pas joignable pendant le rendu).
