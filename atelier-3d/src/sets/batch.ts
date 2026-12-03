@@ -2,10 +2,11 @@
 // branché ici (voir docs/DECORS.md). Il est vide au départ.
 import type React from 'react';
 import type { SetDef } from './index';
+import { ISLANDE_PROPS, ISLANDE_SETS } from './islande';
 
 /** Un accessoire de sujet : `spec` = l'accessoire décrit dans episode.json (type, color, size…), `t` = le temps du plan en secondes. */
 export type BatchProp = (a: { spec: Record<string, unknown>; t: number; c?: string }) => React.ReactElement | null;
 
-export const BATCH_SETS: Record<string, SetDef> = {};
+export const BATCH_SETS: Record<string, SetDef> = { ...ISLANDE_SETS };
 
-export const BATCH_PROPS: Record<string, BatchProp> = {};
+export const BATCH_PROPS: Record<string, BatchProp> = { ...ISLANDE_PROPS };
