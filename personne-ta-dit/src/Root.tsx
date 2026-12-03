@@ -6,6 +6,7 @@ import { ShortAnkou2, dureeAnkou2 } from "./episodes/ankou2/Short";
 import { CouvertureKandicha } from "./episodes/kandicha/Couverture";
 import { ShortKandicha, dureeKandicha } from "./episodes/kandicha/Short";
 import { CouvertureKelpie } from "./episodes/kelpie/Couverture";
+import { CouvertureChat } from "./episodes/chat/Couverture";
 import { ShortChat, dureeChat } from "./episodes/chat/Short";
 import { ShortKelpie, dureeKelpie } from "./episodes/kelpie/Short";
 import { ShortKevin } from "./episodes/kevin/Short";
@@ -51,6 +52,7 @@ export const RemotionRoot: React.FC = () => {
         <Still id="DemoFaitAvec" component={DemoFaitAvec} width={1080} height={1920} />
       </Folder>
       <Folder name="Legendes">
+        <Composition id="CouvertureChat" component={CouvertureChat} durationInFrames={60} fps={30} width={1080} height={1920} />
         <Composition id="ChatDeNoel" component={ShortChat} durationInFrames={dureeChat(30)} fps={30} width={1080} height={1920} />
         <Composition id="CouvertureAnkou2" component={CouvertureAnkou2} durationInFrames={60} fps={30} width={1080} height={1920} />
         <Composition id="Ankou2" component={ShortAnkou2} durationInFrames={dureeAnkou2(30)} fps={30} width={1080} height={1920} />
