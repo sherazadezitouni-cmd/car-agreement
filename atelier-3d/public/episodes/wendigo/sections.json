@@ -1,0 +1,53 @@
+[
+ {
+  "id": "s01",
+  "shots": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18
+  ],
+  "voice_id": "RINb2PsSYGXD07PG6mx3",
+  "model": "eleven_v4",
+  "text": "[français de France, conteur grave, voix basse et inquiétante, lent] Au Canada, si quelqu'un t'appelle par ton prénom au fond des bois… ne réponds surtout pas. Même si c'est la voix de ta mère. Les peuples algonquiens l'appellent le Wendigo. Un géant maigre, plus grand que les arbres. La peau grise, collée sur les os. Et une faim qui ne s'arrête jamais. On raconte qu'il naît en hiver, quand un homme affamé mange un autre homme. Plus il mange, plus il grandit. Et plus il grandit… plus il a faim. Mais voici le pire. En 1879, au Canada, un trappeur cri, Swift Runner, a tué toute sa famille en plein hiver. Au juge, il a juré : « Ce n'était pas moi. C'était le Wendigo. » Il a été pendu le 20 décembre. Certains disent que le Wendigo imite les voix, pour te faire sortir. Et qu'une seule chose le tient à distance : le feu. Ce soir, tu es dans une cabane, perdue dans la forêt. Ton ami est sorti chercher du bois. Il y a une heure. Puis on frappe.",
+  "url": null,
+  "file": null
+ },
+ {
+  "id": "s02",
+  "shots": [
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30
+  ],
+  "voice_id": "RINb2PsSYGXD07PG6mx3",
+  "model": "eleven_v4",
+  "text": "[français de France, conteur grave, voix basse et inquiétante, lent] « Ouvre-moi… j'ai froid. » C'est sa voix. Ta main est déjà sur la poignée… quand tu regardes par la fenêtre. Ton ami est là-bas, sous les arbres. Il te sourit. Mais il est beaucoup trop grand. Tu jettes tout le bois dans le feu. Toute la nuit, la voix supplie derrière la porte. Au matin, on frappe encore. C'est ton ami. Le vrai. Il s'est perdu dans la tempête. Il s'assoit près du feu, il te regarde… et il murmure : « J'ai tellement faim. »",
+  "url": null,
+  "file": null
+ }
+]

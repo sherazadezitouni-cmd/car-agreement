@@ -120,7 +120,7 @@ const Foret: React.FC<SetProps> = ({ variant }) => {
       const x = -60 + rand() * 120, z = -50 + rand() * 80;
       // la clairière : rien autour de la cabane, ni entre la cabane et la lisière (z +11), ni au camp
       if (Math.abs(x) < 9 && z > -14 && z < 10) continue;
-      if (Math.abs(x - 34) < 6 && Math.abs(z - 4) < 6) continue;
+      if (Math.abs(x - 32) < 9 && z > -4 && z < 24) continue;
       out.push({ p: [x, 0, z], h: 9 + rand() * 9, c: rand() < 0.5 ? SAPIN : SAPIN_2 });
     }
     return out;
@@ -145,6 +145,12 @@ const Foret: React.FC<SetProps> = ({ variant }) => {
       {Array.from({ length: 12 }, (_, k) => (
         <Ball key={k} p={[1.6 + (k % 2 ? 0.25 : -0.25) + k * 0.12, 0.01, -3.2 + k * 1.1]} s={[0.14, 0.03, 0.26]} c="#6f7890" shadow={false} />
       ))}
+      {/* vieille clôture à la lisière (repère de taille pour « l'ami ») */}
+      {Array.from({ length: 9 }, (_, k) => (
+        <Box key={k} p={[-4.6 + k * 1.1, 0.6, 8.3 + (k % 3) * 0.05]} r={[0, 0, (k % 2 ? 0.05 : -0.04)]} s={[0.12, 1.2, 0.12]} c="#3a2c24" />
+      ))}
+      <Box p={[-0.2, 0.95, 8.3]} s={[9.2, 0.08, 0.06]} c="#3a2c24" />
+      <Box p={[-0.2, 0.5, 8.3]} r={[0, 0, 0.03]} s={[9.2, 0.07, 0.06]} c="#3a2c24" />
       <Cabane feu={variant} />
       <Camp />
       {arbres.map((a, k) => <Sapin key={k} p={a.p} h={a.h} c={a.c} />)}
@@ -348,7 +354,7 @@ export const Wendigo: BatchProp = ({ spec, t }) => {
                   </mesh>
                   <mesh position={[0, 0, 0.01]} scale={[0.09 * eyes + 0.0001, 0.07 * eyes + 0.0001, 1]}>
                     <circleGeometry args={[1, 24]} />
-                    <meshBasicMaterial color="#bfe0ff" transparent opacity={0.35 * eyes} toneMapped={false} depthWrite={false} />
+                    <meshBasicMaterial color="#bfe0ff" transparent opacity={0.15 * eyes} toneMapped={false} depthWrite={false} />
                   </mesh>
                 </group>
               ))}

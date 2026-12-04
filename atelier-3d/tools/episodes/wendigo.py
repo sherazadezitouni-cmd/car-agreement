@@ -64,7 +64,7 @@ def W(pos, rot=0, **kw):
 # Repères
 BOIS = [-4.0, 0, 17.0]            # forêt : le héros perdu entre les arbres morts
 CAMP = [33.0, 0, 7.0]             # forêt : le vieux camp du trappeur
-LISIERE = [-0.6, 0, 13.0]         # forêt : là où « l'ami » attend, face à la fenêtre
+LISIERE = [-0.6, 0, 9.0]         # forêt : là où « l'ami » attend, face à la fenêtre
 FENETRE_DEHORS = [-1.3, 1.5, -3.55]   # la fenêtre de la cabane, côté dehors
 ASSIS = [0.9, 0, -0.5]            # cabane : assis par terre près du feu
 PORTE_IN = [2.35, 0, 0.0]         # cabane : devant la porte, face à elle
@@ -86,8 +86,8 @@ S('foret', "ne réponds surtout pas.",
   sfx=[{'t': '@pas', 'name': 'heartbeat'}])
 
 S('foret', "Même si c'est la voix de ta mère.",
-  camera=cam([-3.0, 1.6, 14.0], [-10, 2.2, -2], 34, to={'pos': [-3.4, 1.6, 13.0], 'look': [-10, 2.4, -2]}),
-  props=[W([-10.5, 0, -1.5], 25, size=5.5, eyesAt='@mere', tilt=18)],
+  camera=cam([3.0, 1.6, 7.0], [-10, 3.0, -5], 34, to={'pos': [2.4, 1.6, 6.0], 'look': [-10, 3.2, -5]}),
+  props=[W([-10.5, 0, -5.0], 45, size=5.5, eyesAt='@mere', tilt=18)],
   sfx=[{'t': '@mere', 'name': 'subdrop'}])
 
 # 2. Le nom et le portrait.
@@ -103,12 +103,12 @@ S('foret', "Un géant maigre, plus grand que les arbres.",
   sfx=[{'t': 0.3, 'name': 'thud'}, {'t': 1.6, 'name': 'thud'}, {'t': 2.9, 'name': 'thud'}], fx={'shake': 0.35})
 
 S('foret', "La peau grise, collée sur les os.",
-  camera=cam([0.9, 4.6, 4.2], [0, 4.6, 1.0], 38, to={'pos': [0.5, 5.4, 3.4], 'look': [0, 5.6, 1.0]}),
+  camera=cam([1.6, 4.8, 7.5], [0, 5.0, 1.0], 40, to={'pos': [1.0, 5.2, 6.2], 'look': [0, 5.4, 1.0]}),
   props=[W([0, 0, 1.0], 0, size=7, eyesAt=0, tilt=14, lean=0.1)],
   sfx=[{'t': 0.2, 'name': 'rustle'}])
 
 S('foret', "Et une faim qui ne s'arrête jamais.",
-  camera=cam([0, 6.4, 3.0], [0, 6.35, 1.0], 36, to={'pos': [0, 6.4, 2.35], 'look': [0, 6.35, 1.0]}, moveAt=['@faim', '@faim+0.3']),
+  camera=cam([0, 6.2, 8.5], [0, 6.1, 1.0], 30, to={'pos': [0, 6.2, 6.0], 'look': [0, 6.1, 1.0]}, moveAt=['@faim', '@faim+0.3']),
   props=[W([0, 0, 1.0], 0, size=7, eyesAt=0, mouth=1.0, tilt=-6, lean=0.1)],
   sfx=[{'t': '@faim', 'name': 'subdrop'}], fx={'shake': 0.5})
 
@@ -161,13 +161,13 @@ S('cabane', "Et qu'une seule chose le tient à distance : le feu.",
 
 # 6. L'histoire : ce soir, la cabane.
 S('foret', "Ce soir, tu es dans une cabane, perdue dans la forêt.",
-  camera=cam([6, 9, 20], [0, 1.5, -6], 46, to={'pos': [9, 14, 28], 'look': [0, 1.5, -6]}),
+  camera=cam([3, 5, 9], [0, 1.6, -6], 46, to={'pos': [4, 8, 14], 'look': [0, 1.4, -6]}),
   sfx=[{'t': 0, 'name': 'wind', 'dur': 3.5}])
 
 S('cabane', "Ton ami est sorti chercher du bois. Il y a une heure.",
   [A('hero', [0.6, 0, -0.4], 40, pose='sitFloor', face='worried', look=[3, 1.1, 0],
      faces=[{'t': '@heure', 'face': 'scared'}])],
-  C([1.5, 1.2, 1.9], tete([0.6, 0, -0.4], assis=True, taille=0.75), 44, y=0.44, to=[1.3, 1.1, 1.4]),
+  C([1.7, 0.95, 2.4], tete([0.6, 0, -0.4], assis=True, taille=0.75), 44, y=0.46, to=[1.55, 0.95, 2.0]),
   sfx=[{'t': 0, 'name': 'crackle', 'dur': 3.5}])
 
 S('cabane', "Puis on frappe.",
@@ -176,32 +176,32 @@ S('cabane', "Puis on frappe.",
   fx={'shake': 0.6}, hold=0.6)
 
 S('cabane', "« Ouvre-moi… j'ai froid. »",
-  [A('hero', [1.0, 0, 0.6], 90, pose='scared', face='scared', look=[3, 1.4, 0])],
-  C([2.6, 1.5, 1.9], tete([1.0, 0, 0.6]), 44, to=[2.5, 1.5, 1.6]),
+  [A('hero', [0.3, 0, 0.6], 90, pose='scared', face='scared', look=[3, 1.4, 0])],
+  C([2.5, 1.55, 1.5], tete([0.3, 0, 0.6]), 44, to=[2.4, 1.55, 1.3]),
   sfx=[{'t': 0, 'name': 'swell'}])
 
 S('cabane', "C'est sa voix.",
-  [A('hero', [1.0, 0, 0.6], 90, pose='relaxed', face='surprised', look=[3, 1.4, 0])],
-  C([2.3, 1.55, 1.25], tete([1.0, 0, 0.6]), 40, to=[2.15, 1.55, 1.1]))
+  [A('hero', [0.3, 0, 0.6], 90, pose='relaxed', face='surprised', look=[3, 1.4, 0])],
+  C([2.2, 1.6, 1.0], tete([0.3, 0, 0.6]), 40, to=[2.0, 1.6, 0.95]))
 
 S('cabane', "Ta main est déjà sur la poignée…",
   [A('hero', PORTE_IN, 90, pose={'reachR': {'to': local(PORTE_IN, 90, POIGNEE)}}, face='worried', look=POIGNEE)],
-  C([2.75, 1.45, 1.5], tete(PORTE_IN), 44, y=0.42, to=[2.7, 1.4, 1.25]),
+  C([2.75, 1.5, 2.4], tete(PORTE_IN), 44, y=0.44, to=[2.7, 1.5, 2.1]),
   sfx=[{'t': '@poignee', 'name': 'click'}])
 
 S('cabane', "quand tu regardes par la fenêtre.",
   [A('hero', PORTE_IN, 90, pose={'reachR': {'to': local(PORTE_IN, 90, POIGNEE)}}, face='worried', look=[-3, 1.5, 0])],
-  C([0.9, 1.6, 0.9], tete(PORTE_IN), 40, to=[1.1, 1.6, 0.75]))
+  C([0.5, 1.65, 1.7], tete(PORTE_IN), 40, to=[0.7, 1.65, 1.5]))
 
 # Vue par la fenêtre : « l'ami » à la lisière, puis la révélation.
 S('foret', "Ton ami est là-bas, sous les arbres. Il te sourit.",
   [A('ami', LISIERE, 180, pose='relaxed', face='grin', look=FENETRE_DEHORS)],
-  cam(FENETRE_DEHORS, tete(LISIERE), 24, to={'pos': [-1.25, 1.5, -3.2], 'look': tete(LISIERE)}),
+  cam(FENETRE_DEHORS, [-0.6, 1.2, 9], 18, to={'pos': [-1.25, 1.5, -3.2], 'look': [-0.6, 1.25, 9]}),
   variant=0)
 
 S('foret', "Mais il est beaucoup trop grand.",
-  [A('ami', LISIERE, 180, pose='relaxed', face={'mouth': 1, 'open': 0.25, 'eyes': 1.35, 'pupils': 0.35}, look=FENETRE_DEHORS, scale=2.6)],
-  cam([-1.25, 0.6, -2.4], [-0.6, 3.4, 13], 46, to={'pos': [-1.3, 0.6, -3.6], 'look': [-0.6, 3.6, 13]}),
+  [A('ami', LISIERE, 180, pose='relaxed', face={'mouth': 1, 'open': 0.25, 'eyes': 1.35, 'pupils': 0.35}, look=FENETRE_DEHORS, scale=3.2)],
+  cam([-1.25, 1.5, -1.0], [-0.6, 3.3, 9], 50, to={'pos': [-1.3, 1.5, -3.0], 'look': [-0.6, 3.1, 9]}),
   sfx=[{'t': '@grand', 'name': 'subdrop'}], fx={'shake': 0.35})
 
 S('cabane', "Tu jettes tout le bois dans le feu.",
