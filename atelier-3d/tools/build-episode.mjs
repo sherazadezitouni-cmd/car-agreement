@@ -44,7 +44,7 @@ if (!args.includes('--no-audio')) run(q(WIN ? path.join(ROOT, '.venv', 'Scripts'
 
 const silent = path.join(OUT, 'video_silent.mp4');
 const frames = from !== undefined ? [`--frames=${Math.round(+from * fps)}-${Math.round(+to * fps) - 1}`] : [];
-run('npx', ['remotion', 'render', 'Episode', q(silent), `--props=${WIN ? q(JSON.stringify({ slug }).replace(/"/g, '\\"')) : JSON.stringify({ slug })}`, '--muted', '--concurrency=4', '--crf=14', '--log=error', ...frames]);
+run('npx', ['remotion', 'render', 'Episode', q(silent), `--props=${WIN ? q(JSON.stringify({ slug }).replace(/"/g, '\\"')) : JSON.stringify({ slug })}`, '--muted', '--concurrency=1', '--crf=14', '--log=error', ...frames]);
 
 // Every finished episode sits directly in final/, named by its title (e.g. "What If You Could Swap Places With Anyone.mp4"),
 // so all the videos can be browsed in one folder. A rebuild moves the previous cut to final/archive/<slug>_<date>.mp4.

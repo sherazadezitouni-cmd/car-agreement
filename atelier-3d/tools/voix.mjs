@@ -47,7 +47,7 @@ fs.mkdirSync(path.join(D, 'vo'), { recursive: true });
 const pairs = [];
 for (const s of todo) {
   const voice = Array.isArray(s.voice_id) ? s.voice_id[0] : s.voice_id;
-  const res = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${voice}?output_format=mp3_44100_192`, {
+  const res = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${voice}?output_format=mp3_44100_128`, {
     method: 'POST',
     headers: { 'xi-api-key': process.env.ELEVENLABS_API_KEY, 'Content-Type': 'application/json' },
     body: JSON.stringify({ text: s.text, model_id: ep.voice.model || 'eleven_v4', language_code: ep.lang || 'fr', ...(ep.voice.settings ? { voice_settings: ep.voice.settings } : {}) }),

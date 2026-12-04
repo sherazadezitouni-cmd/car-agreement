@@ -136,7 +136,30 @@ function pace(s) {
 const durOf = f => parseFloat(sh('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'default=nw=1:nk=1', f]).stdout);
 
 /** Whisper word timestamps for one wav, transcribed in < 25 s pieces split at pauses. */
+// Variante sans téléchargement de modèle (réseau qui bloque huggingface.co) : ALIGN=elevenlabs utilise
+// la reconnaissance vocale d'ElevenLabs (scribe_v1), qui renvoie déjà l'heure de chaque mot.
+async function transcribeElevenLabs(wav) {
+  const dur = durOf(wav);
+  const form = new FormData();
+  form.append('model_id', 'scribe_v1');
+  form.append('language_code', LANG === 'fr' ? 'fra' : 'eng');
+  form.append('timestamps_granularity', 'word');
+  form.append('file', new Blob([fs.readFileSync(wav)], { type: 'audio/wav' }), path.basename(wav));
+  const res = await fetch('https://api.elevenlabs.io/v1/speech-to-text', { method: 'POST', headers: { 'xi-api-key': process.env.ELEVENLABS_API_KEY || '' }, body: form });
+  if (!res.ok) throw new Error(`ElevenLabs STT ${res.status} ${await res.text()}`);
+  const out = await res.json();
+  const words = [];
+  for (const c of out.words || []) {
+    if (c.type && c.type !== 'word') continue;
+    const raw = LANG === 'fr' ? c.text.replace(/(\d)[\s\u202f.](?=\d{3})/g, '$1').replace(/%/g, ' pour cent').replace(/€/g, ' euros') : c.text.replace(/,(?=\d{3})/g, '');
+    const w = (LANG === 'fr' ? numbersToWordsFr : numbersToWords)(norm(raw));
+    if (w) words.push({ w, t0: c.start, t1: c.end ?? c.start + 0.3 });
+  }
+  return { words, dur };
+}
+
 async function transcribe(asr, wav) {
+  if (asr === 'elevenlabs') return transcribeElevenLabs(wav);
   const pcm = sh('ffmpeg', ['-v', 'error', '-i', wav, '-f', 'f32le', '-ac', '1', '-ar', '16000', '-'], { encoding: 'buffer' }).stdout;
   const audio = new Float32Array(pcm.buffer, pcm.byteOffset, pcm.byteLength / 4);
   const dur = audio.length / 16000;
@@ -306,7 +329,7 @@ if (cmd === 'sections') {
     process.exit(1);
   }
   const { pipeline } = await import('@huggingface/transformers');
-  const asr = await pipeline('automatic-speech-recognition', LANG === 'en' ? 'Xenova/whisper-small.en' : 'Xenova/whisper-small', { dtype: 'fp32' });
+  const asr = process.env.ALIGN === 'elevenlabs' ? 'elevenlabs' : await pipeline('automatic-speech-recognition', LANG === 'en' ? 'Xenova/whisper-small.en' : 'Xenova/whisper-small', { dtype: 'fp32' });
   const sectionDur = [], shotOffset = {}, allWords = [];
   for (const [k, s] of secs.entries()) {
     const wav = path.join(DIR, s.file);
