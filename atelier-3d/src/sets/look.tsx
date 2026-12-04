@@ -56,6 +56,17 @@ export const PALETTES: Record<string, Palette> = {
     hemiSky: '#4a4f86', hemiGround: '#221c24', hemi: 1.5, key: '#ffbb78', keyInt: 1.1, keyDir: [0.6, 0.55, 0.5],
     rim: '#ffc286', rimAmbient: 0.45, windows: '#2a3d6e', windowsLit: true,
   },
+  // « L'Heure des Légendes » : forêt d'horreur (nuit sans lune, brouillard serré) et cabane éclairée par le feu.
+  horreur: {
+    skyTop: '#05070f', skyHorizon: '#2a3852', skyBottom: '#2a3852', fog: '#26334c', fogNear: 6, fogFar: 52,
+    hemiSky: '#5a6e9a', hemiGround: '#141824', hemi: 1.9, key: '#a9bde6', keyInt: 1.1, keyDir: [0.3, 0.8, -0.45],
+    rim: '#c2d2f2', rimAmbient: 0.55, windows: '#ff9a3c', windowsLit: true,
+  },
+  cabane: {
+    skyTop: '#020308', skyHorizon: '#0c111d', skyBottom: '#0c111d', fog: '#0d0807', fogNear: 9, fogFar: 26,
+    hemiSky: '#3a2a22', hemiGround: '#0e0806', hemi: 0.75, key: '#ff9448', keyInt: 0.6, keyDir: [0.1, 0.45, -0.9],
+    rim: '#ffa65c', rimAmbient: 0.45, windows: '#0b1020', windowsLit: false,
+  },
   void: {
     skyTop: '#0e1428', skyHorizon: '#1d2846', skyBottom: '#1d2846', fog: '#141c33', fogNear: 12, fogFar: 45,
     hemiSky: '#4a5a8c', hemiGround: '#141a2c', hemi: 1.7, key: '#fff0d6', keyInt: 1.3, keyDir: [0.5, 0.7, 0.4],

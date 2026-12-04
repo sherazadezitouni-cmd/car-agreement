@@ -150,7 +150,7 @@ export type ShotFx = {
   speedLines?: string; // actor id
   trail?: string; // afterimage trail behind actor id
   particles?: 'dust' | 'snow' | 'rain' | 'sparks' | 'embers' | 'stars';
-  grade?: 'none' | 'warm' | 'cool' | 'desat' | 'mono' | 'dream' | 'night' | 'danger' | 'flashback';
+  grade?: 'none' | 'warm' | 'cool' | 'desat' | 'mono' | 'dream' | 'night' | 'danger' | 'flashback' | 'horreur';
   slowmo?: boolean;
   vignette?: number;
   shake?: number;

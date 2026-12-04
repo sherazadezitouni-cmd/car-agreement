@@ -226,7 +226,10 @@ export function evalShot(ctx: ShotCtx, t: number, cast: Record<string, CastMembe
     const path = p.follow || !p.path ? undefined : p.path.map(k => ({ ...k, t: cue(k.t as number | string, words, 0) }));
     // `from` / `until`: the prop only exists in that window (splashes appearing as a cup tips, a caught object handed over)
     const vis = p as { from?: number | string; until?: number | string };
-    return { ...p, pos, path, ...(ignite !== undefined ? { ignite: cue(ignite, words, 0) } : {}),
+    // any other spec field written as a word cue ("eyesAt": "@yeux") resolves to that word's time (subject props)
+    const cues: Record<string, number> = {};
+    for (const [k, v] of Object.entries(p)) if (typeof v === 'string' && v.startsWith('@') && k !== 'ignite' && k !== 'from' && k !== 'until') cues[k] = cue(v, words, 0);
+    return { ...p, ...cues, pos, path, ...(ignite !== undefined ? { ignite: cue(ignite, words, 0) } : {}),
       ...(vis.from !== undefined ? { from: cue(vis.from, words, 0) } : {}), ...(vis.until !== undefined ? { until: cue(vis.until, words, 1e9) } : {}) } as PropSpec;
   });
   return { setKey, def, palKey, actors, states, byId, cam, swap, frozen, props, flow, camOut };

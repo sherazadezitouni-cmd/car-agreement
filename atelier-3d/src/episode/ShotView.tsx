@@ -31,6 +31,7 @@ const GRADES: Record<string, string> = {
   night: 'saturate(0.85) brightness(0.9) hue-rotate(10deg)',
   danger: 'saturate(1.2) sepia(0.25) hue-rotate(-25deg) contrast(1.08)',
   flashback: 'sepia(0.45) saturate(0.8) contrast(0.95) brightness(1.05)',
+  horreur: 'saturate(0.7) contrast(1.12)',
 };
 
 const moteGeo = new THREE.SphereGeometry(1, 6, 4);
