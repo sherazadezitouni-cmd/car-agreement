@@ -1,0 +1,1856 @@
+{
+ "slug": "wendigo",
+ "title": "Le Wendigo",
+ "format": "short",
+ "lang": "fr",
+ "banner": {
+  "top": "L'HEURE DES LÉGENDES",
+  "bottom": "LE WENDIGO"
+ },
+ "cast": {
+  "hero": {
+   "name": "Toi",
+   "top": "jacket",
+   "topColor": "#d98b2b",
+   "accent": "#f6e7c6",
+   "bottom": "pants",
+   "bottomColor": "#2a3350",
+   "shoes": "#e9e4da",
+   "hat": "beanie",
+   "hatColor": "#3b3f4a"
+  },
+  "ami": {
+   "name": "Ton ami",
+   "top": "jacket",
+   "topColor": "#3f6b8a",
+   "accent": "#d9e2f2",
+   "bottom": "pants",
+   "bottomColor": "#2b2f3a",
+   "shoes": "#5a3e33",
+   "hat": "beanie",
+   "hatColor": "#7a2f2a"
+  },
+  "trappeur": {
+   "name": "Le trappeur",
+   "top": "coat",
+   "topColor": "#5b4636",
+   "accent": "#c8b58f",
+   "bottom": "pants",
+   "bottomColor": "#3a3430",
+   "shoes": "#2b2622",
+   "hair": "long"
+  }
+ },
+ "voice": {
+  "id": "RINb2PsSYGXD07PG6mx3",
+  "provider": "elevenlabs",
+  "model": "eleven_v4",
+  "direction": "[français de France, conteur grave, voix basse et inquiétante, lent]",
+  "targetWpm": 165,
+  "tempoRange": [
+   1.0,
+   1.06
+  ],
+  "maxPause": 0.45
+ },
+ "music": [
+  {
+   "shot": 0,
+   "mood": "none"
+  }
+ ],
+ "shots": [
+  {
+   "set": "foret",
+   "vo": "Au Canada, si quelqu'un t'appelle par ton prénom au fond des bois…",
+   "actors": [
+    {
+     "id": "hero",
+     "pos": [
+      -4.0,
+      0,
+      17.0
+     ],
+     "rot": 160,
+     "pose": "relaxed",
+     "face": "worried",
+     "gait": "walk",
+     "path": [
+      {
+       "t": 0,
+       "pos": [
+        -4.0,
+        0,
+        17.0
+       ]
+      },
+      {
+       "t": 3.2,
+       "pos": [
+        -3.4,
+        0,
+        15.2
+       ]
+      }
+     ],
+     "faces": [
+      {
+       "t": "@prenom",
+       "face": "scared"
+      }
+     ],
+     "poses": [
+      {
+       "t": "@prenom",
+       "pose": "scared"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "pos": [
+     -1.0,
+     2.2,
+     21.5
+    ],
+    "look": [
+     -3.8,
+     1.3,
+     15.5
+    ],
+    "fov": 40,
+    "to": {
+     "pos": [
+      -1.6,
+      1.9,
+      20.0
+     ],
+     "look": [
+      -3.6,
+      1.3,
+      15.2
+     ]
+    }
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "CANADA",
+     "at": "@canada"
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0,
+     "name": "wind",
+     "dur": 3
+    },
+    {
+     "t": "@prenom",
+     "name": "swell"
+    }
+   ],
+   "fx": {
+    "particles": "snow",
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "foret",
+   "vo": "ne réponds surtout pas.",
+   "actors": [
+    {
+     "id": "hero",
+     "pos": [
+      -3.4,
+      0,
+      15.2
+     ],
+     "rot": 160,
+     "pose": "scared",
+     "face": "scared",
+     "look": [
+      -8,
+      1.8,
+      4
+     ]
+    }
+   ],
+   "camera": {
+    "pos": [
+     -3.4,
+     1.43,
+     11.6
+    ],
+    "look": [
+     -3.4,
+     1.419,
+     15.2
+    ],
+    "fov": 42,
+    "to": {
+     "pos": [
+      -3.4,
+      1.43,
+      12.176
+     ],
+     "look": [
+      -3.4,
+      1.437,
+      15.2
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "t": "@pas",
+     "name": "heartbeat"
+    }
+   ],
+   "fx": {
+    "particles": "snow",
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "foret",
+   "vo": "Même si c'est la voix de ta mère.",
+   "camera": {
+    "pos": [
+     -3.0,
+     1.6,
+     14.0
+    ],
+    "look": [
+     -10,
+     2.2,
+     -2
+    ],
+    "fov": 34,
+    "to": {
+     "pos": [
+      -3.4,
+      1.6,
+      13.0
+     ],
+     "look": [
+      -10,
+      2.4,
+      -2
+     ]
+    }
+   },
+   "props": [
+    {
+     "type": "wendigo",
+     "pos": [
+      -10.5,
+      0,
+      -1.5
+     ],
+     "rot": 25,
+     "size": 5.5,
+     "eyesAt": "@mere",
+     "tilt": 18
+    }
+   ],
+   "sfx": [
+    {
+     "t": "@mere",
+     "name": "subdrop"
+    }
+   ],
+   "fx": {
+    "particles": "snow",
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "foret",
+   "vo": "Les peuples algonquiens l'appellent le Wendigo.",
+   "camera": {
+    "pos": [
+     0.5,
+     0.6,
+     9.5
+    ],
+    "look": [
+     0,
+     4.2,
+     1.5
+    ],
+    "fov": 46,
+    "to": {
+     "pos": [
+      0.4,
+      0.5,
+      8.2
+     ],
+     "look": [
+      0,
+      4.4,
+      1.5
+     ]
+    }
+   },
+   "props": [
+    {
+     "type": "wendigo",
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "rot": 0,
+     "size": 6.5,
+     "eyesAt": 0.4,
+     "tilt": -10,
+     "lean": 0.25
+    }
+   ],
+   "overlays": [
+    {
+     "type": "stamp",
+     "text": "LE WENDIGO",
+     "at": "@wendigo"
+    }
+   ],
+   "sfx": [
+    {
+     "t": "@wendigo",
+     "name": "boom"
+    }
+   ],
+   "fx": {
+    "shake": 0.3,
+    "particles": "snow",
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "foret",
+   "vo": "Un géant maigre, plus grand que les arbres.",
+   "camera": {
+    "pos": [
+     2,
+     2.0,
+     30
+    ],
+    "look": [
+     0,
+     9,
+     6
+    ],
+    "fov": 50,
+    "to": {
+     "pos": [
+      2,
+      1.6,
+      36
+     ],
+     "look": [
+      0,
+      10,
+      6
+     ]
+    }
+   },
+   "props": [
+    {
+     "type": "wendigo",
+     "pos": [
+      0,
+      0,
+      6
+     ],
+     "rot": 0,
+     "size": 19,
+     "eyesAt": 0,
+     "walk": 0.35,
+     "path": [
+      {
+       "t": 0,
+       "pos": [
+        -2,
+        0,
+        4
+       ]
+      },
+      {
+       "t": 4,
+       "pos": [
+        1,
+        0,
+        7
+       ]
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.3,
+     "name": "thud"
+    },
+    {
+     "t": 1.6,
+     "name": "thud"
+    },
+    {
+     "t": 2.9,
+     "name": "thud"
+    }
+   ],
+   "fx": {
+    "shake": 0.35,
+    "particles": "snow",
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "foret",
+   "vo": "La peau grise, collée sur les os.",
+   "camera": {
+    "pos": [
+     0.9,
+     4.6,
+     4.2
+    ],
+    "look": [
+     0,
+     4.6,
+     1.0
+    ],
+    "fov": 38,
+    "to": {
+     "pos": [
+      0.5,
+      5.4,
+      3.4
+     ],
+     "look": [
+      0,
+      5.6,
+      1.0
+     ]
+    }
+   },
+   "props": [
+    {
+     "type": "wendigo",
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "rot": 0,
+     "size": 7,
+     "eyesAt": 0,
+     "tilt": 14,
+     "lean": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.2,
+     "name": "rustle"
+    }
+   ],
+   "fx": {
+    "particles": "snow",
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "foret",
+   "vo": "Et une faim qui ne s'arrête jamais.",
+   "camera": {
+    "pos": [
+     0,
+     6.4,
+     3.0
+    ],
+    "look": [
+     0,
+     6.35,
+     1.0
+    ],
+    "fov": 36,
+    "to": {
+     "pos": [
+      0,
+      6.4,
+      2.35
+     ],
+     "look": [
+      0,
+      6.35,
+      1.0
+     ]
+    },
+    "moveAt": [
+     "@faim",
+     "@faim+0.3"
+    ]
+   },
+   "props": [
+    {
+     "type": "wendigo",
+     "pos": [
+      0,
+      0,
+      1.0
+     ],
+     "rot": 0,
+     "size": 7,
+     "eyesAt": 0,
+     "mouth": 1.0,
+     "tilt": -6,
+     "lean": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "t": "@faim",
+     "name": "subdrop"
+    }
+   ],
+   "fx": {
+    "shake": 0.5,
+    "particles": "snow",
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "foret",
+   "vo": "On raconte qu'il naît en hiver, quand un homme affamé mange un autre homme.",
+   "actors": [
+    {
+     "id": "trappeur",
+     "pos": [
+      33.0,
+      0,
+      7.0
+     ],
+     "rot": 200,
+     "pose": "sitFloor",
+     "face": "tired",
+     "look": [
+      33,
+      0.3,
+      9
+     ]
+    }
+   ],
+   "camera": {
+    "pos": [
+     30.0,
+     2.4,
+     13.0
+    ],
+    "look": [
+     33.3,
+     0.9,
+     7.0
+    ],
+    "fov": 42,
+    "to": {
+     "pos": [
+      31.0,
+      2.0,
+      11.0
+     ],
+     "look": [
+      33.2,
+      0.9,
+      7.0
+     ]
+    }
+   },
+   "fx": {
+    "grade": "desat",
+    "particles": "snow"
+   },
+   "sfx": [
+    {
+     "t": 0,
+     "name": "wind",
+     "dur": 4
+    }
+   ]
+  },
+  {
+   "set": "foret",
+   "vo": "Plus il mange, plus il grandit.",
+   "camera": {
+    "pos": [
+     0,
+     1.2,
+     16
+    ],
+    "look": [
+     0,
+     3.2,
+     2
+    ],
+    "fov": 44,
+    "to": {
+     "pos": [
+      0,
+      0.9,
+      14
+     ],
+     "look": [
+      0,
+      4.2,
+      2
+     ]
+    }
+   },
+   "props": [
+    {
+     "type": "wendigo",
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "rot": 0,
+     "size": 5,
+     "walk": 0.5,
+     "eyesAt": 0,
+     "path": [
+      {
+       "t": 0,
+       "pos": [
+        0,
+        0,
+        -2
+       ]
+      },
+      {
+       "t": 3,
+       "pos": [
+        0,
+        0,
+        4
+       ]
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.4,
+     "name": "thud"
+    },
+    {
+     "t": 1.3,
+     "name": "thud"
+    },
+    {
+     "t": 2.2,
+     "name": "thud"
+    }
+   ],
+   "fx": {
+    "particles": "snow",
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "foret",
+   "vo": "Et plus il grandit… plus il a faim.",
+   "camera": {
+    "pos": [
+     0,
+     0.6,
+     11
+    ],
+    "look": [
+     0,
+     7.5,
+     2
+    ],
+    "fov": 52,
+    "to": {
+     "pos": [
+      0,
+      0.5,
+      9.5
+     ],
+     "look": [
+      0,
+      8.5,
+      2
+     ]
+    }
+   },
+   "props": [
+    {
+     "type": "wendigo",
+     "pos": [
+      0,
+      0,
+      2
+     ],
+     "rot": 0,
+     "size": 11,
+     "eyesAt": 0,
+     "reach": "@faim",
+     "mouth": 0.9,
+     "lean": 0.35
+    }
+   ],
+   "sfx": [
+    {
+     "t": "@faim",
+     "name": "subdrop"
+    }
+   ],
+   "fx": {
+    "shake": 0.45,
+    "particles": "snow",
+    "grade": "horreur"
+   }
+  },
+  {
+   "vo": "Mais voici le pire.",
+   "kind": "card",
+   "card": "punch",
+   "lines": [
+    {
+     "text": "MAIS VOICI"
+    },
+    {
+     "text": "LE PIRE",
+     "color": "#e23b3b"
+    }
+   ]
+  },
+  {
+   "set": "foret",
+   "vo": "En 1879, au Canada, un trappeur cri, Swift Runner, a tué toute sa famille en plein hiver.",
+   "actors": [
+    {
+     "id": "trappeur",
+     "pos": [
+      30,
+      0,
+      12
+     ],
+     "rot": 160,
+     "gait": "walk",
+     "face": "tired",
+     "path": [
+      {
+       "t": 0,
+       "pos": [
+        30,
+        0,
+        12
+       ]
+      },
+      {
+       "t": 5.5,
+       "pos": [
+        32.4,
+        0,
+        8.6
+       ]
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "pos": [
+     26.5,
+     3.0,
+     17.5
+    ],
+    "look": [
+     31,
+     1.0,
+     9
+    ],
+    "fov": 40,
+    "to": {
+     "pos": [
+      27.5,
+      2.6,
+      15.5
+     ],
+     "look": [
+      32,
+      1.0,
+      8.6
+     ]
+    }
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "CANADA · 1879",
+     "at": "@1879"
+    }
+   ],
+   "fx": {
+    "grade": "flashback",
+    "particles": "snow"
+   },
+   "sfx": [
+    {
+     "t": 0,
+     "name": "footsteps",
+     "dur": 5
+    }
+   ]
+  },
+  {
+   "set": "foret",
+   "vo": "Au juge, il a juré : « Ce n'était pas moi. C'était le Wendigo. »",
+   "actors": [
+    {
+     "id": "trappeur",
+     "pos": [
+      32.4,
+      0,
+      8.6
+     ],
+     "rot": 160,
+     "pose": "relaxed",
+     "face": {
+      "eyes": 1.3,
+      "pupils": 0.5,
+      "mouth": -0.2,
+      "brow": 0.6
+     },
+     "look": "camera",
+     "talk": [
+      [
+       "@moi",
+       "@wendigo+0.5"
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "pos": [
+     32.901,
+     1.43,
+     5.035
+    ],
+    "look": [
+     32.4,
+     1.419,
+     8.6
+    ],
+    "fov": 42,
+    "to": {
+     "pos": [
+      32.821,
+      1.43,
+      5.605
+     ],
+     "look": [
+      32.4,
+      1.437,
+      8.6
+     ]
+    }
+   },
+   "props": [
+    {
+     "type": "wendigo",
+     "pos": [
+      35.5,
+      0,
+      0.5
+     ],
+     "rot": 200,
+     "size": 7,
+     "eyesAt": "@wendigo",
+     "tilt": 15
+    }
+   ],
+   "fx": {
+    "grade": "flashback",
+    "particles": "snow"
+   },
+   "sfx": [
+    {
+     "t": "@wendigo",
+     "name": "subdrop"
+    }
+   ]
+  },
+  {
+   "vo": "Il a été pendu le 20 décembre.",
+   "kind": "card",
+   "card": "title",
+   "small": "PENDU LE",
+   "big": "20 DÉCEMBRE 1879"
+  },
+  {
+   "set": "foret",
+   "vo": "Certains disent que le Wendigo imite les voix, pour te faire sortir.",
+   "camera": {
+    "pos": [
+     2.6,
+     6.2,
+     20.5
+    ],
+    "look": [
+     -0.4,
+     2.0,
+     -5
+    ],
+    "fov": 42,
+    "to": {
+     "pos": [
+      2.0,
+      5.6,
+      18.5
+     ],
+     "look": [
+      -0.6,
+      1.8,
+      -5
+     ]
+    }
+   },
+   "props": [
+    {
+     "type": "wendigo",
+     "pos": [
+      0.6,
+      0,
+      14.0
+     ],
+     "rot": 200,
+     "size": 6,
+     "eyesAt": 0,
+     "tilt": -22,
+     "lean": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "t": "@voix",
+     "name": "swell"
+    }
+   ],
+   "fx": {
+    "particles": "snow",
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "cabane",
+   "vo": "Et qu'une seule chose le tient à distance : le feu.",
+   "camera": {
+    "pos": [
+     0.4,
+     0.9,
+     1.8
+    ],
+    "look": [
+     0,
+     0.6,
+     -2.2
+    ],
+    "fov": 40,
+    "to": {
+     "pos": [
+      0.2,
+      0.75,
+      0.6
+     ],
+     "look": [
+      0,
+      0.55,
+      -2.2
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "t": 0,
+     "name": "crackle",
+     "dur": 3.5
+    },
+    {
+     "t": "@feu",
+     "name": "whooshUp"
+    }
+   ],
+   "fx": {
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "foret",
+   "vo": "Ce soir, tu es dans une cabane, perdue dans la forêt.",
+   "camera": {
+    "pos": [
+     6,
+     9,
+     20
+    ],
+    "look": [
+     0,
+     1.5,
+     -6
+    ],
+    "fov": 46,
+    "to": {
+     "pos": [
+      9,
+      14,
+      28
+     ],
+     "look": [
+      0,
+      1.5,
+      -6
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "t": 0,
+     "name": "wind",
+     "dur": 3.5
+    }
+   ],
+   "fx": {
+    "particles": "snow",
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "cabane",
+   "vo": "Ton ami est sorti chercher du bois. Il y a une heure.",
+   "actors": [
+    {
+     "id": "hero",
+     "pos": [
+      0.6,
+      0,
+      -0.4
+     ],
+     "rot": 40,
+     "pose": "sitFloor",
+     "face": "worried",
+     "look": [
+      3,
+      1.1,
+      0
+     ],
+     "faces": [
+      {
+       "t": "@heure",
+       "face": "scared"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "pos": [
+     1.5,
+     1.2,
+     1.9
+    ],
+    "look": [
+     0.6,
+     0.625,
+     -0.4
+    ],
+    "fov": 44,
+    "to": {
+     "pos": [
+      1.3,
+      1.1,
+      1.4
+     ],
+     "look": [
+      0.6,
+      0.652,
+      -0.4
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "t": 0,
+     "name": "crackle",
+     "dur": 3.5
+    }
+   ],
+   "fx": {
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "cabane",
+   "vo": "Puis on frappe.",
+   "camera": {
+    "pos": [
+     1.2,
+     1.3,
+     1.5
+    ],
+    "look": [
+     3.0,
+     1.1,
+     0
+    ],
+    "fov": 42,
+    "to": {
+     "pos": [
+      1.5,
+      1.25,
+      1.2
+     ],
+     "look": [
+      3.0,
+      1.1,
+      0
+     ]
+    },
+    "moveAt": [
+     "@frappe",
+     "@frappe+0.3"
+    ]
+   },
+   "sfx": [
+    {
+     "t": "@frappe",
+     "name": "thud"
+    },
+    {
+     "t": "@frappe+0.35",
+     "name": "thud"
+    },
+    {
+     "t": "@frappe+0.7",
+     "name": "thud"
+    }
+   ],
+   "fx": {
+    "shake": 0.6,
+    "grade": "horreur"
+   },
+   "hold": 0.6
+  },
+  {
+   "set": "cabane",
+   "vo": "« Ouvre-moi… j'ai froid. »",
+   "actors": [
+    {
+     "id": "hero",
+     "pos": [
+      1.0,
+      0,
+      0.6
+     ],
+     "rot": 90,
+     "pose": "scared",
+     "face": "scared",
+     "look": [
+      3,
+      1.4,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "pos": [
+     2.6,
+     1.5,
+     1.9
+    ],
+    "look": [
+     1.0,
+     1.463,
+     0.6
+    ],
+    "fov": 44,
+    "to": {
+     "pos": [
+      2.5,
+      1.5,
+      1.6
+     ],
+     "look": [
+      1.0,
+      1.472,
+      0.6
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "t": 0,
+     "name": "swell"
+    }
+   ],
+   "fx": {
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "cabane",
+   "vo": "C'est sa voix.",
+   "actors": [
+    {
+     "id": "hero",
+     "pos": [
+      1.0,
+      0,
+      0.6
+     ],
+     "rot": 90,
+     "pose": "relaxed",
+     "face": "surprised",
+     "look": [
+      3,
+      1.4,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "pos": [
+     2.3,
+     1.55,
+     1.25
+    ],
+    "look": [
+     1.0,
+     1.488,
+     0.6
+    ],
+    "fov": 40,
+    "to": {
+     "pos": [
+      2.15,
+      1.55,
+      1.1
+     ],
+     "look": [
+      1.0,
+      1.493,
+      0.6
+     ]
+    }
+   },
+   "fx": {
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "cabane",
+   "vo": "Ta main est déjà sur la poignée…",
+   "actors": [
+    {
+     "id": "hero",
+     "pos": [
+      2.35,
+      0,
+      0.0
+     ],
+     "rot": 90,
+     "pose": {
+      "reachR": {
+       "to": [
+        0.42,
+        1.1,
+        0.53
+       ]
+      }
+     },
+     "face": "worried",
+     "look": [
+      2.88,
+      1.1,
+      -0.42
+     ]
+    }
+   ],
+   "camera": {
+    "pos": [
+     2.75,
+     1.45,
+     1.5
+    ],
+    "look": [
+     2.35,
+     1.43,
+     0.0
+    ],
+    "fov": 44,
+    "to": {
+     "pos": [
+      2.7,
+      1.4,
+      1.25
+     ],
+     "look": [
+      2.35,
+      1.446,
+      0.0
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "t": "@poignee",
+     "name": "click"
+    }
+   ],
+   "fx": {
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "cabane",
+   "vo": "quand tu regardes par la fenêtre.",
+   "actors": [
+    {
+     "id": "hero",
+     "pos": [
+      2.35,
+      0,
+      0.0
+     ],
+     "rot": 90,
+     "pose": {
+      "reachR": {
+       "to": [
+        0.42,
+        1.1,
+        0.53
+       ]
+      }
+     },
+     "face": "worried",
+     "look": [
+      -3,
+      1.5,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "pos": [
+     0.9,
+     1.6,
+     0.9
+    ],
+    "look": [
+     2.35,
+     1.48,
+     0.0
+    ],
+    "fov": 40,
+    "to": {
+     "pos": [
+      1.1,
+      1.6,
+      0.75
+     ],
+     "look": [
+      2.35,
+      1.487,
+      0.0
+     ]
+    }
+   },
+   "fx": {
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "foret",
+   "vo": "Ton ami est là-bas, sous les arbres. Il te sourit.",
+   "actors": [
+    {
+     "id": "ami",
+     "pos": [
+      -0.6,
+      0,
+      13.0
+     ],
+     "rot": 180,
+     "pose": "relaxed",
+     "face": "grin",
+     "look": [
+      -1.3,
+      1.5,
+      -3.55
+     ]
+    }
+   ],
+   "camera": {
+    "pos": [
+     -1.3,
+     1.5,
+     -3.55
+    ],
+    "look": [
+     -0.6,
+     1.53,
+     13.0
+    ],
+    "fov": 24,
+    "to": {
+     "pos": [
+      -1.25,
+      1.5,
+      -3.2
+     ],
+     "look": [
+      -0.6,
+      1.53,
+      13.0
+     ]
+    }
+   },
+   "variant": 0,
+   "fx": {
+    "particles": "snow",
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "foret",
+   "vo": "Mais il est beaucoup trop grand.",
+   "actors": [
+    {
+     "id": "ami",
+     "pos": [
+      -0.6,
+      0,
+      13.0
+     ],
+     "rot": 180,
+     "pose": "relaxed",
+     "face": {
+      "mouth": 1,
+      "open": 0.25,
+      "eyes": 1.35,
+      "pupils": 0.35
+     },
+     "look": [
+      -1.3,
+      1.5,
+      -3.55
+     ],
+     "scale": 2.6
+    }
+   ],
+   "camera": {
+    "pos": [
+     -1.25,
+     0.6,
+     -2.4
+    ],
+    "look": [
+     -0.6,
+     3.4,
+     13
+    ],
+    "fov": 46,
+    "to": {
+     "pos": [
+      -1.3,
+      0.6,
+      -3.6
+     ],
+     "look": [
+      -0.6,
+      3.6,
+      13
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "t": "@grand",
+     "name": "subdrop"
+    }
+   ],
+   "fx": {
+    "shake": 0.35,
+    "particles": "snow",
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "cabane",
+   "vo": "Tu jettes tout le bois dans le feu.",
+   "actors": [
+    {
+     "id": "hero",
+     "pos": [
+      0.5,
+      0,
+      -0.6
+     ],
+     "rot": 200,
+     "pose": "kneel",
+     "face": "determined"
+    }
+   ],
+   "camera": {
+    "pos": [
+     -0.8,
+     0.8,
+     -1.75
+    ],
+    "look": [
+     0.5,
+     0.977,
+     -0.6
+    ],
+    "fov": 48,
+    "to": {
+     "pos": [
+      -0.7,
+      0.85,
+      -1.6
+     ],
+     "look": [
+      0.5,
+      0.987,
+      -0.6
+     ]
+    }
+   },
+   "variant": 2,
+   "sfx": [
+    {
+     "t": "@feu",
+     "name": "whooshUp"
+    },
+    {
+     "t": "@feu+0.2",
+     "name": "crackle",
+     "dur": 2
+    }
+   ],
+   "fx": {
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "foret",
+   "vo": "Toute la nuit, la voix supplie derrière la porte.",
+   "camera": {
+    "pos": [
+     7.5,
+     2.2,
+     3.5
+    ],
+    "look": [
+     1.0,
+     2.4,
+     -3.6
+    ],
+    "fov": 40,
+    "to": {
+     "pos": [
+      6.2,
+      2.0,
+      2.4
+     ],
+     "look": [
+      1.0,
+      2.4,
+      -3.6
+     ]
+    }
+   },
+   "props": [
+    {
+     "type": "wendigo",
+     "pos": [
+      1.4,
+      0,
+      -2.9
+     ],
+     "rot": 180,
+     "size": 4.2,
+     "eyesAt": 0,
+     "lean": 0.55,
+     "tilt": 25,
+     "reach": 0.4,
+     "mouth": 0.6
+    }
+   ],
+   "variant": 2,
+   "sfx": [
+    {
+     "t": 0.6,
+     "name": "debris"
+    },
+    {
+     "t": "@supplie",
+     "name": "swell"
+    }
+   ],
+   "fx": {
+    "particles": "snow",
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "foret",
+   "vo": "Au matin, on frappe encore.",
+   "actors": [
+    {
+     "id": "ami",
+     "pos": [
+      1.4,
+      0,
+      -2.6
+     ],
+     "rot": 180,
+     "pose": "relaxed",
+     "face": "tired"
+    }
+   ],
+   "camera": {
+    "pos": [
+     4.5,
+     1.8,
+     4.5
+    ],
+    "look": [
+     1.2,
+     1.3,
+     -3.4
+    ],
+    "fov": 40,
+    "to": {
+     "pos": [
+      3.8,
+      1.7,
+      3.6
+     ],
+     "look": [
+      1.2,
+      1.3,
+      -3.4
+     ]
+    }
+   },
+   "time": "day",
+   "fx": {
+    "grade": "desat",
+    "particles": "snow"
+   },
+   "sfx": [
+    {
+     "t": "@frappe",
+     "name": "thud"
+    },
+    {
+     "t": "@frappe+0.35",
+     "name": "thud"
+    }
+   ]
+  },
+  {
+   "set": "cabane",
+   "vo": "C'est ton ami. Le vrai. Il s'est perdu dans la tempête.",
+   "actors": [
+    {
+     "id": "ami",
+     "pos": [
+      2.2,
+      0,
+      0.2
+     ],
+     "rot": -90,
+     "pose": "relaxed",
+     "face": "tired",
+     "look": [
+      0.3,
+      1.5,
+      1.6
+     ],
+     "talk": [
+      [
+       "@perdu",
+       "@tempete+0.4"
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "pos": [
+     0.3,
+     1.5,
+     1.6
+    ],
+    "look": [
+     2.2,
+     1.454,
+     0.2
+    ],
+    "fov": 44,
+    "to": {
+     "pos": [
+      0.5,
+      1.5,
+      1.4
+     ],
+     "look": [
+      2.2,
+      1.463,
+      0.2
+     ]
+    }
+   },
+   "time": "interior",
+   "variant": 1,
+   "fx": {
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "cabane",
+   "vo": "Il s'assoit près du feu, il te regarde…",
+   "actors": [
+    {
+     "id": "ami",
+     "pos": [
+      -0.6,
+      0,
+      -0.8
+     ],
+     "rot": 30,
+     "pose": "sitFloor",
+     "face": "neutral",
+     "look": "camera"
+    }
+   ],
+   "camera": {
+    "pos": [
+     0.4,
+     1.0,
+     1.0
+    ],
+    "look": [
+     -0.6,
+     0.653,
+     -0.8
+    ],
+    "fov": 42,
+    "to": {
+     "pos": [
+      0.25,
+      0.95,
+      0.7
+     ],
+     "look": [
+      -0.6,
+      0.669,
+      -0.8
+     ]
+    }
+   },
+   "time": "interior",
+   "variant": 1,
+   "sfx": [
+    {
+     "t": 0,
+     "name": "crackle",
+     "dur": 3
+    }
+   ],
+   "fx": {
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "cabane",
+   "vo": "et il murmure : « J'ai tellement faim. »",
+   "actors": [
+    {
+     "id": "ami",
+     "pos": [
+      -0.6,
+      0,
+      -0.8
+     ],
+     "rot": 30,
+     "pose": "sitFloor",
+     "face": "neutral",
+     "look": "camera",
+     "faces": [
+      {
+       "t": "@faim",
+       "face": {
+        "mouth": 1,
+        "open": 0.3,
+        "eyes": 1.4,
+        "pupils": 0.3,
+        "brow": -0.6
+       }
+      }
+     ],
+     "talk": [
+      [
+       "@tellement",
+       "@faim+0.3"
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "pos": [
+     0.05,
+     0.9,
+     0.2
+    ],
+    "look": [
+     -0.6,
+     0.7,
+     -0.8
+    ],
+    "fov": 38,
+    "to": {
+     "pos": [
+      -0.15,
+      0.85,
+      -0.1
+     ],
+     "look": [
+      -0.6,
+      0.715,
+      -0.8
+     ]
+    }
+   },
+   "time": "interior",
+   "variant": 1,
+   "hold": 1.6,
+   "sfx": [
+    {
+     "t": "@faim",
+     "name": "subdrop"
+    },
+    {
+     "t": "@faim+0.4",
+     "name": "heartbeat"
+    }
+   ],
+   "fx": {
+    "grade": "horreur"
+   }
+  }
+ ]
+}
