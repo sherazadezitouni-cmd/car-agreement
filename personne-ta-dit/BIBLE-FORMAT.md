@@ -69,11 +69,11 @@ Chaque vidéo raconte une légende qui fait peur, d'un pays différent, à la de
 ## Banque de sujets
 1. Aïcha Kandicha (Maroc) — épisode 1 (fait)
 2. Le Kelpie (Écosse) — épisode 4 (fait, style 2)
-3. La Llorona (Mexique)
+3. La Llorona (Mexique) — épisode 7 (3D)
 4. L'Ankou (Bretagne) — épisode 2 (fait)
 5. La Dame de midi (Pologne) — épisode 3 (fait)
 6. La Banshee (Irlande)
-7. Le Wendigo (Canada, peuples algonquiens)
+7. Le Wendigo (Canada, peuples algonquiens) — épisode 6 (3D)
 8. Baba Yaga (Russie)
 9. Le Nøkken (Norvège)
 10. Teke Teke (Japon)

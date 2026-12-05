@@ -48,6 +48,18 @@ L'élève : « refais l'Ankou, les autres sont publiées » → Kandicha, Dame d
 ## 03/12 : épisode 5, le Chat de Noël (Islande)
 Référence envoyée : vidéo Krampus (@alexs.stories, 3 min 08). Repris : date + règle avec un objet + narrateur fautif + grand-mère protectrice + épilogue qui recommence. Texte validé (« a »), scripts/episodes/chat.mjs, voix générée (≈ 2 300 caractères, 2 min 05 de parole), src/episodes/chat/ (composition « ChatDeNoel », 131 s), décors src/legendes/Islande.tsx. Caméra : fonction `plan` (clé = « à partir de cette image, glisse vers cette vue ») — à préférer à `glisse` (qui ARRIVE à la clé, donc montre la phrase suivante trop tôt). Rendue : out/legende-chat-de-noel.mp4 (131 s, 43 Mo, -13,1 LUFS ; images signalées = vrais mouvements, aucune cassée), envoyée. Couverture : couvertures/chat-de-noel.png. Caption donnée dans la conversation.
 
+## 04-05/12 : passage à la 3D (atelier-3d/, skill Studio 3D)
+- Ép. 6 le Wendigo (Canada) en 3D : atelier-3d/tools/episodes/wendigo.py, décors src/sets/canada.tsx, 84 s, rendu
+  atelier-3d/final/Le Wendigo.mp4, miniature « AU CANADA, NE RÉPONDS JAMAIS » (final/Le Wendigo (miniature).png), caption donnée.
+- Le Kelpie a failli être refait par erreur (déjà publié en 2D) : TOUJOURS vérifier la banque de sujets ci-dessous avant de proposer.
+  Le décor 3D du loch (src/sets/ecosse.tsx) reste disponible.
+- Ép. 7 la Llorona (Mexique) en 3D : tools/episodes/llorona.py, décors src/sets/mexique.tsx (rivière + pont, cellule du
+  moine, Tenochtitlan ; accessoire llorona), 23 plans, voix générée (≈ 1 080 crédits, 62 s). Citation de Sahagún corrigée
+  (« Ô mes enfants, où vais-je vous emmener ? »).
+- Technique 3D : rendu en un seul onglet (concurrency 1, sinon images cassées) ; calage des mots par ElevenLabs
+  (`ALIGN=elevenlabs`, huggingface bloqué) ; audio mp3_44100_128 (le 192 est réservé au forfait Creator) ;
+  un accessoire ne doit pas contenir de grande sphère transparente (le contour noir du moteur en fait une boule noire).
+
 ## Notes techniques (pour Claude)
 - Session en ligne : rendre avec `--browser-executable=/opt/pw-browsers/chromium`.
 - Bruitages copiés en local dans `public/sfx/` (remotion.media n'est pas joignable pendant le rendu).
