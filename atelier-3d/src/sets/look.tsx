@@ -92,6 +92,23 @@ export const PALETTES: Record<string, Palette> = {
     rim: '#ffc08a', rimAmbient: 0.55, sun: { color: '#f2f0e8', size: 5, dir: [-0.35, 0.4, -1] }, stars: true,
     windows: '#ff9a48', windowsLit: true,
   },
+  // Malaisie (la Pontianak) : jungle la nuit ; la maison à la lampe ; la maison dans le noir (lune entre les lattes).
+  jungle: {
+    skyTop: '#040a14', skyHorizon: '#2a4458', skyBottom: '#2a4458', fog: '#1e3140', fogNear: 9, fogFar: 75,
+    hemiSky: '#6482a8', hemiGround: '#141c18', hemi: 1.8, key: '#c2d6ee', keyInt: 1.2, keyDir: [0.25, 0.6, -0.7],
+    rim: '#d6e6ff', rimAmbient: 0.6, sun: { color: '#f2f4ee', size: 5.5, dir: [0.3, 0.42, -1] }, stars: true,
+    windows: '#ffb055', windowsLit: true,
+  },
+  rumah: {
+    skyTop: '#020308', skyHorizon: '#0c111d', skyBottom: '#0c111d', fog: '#120c08', fogNear: 9, fogFar: 26,
+    hemiSky: '#5a4432', hemiGround: '#160e0a', hemi: 1.0, key: '#ffa860', keyInt: 0.55, keyDir: [0.2, 0.5, -0.8],
+    rim: '#ffb46a', rimAmbient: 0.45, windows: '#18264a', windowsLit: false,
+  },
+  rumahNuit: {
+    skyTop: '#020308', skyHorizon: '#0c111d', skyBottom: '#0c111d', fog: '#080c16', fogNear: 7, fogFar: 22,
+    hemiSky: '#46588a', hemiGround: '#0c0e16', hemi: 1.15, key: '#9db4e6', keyInt: 0.7, keyDir: [-0.3, 0.5, -0.8],
+    rim: '#b9ccf6', rimAmbient: 0.55, windows: '#18264a', windowsLit: false,
+  },
   cabane: {
     skyTop: '#020308', skyHorizon: '#0c111d', skyBottom: '#0c111d', fog: '#0d0807', fogNear: 9, fogFar: 26,
     hemiSky: '#3a2a22', hemiGround: '#0e0806', hemi: 0.75, key: '#ff9448', keyInt: 0.6, keyDir: [0.1, 0.45, -0.9],

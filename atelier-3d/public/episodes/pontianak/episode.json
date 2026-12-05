@@ -1,0 +1,1543 @@
+{
+ "slug": "pontianak",
+ "title": "La Pontianak",
+ "format": "short",
+ "lang": "fr",
+ "banner": {
+  "top": "L'HEURE DES LÉGENDES",
+  "bottom": "LA PONTIANAK"
+ },
+ "cast": {
+  "hero": {
+   "name": "Sari",
+   "top": "tee",
+   "topColor": "#d98b2b",
+   "accent": "#f6e7c6",
+   "bottom": "pants",
+   "bottomColor": "#3a4468",
+   "shoes": "#e9e4da",
+   "hair": "long"
+  },
+  "petite": {
+   "name": "Sari enfant",
+   "top": "tee",
+   "topColor": "#d98b2b",
+   "bottom": "shorts",
+   "bottomColor": "#3a4468",
+   "shoes": "#e9e4da",
+   "hair": "ponytail",
+   "height": 0.55
+  },
+  "mamie": {
+   "name": "La grand-mère",
+   "top": "dress",
+   "topColor": "#5c5a8e",
+   "accent": "#d9b45a",
+   "bottom": "none",
+   "bottomColor": "#5c5a8e",
+   "shoes": "#5a4030",
+   "hair": "bun",
+   "glasses": true,
+   "glassesColor": "#cfd8e6",
+   "height": 0.86
+  }
+ },
+ "voice": {
+  "id": "RINb2PsSYGXD07PG6mx3",
+  "provider": "elevenlabs",
+  "model": "eleven_v4",
+  "direction": "[français de France, conteur grave, voix basse et inquiétante, lent]",
+  "targetWpm": 165,
+  "tempoRange": [
+   1.0,
+   1.06
+  ],
+  "maxPause": 0.45
+ },
+ "music": [
+  {
+   "shot": 0,
+   "mood": "none"
+  }
+ ],
+ "shots": [
+  {
+   "set": "kampung",
+   "vo": "Si tu entends un bébé pleurer dehors, en pleine nuit, tu sors le chercher ?",
+   "camera": {
+    "pos": [
+     -4.9,
+     1.7,
+     6.6
+    ],
+    "look": [
+     -2.6,
+     2.0,
+     -3.5
+    ],
+    "fov": 46,
+    "to": {
+     "pos": [
+      -4.7,
+      1.75,
+      5.4
+     ],
+     "look": [
+      -2.6,
+      2.0,
+      -3.5
+     ]
+    }
+   },
+   "props": [
+    {
+     "type": "pontianak",
+     "pos": [
+      -4.0,
+      0,
+      2.2
+     ],
+     "rot": 165,
+     "cry": 1
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0,
+     "name": "wind",
+     "dur": 4
+    },
+    {
+     "t": "@bebe",
+     "name": "swell"
+    }
+   ],
+   "fx": {
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "rumah",
+   "vo": "Sari n'est pas sortie.",
+   "actors": [
+    {
+     "id": "hero",
+     "pos": [
+      0.3,
+      0,
+      0.5
+     ],
+     "rot": 45,
+     "pose": "relaxed",
+     "face": "scared",
+     "look": [
+      2.2,
+      1.5,
+      2.4
+     ]
+    }
+   ],
+   "camera": {
+    "pos": [
+     1.9,
+     1.5,
+     2.5
+    ],
+    "look": [
+     0.3,
+     1.437,
+     0.5
+    ],
+    "fov": 40,
+    "to": {
+     "pos": [
+      1.8,
+      1.5,
+      2.2
+     ],
+     "look": [
+      0.3,
+      1.448,
+      0.5
+     ]
+    }
+   },
+   "fx": {
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "rumah",
+   "vo": "Mais elle a écouté trop longtemps.",
+   "actors": [
+    {
+     "id": "hero",
+     "pos": [
+      -2.2,
+      0,
+      0.4
+     ],
+     "rot": 60,
+     "pose": "sitFloor",
+     "face": "worried",
+     "look": [
+      0.6,
+      0.9,
+      2.4
+     ]
+    }
+   ],
+   "camera": {
+    "pos": [
+     -0.6,
+     0.9,
+     2.6
+    ],
+    "look": [
+     -2.2,
+     0.493,
+     0.4
+    ],
+    "fov": 46,
+    "to": {
+     "pos": [
+      -0.9,
+      0.9,
+      2.2
+     ],
+     "look": [
+      -2.2,
+      0.514,
+      0.4
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "t": "@longtemps",
+     "name": "subdrop"
+    }
+   ],
+   "time": "rumahNuit",
+   "variant": 1,
+   "fx": {
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "kampung",
+   "vo": "Malaisie. Deux heures dix.",
+   "camera": {
+    "pos": [
+     6.5,
+     6.5,
+     13.5
+    ],
+    "look": [
+     0,
+     2.4,
+     -5
+    ],
+    "fov": 44,
+    "to": {
+     "pos": [
+      5.6,
+      5.6,
+      11.5
+     ],
+     "look": [
+      0,
+      2.4,
+      -5
+     ]
+    }
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "MALAISIE · 02:10",
+     "at": "@malaisie"
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0,
+     "name": "wind",
+     "dur": 2.5
+    }
+   ],
+   "fx": {
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "rumah",
+   "vo": "Sari dort seule dans la maison de sa grand-mère, au bord de la forêt.",
+   "actors": [
+    {
+     "id": "hero",
+     "pos": [
+      -1.5,
+      0.08,
+      -1.95
+     ],
+     "rot": 0,
+     "pose": "lie",
+     "face": {
+      "eyes": 0.05,
+      "mouth": 0.1
+     }
+    }
+   ],
+   "camera": {
+    "pos": [
+     -0.4,
+     2.3,
+     0.9
+    ],
+    "look": [
+     -1.5,
+     0.2,
+     -1.4
+    ],
+    "fov": 46,
+    "to": {
+     "pos": [
+      -0.6,
+      2.15,
+      0.6
+     ],
+     "look": [
+      -1.5,
+      0.2,
+      -1.4
+     ]
+    }
+   },
+   "fx": {
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "rumah",
+   "vo": "Dehors, un bébé pleure. Fort. Tout près, on dirait.",
+   "actors": [
+    {
+     "id": "hero",
+     "pos": [
+      -1.5,
+      0.06,
+      -1.2
+     ],
+     "rot": 70,
+     "pose": "sitFloor",
+     "face": "surprised",
+     "look": [
+      1.5,
+      0.9,
+      0.2
+     ],
+     "faces": [
+      {
+       "t": "@fort",
+       "face": "scared"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "pos": [
+     0.5,
+     0.85,
+     -0.2
+    ],
+    "look": [
+     -1.5,
+     0.724,
+     -1.2
+    ],
+    "fov": 42,
+    "to": {
+     "pos": [
+      0.2,
+      0.85,
+      -0.4
+     ],
+     "look": [
+      -1.5,
+      0.738,
+      -1.2
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "t": "@bebe",
+     "name": "swell"
+    },
+    {
+     "t": "@fort",
+     "name": "swell"
+    }
+   ],
+   "fx": {
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "rumah",
+   "vo": "Sortir ? Un nourrisson, seul dans le noir…",
+   "actors": [
+    {
+     "id": "hero",
+     "pos": [
+      0.3,
+      0,
+      0.5
+     ],
+     "rot": 80,
+     "pose": "relaxed",
+     "face": "worried",
+     "look": [
+      2.9,
+      1.05,
+      -0.4
+     ]
+    }
+   ],
+   "camera": {
+    "pos": [
+     2.2,
+     1.55,
+     1.9
+    ],
+    "look": [
+     0.3,
+     1.461,
+     0.5
+    ],
+    "fov": 40,
+    "to": {
+     "pos": [
+      2.0,
+      1.55,
+      1.7
+     ],
+     "look": [
+      0.3,
+      1.469,
+      0.5
+     ]
+    }
+   },
+   "fx": {
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "rumah",
+   "vo": "Sari pose la main sur la porte.",
+   "actors": [
+    {
+     "id": "hero",
+     "pos": [
+      2.35,
+      0,
+      0.0
+     ],
+     "rot": 90,
+     "pose": {
+      "reachR": {
+       "to": [
+        0.4,
+        1.05,
+        0.55
+       ]
+      }
+     },
+     "face": "worried",
+     "look": [
+      2.9,
+      1.05,
+      -0.4
+     ]
+    }
+   ],
+   "camera": {
+    "pos": [
+     1.9,
+     1.25,
+     1.3
+    ],
+    "look": [
+     2.9,
+     1.1,
+     -0.35
+    ],
+    "fov": 38,
+    "to": {
+     "pos": [
+      2.05,
+      1.2,
+      1.0
+     ],
+     "look": [
+      2.9,
+      1.08,
+      -0.38
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "t": "@porte",
+     "name": "click"
+    }
+   ],
+   "fx": {
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "rumah",
+   "vo": "Puis une odeur passe sous la porte.",
+   "camera": {
+    "pos": [
+     0.9,
+     0.6,
+     1.3
+    ],
+    "look": [
+     2.7,
+     0.25,
+     0
+    ],
+    "fov": 46,
+    "to": {
+     "pos": [
+      1.2,
+      0.5,
+      1.1
+     ],
+     "look": [
+      2.7,
+      0.22,
+      0
+     ]
+    }
+   },
+   "props": [
+    {
+     "type": "parfum",
+     "pos": [
+      2.9,
+      0,
+      0
+     ],
+     "at": 0
+    }
+   ],
+   "sfx": [
+    {
+     "t": "@odeur",
+     "name": "whoosh"
+    }
+   ],
+   "fx": {
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "kampung",
+   "vo": "Des fleurs de frangipanier. Très sucrée.",
+   "camera": {
+    "pos": [
+     2.6,
+     1.3,
+     7.2
+    ],
+    "look": [
+     5.0,
+     2.7,
+     1.5
+    ],
+    "fov": 46,
+    "to": {
+     "pos": [
+      2.9,
+      1.4,
+      6.4
+     ],
+     "look": [
+      5.0,
+      2.8,
+      1.5
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "t": "@sucree",
+     "name": "chime"
+    }
+   ],
+   "fx": {
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "rumah",
+   "vo": "Et Sari se souvient.",
+   "actors": [
+    {
+     "id": "hero",
+     "pos": [
+      2.35,
+      0,
+      0.0
+     ],
+     "rot": 90,
+     "pose": {
+      "reachR": {
+       "to": [
+        0.4,
+        1.05,
+        0.55
+       ]
+      }
+     },
+     "face": "surprised",
+     "look": [
+      0,
+      1.4,
+      3
+     ]
+    }
+   ],
+   "camera": {
+    "pos": [
+     2.3,
+     1.55,
+     1.55
+    ],
+    "look": [
+     2.35,
+     1.492,
+     0.0
+    ],
+    "fov": 34,
+    "to": {
+     "pos": [
+      2.32,
+      1.55,
+      1.3
+     ],
+     "look": [
+      2.35,
+      1.498,
+      0.0
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "t": "@souvient",
+     "name": "riser"
+    }
+   ],
+   "fx": {
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "rumah",
+   "vo": "Sa grand-mère lui parlait de la Pontianak.",
+   "actors": [
+    {
+     "id": "mamie",
+     "pos": [
+      0.2,
+      0,
+      -0.9
+     ],
+     "rot": 20,
+     "pose": "sitFloor",
+     "face": "neutral",
+     "look": [
+      -0.9,
+      0.5,
+      -0.5
+     ],
+     "talk": [
+      [
+       "@parlait",
+       "@pontianak+0.4"
+      ]
+     ]
+    },
+    {
+     "id": "petite",
+     "pos": [
+      -0.9,
+      0,
+      -0.5
+     ],
+     "rot": 110,
+     "pose": "sitFloor",
+     "face": "surprised",
+     "look": [
+      0.2,
+      0.75,
+      -0.9
+     ]
+    }
+   ],
+   "camera": {
+    "pos": [
+     -0.4,
+     1.3,
+     2.9
+    ],
+    "look": [
+     -0.35,
+     0.55,
+     -0.7
+    ],
+    "fov": 50,
+    "to": {
+     "pos": [
+      -0.4,
+      1.2,
+      2.5
+     ],
+     "look": [
+      -0.35,
+      0.55,
+      -0.7
+     ]
+    }
+   },
+   "overlays": [
+    {
+     "type": "stamp",
+     "text": "LA PONTIANAK",
+     "at": "@pontianak"
+    }
+   ],
+   "fx": {
+    "grade": "flashback"
+   },
+   "sfx": [
+    {
+     "t": "@pontianak",
+     "name": "boom"
+    }
+   ]
+  },
+  {
+   "set": "kampung",
+   "vo": "Une femme morte en donnant la vie,",
+   "camera": {
+    "pos": [
+     -3.5,
+     0.5,
+     4.6
+    ],
+    "look": [
+     -4.0,
+     1.9,
+     2.2
+    ],
+    "fov": 46,
+    "to": {
+     "pos": [
+      -3.4,
+      0.45,
+      4.2
+     ],
+     "look": [
+      -4.0,
+      2.0,
+      2.2
+     ]
+    }
+   },
+   "props": [
+    {
+     "type": "pontianak",
+     "pos": [
+      -4.0,
+      0,
+      2.2
+     ],
+     "rot": 20,
+     "cry": 1
+    }
+   ],
+   "sfx": [
+    {
+     "t": "@morte",
+     "name": "subdrop"
+    }
+   ],
+   "fx": {
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "kampung",
+   "vo": "qui pleure comme un bébé pour faire sortir les vivants.",
+   "camera": {
+    "pos": [
+     -7.2,
+     2.4,
+     6.2
+    ],
+    "look": [
+     0.5,
+     2.0,
+     -3.5
+    ],
+    "fov": 48,
+    "to": {
+     "pos": [
+      -6.6,
+      2.2,
+      5.2
+     ],
+     "look": [
+      0.5,
+      2.0,
+      -3.5
+     ]
+    }
+   },
+   "props": [
+    {
+     "type": "pontianak",
+     "pos": [
+      -2.4,
+      0,
+      0.6
+     ],
+     "rot": 150,
+     "cry": 1,
+     "float": true
+    }
+   ],
+   "sfx": [
+    {
+     "t": "@bebe",
+     "name": "swell"
+    }
+   ],
+   "fx": {
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "rumah",
+   "vo": "Sari lâche la poignée. Elle tire le verrou.",
+   "actors": [
+    {
+     "id": "hero",
+     "pos": [
+      2.35,
+      0,
+      0.0
+     ],
+     "rot": 90,
+     "pose": {
+      "reachR": {
+       "to": [
+        0.4,
+        1.05,
+        0.55
+       ]
+      }
+     },
+     "face": "scared",
+     "look": [
+      2.92,
+      1.35,
+      -0.38
+     ],
+     "poses": [
+      {
+       "t": "@tire",
+       "pose": {
+        "reachR": {
+         "to": [
+          0.38,
+          1.35,
+          0.57
+         ]
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "pos": [
+     2.0,
+     1.45,
+     1.1
+    ],
+    "look": [
+     2.9,
+     1.25,
+     -0.38
+    ],
+    "fov": 34,
+    "to": {
+     "pos": [
+      2.1,
+      1.45,
+      0.9
+     ],
+     "look": [
+      2.9,
+      1.3,
+      -0.38
+     ]
+    }
+   },
+   "sfx": [
+    {
+     "t": "@verrou",
+     "name": "click"
+    }
+   ],
+   "fx": {
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "rumah",
+   "vo": "Elle éteint la lampe.",
+   "actors": [
+    {
+     "id": "hero",
+     "pos": [
+      -0.3,
+      0,
+      -1.85
+     ],
+     "rot": 90,
+     "pose": "kneel",
+     "face": "scared",
+     "look": [
+      1.8,
+      0.9,
+      -0.6
+     ]
+    }
+   ],
+   "camera": {
+    "pos": [
+     1.8,
+     0.9,
+     -0.6
+    ],
+    "look": [
+     -0.3,
+     0.72,
+     -1.85
+    ],
+    "fov": 44,
+    "to": {
+     "pos": [
+      1.6,
+      0.9,
+      -0.8
+     ],
+     "look": [
+      -0.3,
+      0.72,
+      -1.85
+     ]
+    }
+   },
+   "overlays": [
+    {
+     "type": "flash",
+     "at": "@lampe"
+    }
+   ],
+   "sfx": [
+    {
+     "t": "@lampe",
+     "name": "pop"
+    }
+   ],
+   "fx": {
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "kampung",
+   "vo": "Dehors, les pleurs continuent.",
+   "camera": {
+    "pos": [
+     3.4,
+     1.2,
+     3.8
+    ],
+    "look": [
+     1.5,
+     1.6,
+     -1.0
+    ],
+    "fov": 46,
+    "to": {
+     "pos": [
+      3.2,
+      1.2,
+      3.2
+     ],
+     "look": [
+      1.5,
+      1.6,
+      -1.0
+     ]
+    }
+   },
+   "props": [
+    {
+     "type": "pontianak",
+     "pos": [
+      1.5,
+      0,
+      -1.0
+     ],
+     "rot": 180,
+     "cry": 1
+    }
+   ],
+   "variant": 1,
+   "sfx": [
+    {
+     "t": "@pleurs",
+     "name": "swell"
+    }
+   ],
+   "fx": {
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "rumah",
+   "vo": "Puis ils baissent. Plus faibles. Encore plus faibles.",
+   "actors": [
+    {
+     "id": "hero",
+     "pos": [
+      -2.2,
+      0,
+      0.4
+     ],
+     "rot": 60,
+     "pose": "sitFloor",
+     "face": "scared",
+     "look": [
+      0.6,
+      0.9,
+      2.4
+     ],
+     "faces": [
+      {
+       "t": "@encore",
+       "face": "worried"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "pos": [
+     0.3,
+     0.85,
+     2.3
+    ],
+    "look": [
+     -2.2,
+     0.482,
+     0.4
+    ],
+    "fov": 44,
+    "to": {
+     "pos": [
+      -0.5,
+      0.85,
+      1.6
+     ],
+     "look": [
+      -2.2,
+      0.524,
+      0.4
+     ]
+    }
+   },
+   "time": "rumahNuit",
+   "variant": 1,
+   "fx": {
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "rumah",
+   "vo": "Deux heures vingt. Presque plus rien.",
+   "actors": [
+    {
+     "id": "hero",
+     "pos": [
+      -2.2,
+      0,
+      0.4
+     ],
+     "rot": 60,
+     "pose": "sitFloor",
+     "face": "worried",
+     "look": [
+      0.6,
+      0.9,
+      2.4
+     ]
+    }
+   ],
+   "camera": {
+    "pos": [
+     2.0,
+     2.1,
+     2.9
+    ],
+    "look": [
+     -1.9,
+     0.7,
+     0.0
+    ],
+    "fov": 50,
+    "to": {
+     "pos": [
+      1.7,
+      2.0,
+      2.7
+     ],
+     "look": [
+      -1.9,
+      0.7,
+      0.0
+     ]
+    }
+   },
+   "overlays": [
+    {
+     "type": "label",
+     "text": "02:20",
+     "at": "@vingt"
+    }
+   ],
+   "time": "rumahNuit",
+   "variant": 1,
+   "fx": {
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "rumah",
+   "vo": "Sari respire. Elle est partie.",
+   "actors": [
+    {
+     "id": "hero",
+     "pos": [
+      -2.2,
+      0,
+      0.4
+     ],
+     "rot": 60,
+     "pose": "sitFloor",
+     "face": "worried",
+     "look": [
+      0.6,
+      0.9,
+      2.4
+     ],
+     "faces": [
+      {
+       "t": "@partie",
+       "face": "smile"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "pos": [
+     -0.9,
+     0.85,
+     1.5
+    ],
+    "look": [
+     -2.2,
+     0.553,
+     0.4
+    ],
+    "fov": 36,
+    "to": {
+     "pos": [
+      -1.0,
+      0.85,
+      1.35
+     ],
+     "look": [
+      -2.2,
+      0.559,
+      0.4
+     ]
+    }
+   },
+   "time": "rumahNuit",
+   "variant": 1,
+   "fx": {
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "kampung",
+   "vo": "Mais dans la cour, les chiens ne hurlent plus.",
+   "camera": {
+    "pos": [
+     -1.2,
+     0.5,
+     5.6
+    ],
+    "look": [
+     -2.4,
+     0.3,
+     3.4
+    ],
+    "fov": 44,
+    "to": {
+     "pos": [
+      -1.3,
+      0.45,
+      5.2
+     ],
+     "look": [
+      -2.4,
+      0.3,
+      3.4
+     ]
+    }
+   },
+   "props": [
+    {
+     "type": "chien",
+     "pos": [
+      -2.4,
+      0,
+      3.4
+     ],
+     "rot": 20,
+     "mood": "whine"
+    }
+   ],
+   "variant": 1,
+   "fx": {
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "kampung",
+   "vo": "Ils gémissent.",
+   "camera": {
+    "pos": [
+     2.5,
+     0.3,
+     6.5
+    ],
+    "look": [
+     1.6,
+     0.3,
+     5.0
+    ],
+    "fov": 40,
+    "to": {
+     "pos": [
+      2.4,
+      0.3,
+      6.3
+     ],
+     "look": [
+      1.6,
+      0.28,
+      5.0
+     ]
+    }
+   },
+   "props": [
+    {
+     "type": "chien",
+     "pos": [
+      1.6,
+      0,
+      5.0
+     ],
+     "rot": 30,
+     "mood": "whine",
+     "color": "#8a6a4a"
+    }
+   ],
+   "variant": 1,
+   "sfx": [
+    {
+     "t": "@gemissent",
+     "name": "heartbeat"
+    }
+   ],
+   "fx": {
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "rumah",
+   "vo": "Alors Sari se rappelle la fin de la phrase.",
+   "actors": [
+    {
+     "id": "hero",
+     "pos": [
+      -2.2,
+      0,
+      0.4
+     ],
+     "rot": 60,
+     "pose": "sitFloor",
+     "face": "smile",
+     "look": [
+      0.6,
+      0.9,
+      2.4
+     ],
+     "faces": [
+      {
+       "t": "@rappelle",
+       "face": "surprised"
+      },
+      {
+       "t": "@phrase",
+       "face": "scared"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "pos": [
+     -0.7,
+     0.9,
+     1.3
+    ],
+    "look": [
+     -2.2,
+     0.527,
+     0.4
+    ],
+    "fov": 32,
+    "to": {
+     "pos": [
+      -0.8,
+      0.9,
+      1.15
+     ],
+     "look": [
+      -2.2,
+      0.534,
+      0.4
+     ]
+    }
+   },
+   "time": "rumahNuit",
+   "variant": 1,
+   "fx": {
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "rumah",
+   "vo": "« Quand elle pleure fort, elle est loin. »",
+   "actors": [
+    {
+     "id": "mamie",
+     "pos": [
+      0.2,
+      0,
+      -0.9
+     ],
+     "rot": 20,
+     "pose": "pointUp",
+     "face": "neutral",
+     "look": "camera",
+     "talk": [
+      [
+       "@quand",
+       "@loin+0.4"
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "pos": [
+     0.95,
+     1.35,
+     1.3
+    ],
+    "look": [
+     0.2,
+     1.22,
+     -0.9
+    ],
+    "fov": 42,
+    "to": {
+     "pos": [
+      0.9,
+      1.35,
+      1.1
+     ],
+     "look": [
+      0.2,
+      1.22,
+      -0.9
+     ]
+    }
+   },
+   "fx": {
+    "grade": "flashback"
+   }
+  },
+  {
+   "set": "rumah",
+   "vo": "« Quand tu ne l'entends presque plus… »",
+   "actors": [
+    {
+     "id": "hero",
+     "pos": [
+      -0.35,
+      0,
+      0.7
+     ],
+     "rot": 0,
+     "pose": "scared",
+     "face": "scared",
+     "look": "camera"
+    }
+   ],
+   "camera": {
+    "pos": [
+     -0.35,
+     1.5,
+     2.3
+    ],
+    "look": [
+     -0.35,
+     1.488,
+     0.7
+    ],
+    "fov": 36,
+    "to": {
+     "pos": [
+      -0.2,
+      1.5,
+      2.9
+     ],
+     "look": [
+      -0.35,
+      1.473,
+      0.7
+     ]
+    }
+   },
+   "time": "rumahNuit",
+   "variant": 1,
+   "fx": {
+    "grade": "horreur"
+   }
+  },
+  {
+   "set": "rumah",
+   "vo": "« c'est qu'elle est juste derrière toi. »",
+   "actors": [
+    {
+     "id": "hero",
+     "pos": [
+      -0.35,
+      0,
+      0.7
+     ],
+     "rot": 0,
+     "pose": "scared",
+     "face": {
+      "eyes": 1.4,
+      "pupils": 0.4,
+      "mouth": -0.3,
+      "open": 0.2,
+      "brow": 0.9
+     },
+     "look": "camera"
+    }
+   ],
+   "camera": {
+    "pos": [
+     -0.1,
+     1.55,
+     3.6
+    ],
+    "look": [
+     -0.05,
+     1.5,
+     0
+    ],
+    "fov": 40,
+    "to": {
+     "pos": [
+      -0.1,
+      1.55,
+      3.2
+     ],
+     "look": [
+      -0.05,
+      1.52,
+      0
+     ]
+    }
+   },
+   "props": [
+    {
+     "type": "pontianak",
+     "pos": [
+      0.42,
+      0,
+      -0.9
+     ],
+     "rot": 0,
+     "up": "@derriere",
+     "lookUp": 0.15,
+     "smileAt": "@toi"
+    }
+   ],
+   "hold": 1.5,
+   "sfx": [
+    {
+     "t": "@derriere",
+     "name": "subdrop"
+    },
+    {
+     "t": "@toi",
+     "name": "heartbeat"
+    }
+   ],
+   "time": "rumahNuit",
+   "variant": 1,
+   "fx": {
+    "grade": "horreur"
+   }
+  }
+ ]
+}
