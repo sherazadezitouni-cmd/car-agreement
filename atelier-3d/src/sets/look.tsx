@@ -74,6 +74,24 @@ export const PALETTES: Record<string, Palette> = {
     hemiSky: '#dfe3ea', hemiGround: '#5a5a52', hemi: 1.9, key: '#e9e6df', keyInt: 0.8, keyDir: [-0.3, 0.7, -0.5],
     rim: '#f0efe9', rimAmbient: 0.2, windows: '#8a95a5', windowsLit: false,
   },
+  // Mexique (la Llorona) : rivière au clair de lune ; cellule du moine à la bougie ; Tenochtitlan aux torches.
+  riviere: {
+    skyTop: '#050a1a', skyHorizon: '#33456e', skyBottom: '#33456e', fog: '#24304c', fogNear: 10, fogFar: 90,
+    hemiSky: '#6c80b8', hemiGround: '#1a1820', hemi: 1.8, key: '#c8d6f4', keyInt: 1.25, keyDir: [0.2, 0.6, -0.75],
+    rim: '#d9e4ff', rimAmbient: 0.6, sun: { color: '#f4f2ea', size: 6, dir: [0.12, 0.32, -1] }, stars: true,
+    windows: '#ffb45a', windowsLit: true,
+  },
+  cellule: {
+    skyTop: '#020308', skyHorizon: '#0c111d', skyBottom: '#0c111d', fog: '#120c08', fogNear: 8, fogFar: 22,
+    hemiSky: '#4a3a2c', hemiGround: '#140e0a', hemi: 0.9, key: '#ffb070', keyInt: 0.5, keyDir: [-0.3, 0.6, 0.6],
+    rim: '#ffb46a', rimAmbient: 0.45, windows: '#18264a', windowsLit: false,
+  },
+  tenoch: {
+    skyTop: '#060a1c', skyHorizon: '#3a3a5e', skyBottom: '#3a3a5e', fog: '#2a2c48', fogNear: 18, fogFar: 150,
+    hemiSky: '#6e78a8', hemiGround: '#221c1c', hemi: 1.6, key: '#c8d2ee', keyInt: 1.0, keyDir: [-0.3, 0.6, -0.7],
+    rim: '#ffc08a', rimAmbient: 0.55, sun: { color: '#f2f0e8', size: 5, dir: [-0.35, 0.4, -1] }, stars: true,
+    windows: '#ff9a48', windowsLit: true,
+  },
   cabane: {
     skyTop: '#020308', skyHorizon: '#0c111d', skyBottom: '#0c111d', fog: '#0d0807', fogNear: 9, fogFar: 26,
     hemiSky: '#3a2a22', hemiGround: '#0e0806', hemi: 0.75, key: '#ff9448', keyInt: 0.6, keyDir: [0.1, 0.45, -0.9],
