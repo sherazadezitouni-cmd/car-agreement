@@ -4,10 +4,11 @@ import type React from 'react';
 import type { SetDef } from './index';
 import { ISLANDE_PROPS, ISLANDE_SETS } from './islande';
 import { CANADA_PROPS, CANADA_SETS } from './canada';
+import { ECOSSE_PROPS, ECOSSE_SETS } from './ecosse';
 
 /** Un accessoire de sujet : `spec` = l'accessoire décrit dans episode.json (type, color, size…), `t` = le temps du plan en secondes. */
 export type BatchProp = (a: { spec: Record<string, unknown>; t: number; c?: string }) => React.ReactElement | null;
 
-export const BATCH_SETS: Record<string, SetDef> = { ...ISLANDE_SETS, ...CANADA_SETS };
+export const BATCH_SETS: Record<string, SetDef> = { ...ISLANDE_SETS, ...CANADA_SETS, ...ECOSSE_SETS };
 
-export const BATCH_PROPS: Record<string, BatchProp> = { ...ISLANDE_PROPS, ...CANADA_PROPS };
+export const BATCH_PROPS: Record<string, BatchProp> = { ...ISLANDE_PROPS, ...CANADA_PROPS, ...ECOSSE_PROPS };

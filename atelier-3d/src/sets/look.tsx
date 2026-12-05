@@ -62,6 +62,18 @@ export const PALETTES: Record<string, Palette> = {
     hemiSky: '#5a6e9a', hemiGround: '#141824', hemi: 1.9, key: '#a9bde6', keyInt: 1.1, keyDir: [0.3, 0.8, -0.45],
     rim: '#c2d2f2', rimAmbient: 0.55, windows: '#ff9a3c', windowsLit: true,
   },
+  // Écosse (le Kelpie) : loch au clair de lune, brume bleutée ; brume = le petit matin gris.
+  loch: {
+    skyTop: '#060a1c', skyHorizon: '#3a4d78', skyBottom: '#3a4d78', fog: '#2c3b5c', fogNear: 14, fogFar: 140,
+    hemiSky: '#6a7fb4', hemiGround: '#161a26', hemi: 1.7, key: '#c9d8f5', keyInt: 1.3, keyDir: [0.25, 0.55, -0.8],
+    rim: '#dbe6ff', rimAmbient: 0.6, sun: { color: '#f2f4ff', size: 7, dir: [0.18, 0.3, -1] }, stars: true,
+    windows: '#ffb45c', windowsLit: true,
+  },
+  brume: {
+    skyTop: '#7d8794', skyHorizon: '#c3c7cb', skyBottom: '#c3c7cb', fog: '#b9bec4', fogNear: 6, fogFar: 70,
+    hemiSky: '#dfe3ea', hemiGround: '#5a5a52', hemi: 1.9, key: '#e9e6df', keyInt: 0.8, keyDir: [-0.3, 0.7, -0.5],
+    rim: '#f0efe9', rimAmbient: 0.2, windows: '#8a95a5', windowsLit: false,
+  },
   cabane: {
     skyTop: '#020308', skyHorizon: '#0c111d', skyBottom: '#0c111d', fog: '#0d0807', fogNear: 9, fogFar: 26,
     hemiSky: '#3a2a22', hemiGround: '#0e0806', hemi: 0.75, key: '#ff9448', keyInt: 0.6, keyDir: [0.1, 0.45, -0.9],
