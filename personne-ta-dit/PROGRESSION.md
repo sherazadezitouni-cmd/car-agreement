@@ -78,3 +78,9 @@ Référence envoyée : vidéo Krampus (@alexs.stories, 3 min 08). Repris : date 
 |---|---|---|---|---|---|
 
 ## Bilans hebdomadaires
+
+## Épisode 8 (3D) — La Pontianak (Malaisie) — TEST nouveau format
+- Format testé : recette du compte de référence @monsieur.minuit0 (question au spectateur en 1re seconde, deux phrases d'annonce, heure + prénom + lieu, horloge à l'écran, héroïne qui pense tout haut, règle cachée, dernière phrase qui retourne tout, coupe sèche).
+- Livré : `atelier-3d/final/La Pontianak.mp4` (63,6 s, sans musique) + miniature « EN MALAISIE, UN BÉBÉ PLEURE ? N'OUVRE PAS ».
+- Si le test ne prend pas : l'élève choisira l'option A (5 idées d'histoires originales en situation moderne, même recette).
+- Pontianak est maintenant faite : ne plus la proposer.
