@@ -70,8 +70,8 @@ TEKE3 = [{'t': '@teke', 'name': 'click'}, {'t': '@teke+0.55', 'name': 'click'}, 
 # 1. La question (0-6 s).
 S("Si tu entends « teke, teke, teke » derrière toi, la nuit, tu te retournes ?",
   camera={'path': [{'t': 0, 'pos': [-4.6, 0.3, 0.55], 'look': [-9, 0.5, 0.0], 'fov': 40},
-                   {'t': 5.5, 'pos': [-2.6, 0.34, 0.7], 'look': [-9, 0.55, 0.0], 'fov': 40, 'ease': 'linear'}]},
-  props=[T([-12, 0, 0.0], 90, crawl=1.5, path=[{'t': 0, 'pos': [-9.6, 0, 0.0]}, {'t': 5.5, 'pos': [-4.9, 0, 0.1]}])],
+                   {'t': 6.1, 'pos': [-1.5, 0.36, 0.75], 'look': [-9, 0.55, 0.0], 'fov': 40, 'ease': 'linear'}]},
+  props=[T([-12, 0, 0.0], 90, crawl=1.5, path=[{'t': 0, 'pos': [-9.6, 0, 0.0]}, {'t': 6.1, 'pos': [-4.9, 0, 0.1]}])],
   sfx=[{'t': 0, 'name': 'wind', 'dur': 4}] + TEKE3, variant=1)
 
 P1 = [1.0, 0, 0.2]
@@ -94,9 +94,9 @@ S("Japon. Vingt-trois heures quarante.",
 
 S("Kenji a raté le dernier train. Il rentre à pied, le long des rails.",
   [A('hero', [-9.5, 0, 0.3], 90, gait='walk', face='neutral',
-     path=[{'t': 0, 'pos': [-9.5, 0, 0.3]}, {'t': 5.0, 'pos': [-3.5, 0, 0.3]}])],
+     path=[{'t': 0, 'pos': [-9.5, 0, 0.3]}, {'t': 4.9, 'pos': [-3.5, 0, 0.3]}])],
   {'path': [{'t': 0, 'pos': [-7.8, 1.25, 4.6], 'look': [-9.3, 1.25, 0.3], 'fov': 44},
-            {'t': 5.0, 'pos': [-1.6, 1.25, 4.4], 'look': [-3.3, 1.25, 0.3], 'fov': 44, 'ease': 'cruise'}]},
+            {'t': 4.9, 'pos': [-1.6, 1.25, 4.4], 'look': [-3.3, 1.25, 0.3], 'fov': 44, 'ease': 'cruise'}]},
   sfx=[{'t': 0.2, 'name': 'footsteps', 'dur': 4.2}])
 
 S("Derrière lui, un petit bruit. Teke. Teke. Teke.",
@@ -121,10 +121,10 @@ S("Il se retourne. La rue est vide.",
 
 S("Il repart. Le bruit aussi. Plus vite.",
   [A('hero', [1.2, 0, 0.3], 90, gait='jog', face='scared',
-     path=[{'t': 0, 'pos': [1.2, 0, 0.3]}, {'t': 3.6, 'pos': [7.4, 0, 0.3]}])],
+     path=[{'t': 0, 'pos': [1.2, 0, 0.3]}, {'t': 2.7, 'pos': [7.4, 0, 0.3]}])],
   {'path': [{'t': 0, 'pos': [4.3, 0.45, 1.5], 'look': [1.2, 1.05, 0.3], 'fov': 46},
-            {'t': 3.6, 'pos': [10.5, 0.45, 1.5], 'look': [7.4, 1.05, 0.3], 'fov': 46, 'ease': 'cruise'}]},
-  sfx=[{'t': 0.1, 'name': 'footsteps', 'dur': 3.2}, {'t': '@bruit', 'name': 'click'}, {'t': '@bruit+0.35', 'name': 'click'},
+            {'t': 2.7, 'pos': [10.5, 0.45, 1.5], 'look': [7.4, 1.05, 0.3], 'fov': 46, 'ease': 'cruise'}]},
+  sfx=[{'t': 0.1, 'name': 'footsteps', 'dur': 2.4}, {'t': '@bruit', 'name': 'click'}, {'t': '@bruit+0.35', 'name': 'click'},
        {'t': '@vite', 'name': 'click'}, {'t': '@vite+0.25', 'name': 'click'}, {'t': '@vite+0.5', 'name': 'click'}],
   fx={'shake': 0.3})
 
@@ -146,30 +146,30 @@ S("Petit, on lui racontait l'histoire de Teke Teke.",
 
 S("Une lycéenne tombée sur les rails, coupée en deux par un train.",
   camera=cam([5.5, 0.55, -2.75], [-10, 1.5, -4.0], 50, to={'pos': [6.3, 0.5, -2.7], 'look': [-10, 1.6, -4.0]}),
-  props=[TRAIN(**{'from': -78, 'speed': 27, 'at': 0})],
+  props=[TRAIN(**{'from': -78, 'speed': 30, 'at': 0})],
   overlays=[{'type': 'flash', 'at': '@deux'}],
   sfx=[{'t': 0.3, 'name': 'riser', 'dur': 2.4}, {'t': '@deux', 'name': 'boom'}, {'t': '@deux', 'name': 'whoosh', 'dur': 1.6}],
   fx={'shake': 0.7})
 
 S("Depuis, elle avance sur les mains. Et ses coudes font : teke, teke, teke.",
   camera={'path': [{'t': 0, 'pos': [-3.4, 0.32, 1.25], 'look': [-6.4, 0.42, 0.5], 'fov': 40},
-                   {'t': 5.6, 'pos': [-1.0, 0.32, 1.35], 'look': [-3.9, 0.42, 0.5], 'fov': 40, 'ease': 'linear'}]},
-  props=[T([-6.6, 0, 0.5], 90, crawl=1.4, path=[{'t': 0, 'pos': [-6.6, 0, 0.5]}, {'t': 5.6, 'pos': [-3.9, 0, 0.5]}])],
+                   {'t': 4.9, 'pos': [-1.0, 0.32, 1.35], 'look': [-3.9, 0.42, 0.5], 'fov': 40, 'ease': 'linear'}]},
+  props=[T([-6.6, 0, 0.5], 90, crawl=1.4, path=[{'t': 0, 'pos': [-6.6, 0, 0.5]}, {'t': 4.9, 'pos': [-3.9, 0, 0.5]}])],
   sfx=TEKE3, variant=1)
 
 S("On dit qu'elle va plus vite qu'une voiture.",
   camera={'path': [{'t': 0, 'pos': [-11.0, 0.5, 3.4], 'look': [-13.5, 0.4, 0.2], 'fov': 50},
-                   {'t': 3.0, 'pos': [5.5, 0.5, 3.4], 'look': [4.5, 0.4, 0.2], 'fov': 50, 'ease': 'cruise'}]},
-  props=[T([-14, 0, 0.2], 90, crawl=4.5, path=[{'t': 0, 'pos': [-14, 0, 0.2]}, {'t': 3.0, 'pos': [5.0, 0, 0.2]}])],
+                   {'t': 2.0, 'pos': [5.5, 0.5, 3.4], 'look': [4.5, 0.4, 0.2], 'fov': 50, 'ease': 'cruise'}]},
+  props=[T([-14, 0, 0.2], 90, crawl=4.5, path=[{'t': 0, 'pos': [-14, 0, 0.2]}, {'t': 2.0, 'pos': [5.0, 0, 0.2]}])],
   sfx=[{'t': 0, 'name': 'whoosh', 'dur': 1.4}, {'t': 0.2, 'name': 'ticks', 'dur': 2.4}], fx={'shake': 0.6}, variant=1, cut='whip')
 
 # 4. La fuite.
 S("Kenji court. Le passage à niveau. Les feux rouges.",
   [A('hero', [2.5, 0, 0.3], 90, gait='sprint', face='scared',
-     path=[{'t': 0, 'pos': [2.5, 0, 0.3]}, {'t': 4.2, 'pos': [9.4, 0, 0.2]}])],
+     path=[{'t': 0, 'pos': [2.5, 0, 0.3]}, {'t': 2.9, 'pos': [9.4, 0, 0.2]}])],
   {'path': [{'t': 0, 'pos': [5.6, 1.2, 0.95], 'look': [2.5, 1.3, 0.3], 'fov': 44},
-            {'t': 4.2, 'pos': [12.4, 1.2, 0.9], 'look': [9.4, 1.3, 0.2], 'fov': 44, 'ease': 'cruise'}]},
-  sfx=[{'t': 0, 'name': 'footsteps', 'dur': 3.8}, {'t': '@feux', 'name': 'bell'}],
+            {'t': 2.9, 'pos': [12.4, 1.2, 0.9], 'look': [9.4, 1.3, 0.2], 'fov': 44, 'ease': 'cruise'}]},
+  sfx=[{'t': 0, 'name': 'footsteps', 'dur': 2.7}, {'t': '@feux', 'name': 'bell'}],
   fx={'shake': 0.45, 'speedLines': 'hero'})
 
 P4 = [9.4, 0, 0.2]
@@ -197,8 +197,8 @@ S("Mais il a oublié un détail.",
   sfx=[{'t': '@detail', 'name': 'subdrop'}])
 
 S("Teke Teke n'a plus de jambes.",
-  camera=cam([-3.6, 0.4, 3.1], [-4.5, 0.42, 0.65], 40, to={'pos': [-3.8, 0.36, 2.7], 'look': [-4.45, 0.42, 0.65]}),
-  props=[T([-4.8, 0, 0.6], 90, crawl=0.9, path=[{'t': 0, 'pos': [-4.9, 0, 0.6]}, {'t': 3.0, 'pos': [-4.2, 0, 0.75]}])],
+  camera=cam([-4.0, 0.5, 5.3], [-4.5, 0.75, 0.65], 44, to={'pos': [-4.2, 0.45, 4.7], 'look': [-4.5, 0.72, 0.65]}),
+  props=[T([-4.8, 0, 0.6], 90, crawl=0.9, path=[{'t': 0, 'pos': [-4.9, 0, 0.6]}, {'t': 2.0, 'pos': [-4.2, 0, 0.75]}])],
   sfx=[{'t': '@jambes', 'name': 'heartbeat'}], variant=1, cut='flash')
 
 EYE = [9.3, 1.5, 0.2]

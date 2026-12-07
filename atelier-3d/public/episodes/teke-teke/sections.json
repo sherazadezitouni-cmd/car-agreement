@@ -10,8 +10,9 @@
   "voice_id": "RINb2PsSYGXD07PG6mx3",
   "model": "eleven_v4",
   "text": "[français de France, conteur grave, voix basse et inquiétante, lent] Si tu entends « teke, teke, teke » derrière toi, la nuit, tu te retournes ? Kenji s'est retourné. Et il n'a vu personne. Japon. Vingt-trois heures quarante.",
-  "url": null,
-  "file": null
+  "url": "/home/user/car-agreement/atelier-3d/public/episodes/teke-teke/vo/s01_elevenlabs.mp3",
+  "file": "vo/s01.wav",
+  "tempo": 1.06
  },
  {
   "id": "s02",
@@ -38,7 +39,8 @@
   "voice_id": "RINb2PsSYGXD07PG6mx3",
   "model": "eleven_v4",
   "text": "[français de France, conteur grave, voix basse et inquiétante, lent] Kenji a raté le dernier train. Il rentre à pied, le long des rails. Derrière lui, un petit bruit. Teke. Teke. Teke. Un chat ? Une valise qu'on traîne ? Il se retourne. La rue est vide. Il repart. Le bruit aussi. Plus vite. Et Kenji se souvient. Petit, on lui racontait l'histoire de Teke Teke. Une lycéenne tombée sur les rails, coupée en deux par un train. Depuis, elle avance sur les mains. Et ses coudes font : teke, teke, teke. On dit qu'elle va plus vite qu'une voiture. Kenji court. Le passage à niveau. Les feux rouges. Il se retourne encore. Personne. Vingt-trois heures cinquante. Plus un bruit. Kenji rit. Il s'est fait peur tout seul. Mais il a oublié un détail. Teke Teke n'a plus de jambes. Depuis le début, il regardait à sa hauteur. Elle, elle était en bas.",
-  "url": null,
-  "file": null
+  "url": "/home/user/car-agreement/atelier-3d/public/episodes/teke-teke/vo/s02_elevenlabs.mp3",
+  "file": "vo/s02.wav",
+  "tempo": 1
  }
 ]
