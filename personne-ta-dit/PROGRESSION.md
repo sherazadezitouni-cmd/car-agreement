@@ -84,3 +84,10 @@ Référence envoyée : vidéo Krampus (@alexs.stories, 3 min 08). Repris : date 
 - Livré : `atelier-3d/final/La Pontianak.mp4` (63,6 s, sans musique) + miniature « EN MALAISIE, UN BÉBÉ PLEURE ? N'OUVRE PAS ».
 - Si le test ne prend pas : l'élève choisira l'option A (5 idées d'histoires originales en situation moderne, même recette).
 - Pontianak est maintenant faite : ne plus la proposer.
+
+## Épisode 9 (3D) — Teke Teke (Japon)
+- Le format « question + histoire » est VALIDÉ par l'élève (07/12 : « ce format est parfait », plus de vues et de likes sur la Pontianak). C'est le format par défaut.
+- Demande de l'élève : image plus dynamique. Fait : pluie, train qui passe, feux rouges, caméras qui suivent la marche et la course, coupes sèches, héros en jaune.
+- Livré : `atelier-3d/final/Teke Teke.mp4` (63,3 s, sans musique) + miniature « AU JAPON, TEKE… TEKE… ? COURS ».
+- Teke Teke est faite : ne plus la proposer. Restent dans la banque : Banshee, Baba Yaga, Nøkken.
+- Technique : `ALIGN=elevenlabs` + proxy aussi pour `episode.mjs align` ; l'accessoire train s'appelle `densha` (« train » est déjà pris).
