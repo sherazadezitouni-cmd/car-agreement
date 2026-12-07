@@ -251,7 +251,6 @@ export const TekeTeke: BatchProp = ({ spec, t }) => {
         <Box p={[0, 0.07, -0.34]} r={[0.12, 0, 0]} s={[0.34, 0.07, 0.3]} c="#141a2c" />
         {[-0.15, -0.05, 0.06, 0.16].map((x, i) => <Box key={i} p={[x, 0.03, -0.55 - (i % 2) * 0.09]} r={[0, x, 0]} s={[0.08, 0.02, 0.22 + (i % 3) * 0.08]} c="#141a2c" shadow={false} />)}
         {/* col marin */}
-        {[-1, 1].map(k => <Box key={k} p={[k * 0.15, 0.45, 0.1]} r={[-0.55, 0, 0]} s={[0.05, 0.03, 0.2]} c="#c9cedb" />)}
         <Box p={[0, 0.39, 0.27]} r={[0.5, 0, 0]} s={[0.08, 0.14, 0.02]} c="#b0202a" />
         {arm(1)}
         {arm(-1)}
@@ -268,14 +267,15 @@ export const TekeTeke: BatchProp = ({ spec, t }) => {
             ))}
             <Box p={[0, -0.07, 0.115]} s={[0.05 + smile * 0.06, 0.008 + smile * 0.008, 0.015]} c="#030304" />
             {smile > 0.01 && [-1, 1].map(s => <Box key={s} p={[s * (0.035 + smile * 0.04), -0.058 + smile * 0.014, 0.11]} r={[0, 0, s * 0.55 * smile]} s={[0.04 * smile, 0.009, 0.015]} c="#030304" />)}
-            {/* cheveux : calotte, nappe dans le dos, rideau devant le visage qui s'écarte */}
-            <Ball p={[0, 0.045, -0.04]} s={[0.125, 0.145, 0.115]} c={CHEVEUX} />
-            <Box p={[0, -0.25, -0.09]} s={[0.25, 0.55, 0.05]} c={CHEVEUX} />
-            {[-0.09, -0.05, -0.012, 0.028, 0.068, 0.1].map((x, i) => {
-              const side = x < 0.01 ? -1 : 1;
-              const open = up * (0.12 + Math.abs(x) * 0.5);
-              return <Box key={i} p={[x + side * open, -0.15 - (i % 2) * 0.04, 0.12 - up * 0.03]} r={[0.04, 0, side * up * 0.35 + Math.sin(t * 0.7 + i) * 0.03]} s={[0.034, 0.4 + (i % 3) * 0.06, 0.025]} c={CHEVEUX} />;
-            })}
+            {/* cheveux : calotte, frange, nappe dans le dos, deux mèches de côté, et deux voiles arrondis devant le visage qui glissent sur les côtés */}
+            <Ball p={[0, 0.045, -0.04]} s={[0.127, 0.147, 0.117]} c={CHEVEUX} />
+            <Ball p={[0, 0.1, 0.075]} s={[0.105, 0.05, 0.06]} c={CHEVEUX} />
+            <Ball p={[0, -0.2, -0.085]} s={[0.135, 0.34, 0.045]} c={CHEVEUX} />
+            {[-1, 1].map(k => <Ball key={'c' + k} p={[k * 0.112, -0.17, 0.0]} r={[0, 0, k * 0.05]} s={[0.04, 0.3, 0.07]} c={CHEVEUX} />)}
+            {[-1, 1].map(k => (
+              <Ball key={'v' + k} p={[k * (0.042 + up * 0.066), -0.1 - up * 0.04, 0.112 - up * 0.045]} r={[0.03, 0, k * (0.04 + up * 0.08) + Math.sin(t * 0.7 + k) * 0.015]}
+                s={[0.062 - up * 0.022, 0.27, 0.03]} c={CHEVEUX} />
+            ))}
           </group>
         </group>
       </group>
