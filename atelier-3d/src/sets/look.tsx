@@ -109,6 +109,12 @@ export const PALETTES: Record<string, Palette> = {
     hemiSky: '#46588a', hemiGround: '#0c0e16', hemi: 1.15, key: '#9db4e6', keyInt: 0.7, keyDir: [-0.3, 0.5, -0.8],
     rim: '#b9ccf6', rimAmbient: 0.55, windows: '#18264a', windowsLit: false,
   },
+  // Japon (Teke Teke) : rue le long d'une voie ferrée, nuit de pluie, lueur de la ville.
+  voie: {
+    skyTop: '#05061a', skyHorizon: '#3a2c5e', skyBottom: '#3a2c5e', fog: '#221d3c', fogNear: 14, fogFar: 95,
+    hemiSky: '#6a78b8', hemiGround: '#1a1626', hemi: 1.9, key: '#b8c6f2', keyInt: 1.0, keyDir: [0.3, 0.6, 0.6],
+    rim: '#ffd0a0', rimAmbient: 0.6, windows: '#ffd27a', windowsLit: true,
+  },
   cabane: {
     skyTop: '#020308', skyHorizon: '#0c111d', skyBottom: '#0c111d', fog: '#0d0807', fogNear: 9, fogFar: 26,
     hemiSky: '#3a2a22', hemiGround: '#0e0806', hemi: 0.75, key: '#ff9448', keyInt: 0.6, keyDir: [0.1, 0.45, -0.9],
