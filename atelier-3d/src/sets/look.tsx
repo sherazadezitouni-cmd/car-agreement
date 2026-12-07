@@ -115,6 +115,23 @@ export const PALETTES: Record<string, Palette> = {
     hemiSky: '#6a78b8', hemiGround: '#1a1626', hemi: 1.9, key: '#b8c6f2', keyInt: 1.0, keyDir: [0.3, 0.6, 0.6],
     rim: '#ffd0a0', rimAmbient: 0.6, windows: '#ffd27a', windowsLit: true,
   },
+  // Irlande (la Banshee) : lande sous la pleine lune ; la chaumière au feu ; la chaumière la nuit.
+  lande: {
+    skyTop: '#030a26', skyHorizon: '#1f4f86', skyBottom: '#1f4f86', fog: '#16345a', fogNear: 12, fogFar: 100,
+    hemiSky: '#7a94c8', hemiGround: '#16241e', hemi: 2.1, key: '#cfe0ff', keyInt: 1.5, keyDir: [0.2, 0.6, 0.75],
+    rim: '#e6f0ff', rimAmbient: 0.65, sun: { color: '#f4f6f0', size: 3.2, dir: [-0.3, 0.5, -1] }, stars: true,
+    windows: '#ffb964', windowsLit: true,
+  },
+  chaumiere: {
+    skyTop: '#040816', skyHorizon: '#16284a', skyBottom: '#16284a', fog: '#140c08', fogNear: 10, fogFar: 30,
+    hemiSky: '#8a6a4e', hemiGround: '#20140e', hemi: 1.3, key: '#ffb070', keyInt: 0.6, keyDir: [-0.7, 0.5, 0.4],
+    rim: '#ffb46a', rimAmbient: 0.5, windows: '#16284a', windowsLit: false,
+  },
+  chaumiereNuit: {
+    skyTop: '#040816', skyHorizon: '#16284a', skyBottom: '#16284a', fog: '#0a1020', fogNear: 9, fogFar: 28,
+    hemiSky: '#5a6ea8', hemiGround: '#141018', hemi: 1.5, key: '#a8c0f0', keyInt: 0.8, keyDir: [0.1, 0.5, -0.85],
+    rim: '#c2d6ff', rimAmbient: 0.6, windows: '#16284a', windowsLit: false,
+  },
   cabane: {
     skyTop: '#020308', skyHorizon: '#0c111d', skyBottom: '#0c111d', fog: '#0d0807', fogNear: 9, fogFar: 26,
     hemiSky: '#3a2a22', hemiGround: '#0e0806', hemi: 0.75, key: '#ff9448', keyInt: 0.6, keyDir: [0.1, 0.45, -0.9],
