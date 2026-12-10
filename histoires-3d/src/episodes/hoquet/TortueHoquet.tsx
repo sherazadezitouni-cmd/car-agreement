@@ -631,7 +631,7 @@ const Compris: React.FC = () => {
         plans={dyn(
           [
             { a: 0, brut: true, ...vif(VERS_TETE, rapproche(VERS_TETE, 0.9)) },
-            { a: b[1], brut: true, ...vif(cadre([3.4, 2.4, -5.6], [13, 5.2, -16.5], 56), cadre([4.2, 2.5, -6.4], [13, 5.0, -16.5], 56)) },
+            { a: b[1], brut: true, ...vif(cadre([3.5, 10.5, -3.5], [13.0, 4.4, -16.6], 52), cadre([4.5, 10.0, -5.0], [13.0, 4.2, -16.6], 52)) },
             { a: 149, brut: true, ...vif(cadre([-4.6, 6.6, 3.6], [0, 1.0, -5.5], 54), cadre([-4.0, 6.0, 2.6], [0, 1.0, -5.5], 54)) },
             { a: b[2], brut: true, ...vif(face, rapproche(face, 0.88)), punchs: [254] },
           ],
