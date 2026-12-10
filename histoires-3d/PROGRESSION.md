@@ -3,7 +3,7 @@
 Mis à jour le : 2026-12-10
 Studio : `~/Projets/histoires-3d` (raccourci vers le dépôt `car-agreement/histoires-3d`, branche `claude/bold-fermi-24cku8`)  ·  Ordinateur : session cloud Linux (machine temporaire : studio à sauvegarder)  ·  `node_modules.nosync` : non
 Chaîne : nom « Dans cette ville », @danscetteville_roblox (dans `src/chaine.ts`), pastille DCV
-Musique de fond : `public/musique/fond.mp3` = … (titre, artiste, bibliothèque audio YouTube)  (durée …)  /  à fournir avant l’étape 6
+Musique de fond : aucune dans le fichier (choix du 2026-12-10) ; le son tendance est ajouté dans TikTok / YouTube Shorts à la publication (étape 9), volume bas
 Clé ElevenLabs : ✅ compte déjà branché à la session cloud (forfait Starter, 29 488 caractères restants le 2026-12-10) ; pas de clé dans `.env` : lancer les scripts avec `NODE_USE_ENV_PROXY=1` et une clé factice `ELEVENLABS_API_KEY`
 Troupe : ⬜ à créer (étape 3) / ✅ `TROUPE.md` (héros : …, voix : … / à choisir)
 Publication : à la main (par défaut) / Upload-Post (option, s'il a déjà une clé)
@@ -18,7 +18,7 @@ Publication : à la main (par défaut) / Upload-Post (option, s'il a déjà une 
 ## Les 9 étapes
 (L'étape 2 et l'étape 3 ne se font qu'une fois par studio ; pour une nouvelle histoire : 1, puis 4 à 9.)
 - [x] 1. L'idée : `HISTOIRE.md`  ·  date : 2026-12-10  ·  porte B ; HISTOIRE.md : La tortue qui a le hoquet (hoquet, GEA-1) ; inspiration : aucune
-- [ ] 2. Le studio : installé le 2026-12-10, images test + test vidéo 3 s OK, `src/chaine.ts` rempli, ElevenLabs OK ; reste : musique (A maintenant / B plus tard), validation des images, sauvegarde du studio
+- [x] 2. Le studio : installé et testé (images, vidéo 3 s, carte d'abonnement), chaîne remplie, ElevenLabs OK, pas de musique dans le fichier (son ajouté dans l'appli)  ·  date : 2026-12-10
 - [ ] 3. Ta troupe : prénoms neufs, looks choisis, `out/casting/troupe.jpg` validée, `TROUPE.md`, voix du héros  ·  date : …
 - [ ] 4. Le script : `SCRIPT-<id>.md` validé (… s, … plans, CTA vers 75 %)  ·  date : …
 - [ ] 5. Décor et lieux : planche du décor et des persos de l'épisode validée  ·  date : …
@@ -28,7 +28,7 @@ Publication : à la main (par défaut) / Upload-Post (option, s'il a déjà une 
 - [ ] 9. Miniature et publication : textes + heure validés, publié ou fichier prêt  ·  date : …
 
 ## Où on en est
-Étape 2 presque finie : studio installé et testé. On attend de l'utilisateur : « on continue ? », le choix pour la musique, et où sauvegarder le studio (machine cloud temporaire).
+Étapes 1 et 2 faites. Prochaine : étape 3, la troupe (prénoms, looks, voix du héros).
 
 ## Fichiers clés
 | Quoi | Fichier |
