@@ -478,7 +478,7 @@ const Moi: React.FC = () => {
   const { frame, b, parle } = useScene(voix.moi);
   const hics = [10, 172];
   const kenzo: Acteur = { d: KENZO, p: [1.9, 0, 12.2], r: 0.0 };
-  const tombe = frame >= 26 && frame < b[2];
+  const tombe = frame >= 26 && frame < 172;
   const autres: Acteur[] = [
     { d: SANDRA, p: [-1.7, 0, 8.4], r: 0.3 },
     { d: ROGER, p: [1.2, 0, 6.6], r: -0.3 },
