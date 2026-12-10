@@ -1,0 +1,6 @@
+{ "titre": "Quel look pour Romy ?", "persos": [
+  { "nom": "couettes + rose", "echelle": 0.73, "coiffure": "couettes", "cheveux": "#3a2418", "peau": "#8a5a3c", "haut": "#ff6fa8", "chouchou": "#ffd23a", "cils": true, "sacADos": "#7a4fd6" },
+  { "nom": "queue + violet", "echelle": 0.73, "coiffure": "queue", "cheveux": "#e2453c", "peau": "#f2c7a2", "haut": "#7a4fd6", "chouchou": "#16b3a6", "cils": true, "rousseur": true, "echarpe": "#16b3a6" },
+  { "nom": "longs + serre-tête", "echelle": 0.73, "coiffure": "longs", "cheveux": "#1a1410", "peau": "#e8b48c", "haut": "#ff8a1f", "chapeau": "serre-tete", "couleurChapeau": "#2d6fd1", "cils": true, "lunettes": "#2d6fd1" },
+  { "nom": "afro + nœud", "echelle": 0.73, "coiffure": "afro", "cheveux": "#2a1a12", "peau": "#a8714c", "haut": "#16b3a6", "chapeau": "noeud", "couleurChapeau": "#ff6fa8", "cils": true, "dentsBonheur": true }
+]}

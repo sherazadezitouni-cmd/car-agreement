@@ -1,0 +1,5 @@
+{ "titre": "Quel look pour M. Pognon ?", "persos": [
+  { "nom": "haut-de-forme violet", "echelle": 1.02, "largeurTorse": 1.3, "coiffure": "chauve", "cheveux": "#3a3a3a", "peau": "#f2c7a2", "haut": "#7a4fd6", "torse": "costume", "chapeau": "haut-de-forme", "couleurChapeau": "#1a1a22", "chouchou": "#ffd23a", "montre": true, "barbeCourte": true },
+  { "nom": "barbe + bordeaux", "echelle": 1.04, "largeurTorse": 1.3, "coiffure": "plaque", "cheveux": "#d8d8d8", "peau": "#e8b48c", "haut": "#9b2d4a", "torse": "costume", "barbe": "#d8d8d8", "montre": true, "lunettes": "#ffd23a" },
+  { "nom": "costume noir + lunettes", "echelle": 1.0, "largeurTorse": 1.1, "coiffure": "plat", "cheveux": "#1a1410", "peau": "#c98f62", "haut": "#1a1a22", "torse": "costume", "lunettes": "#e2453c", "montre": true, "echarpe": "#ffd23a" }
+]}
