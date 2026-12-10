@@ -656,12 +656,12 @@ const Abonne: React.FC = () => {
   const { frame, b, parle } = useScene(voix.abonne);
   const hics = [58];
   const kenzo: Acteur = { d: KENZO, p: [-3.4, 0, -4.6], r: -0.1 * PI };
-  const face = vue(T(kenzo), -0.1 * PI + 0.2, 4.4, 0.05, 46, 0.5);
+  const face = vue(T(kenzo), -0.1 * PI + 0.2, 5.6, 0.05, 46, 1.25);
   return (
     <RenduForce.Provider value={1}>
       <SceneBlocs v={voix.abonne} {...SOUS} plans={dyn([{ a: 0, exact: true, ...vif(face, rapproche(face, 0.93)), punchs: hics }], duree(voix.abonne, 0.1))} monde={() => (
           <Monde f={frame} hics={hics} tete={TETE_PLACE} maisonZ={Z_1M} sauf={[0, 3, 8]}>
-            <A a={{ ...leve(kenzo, vol(frame, hics)), pose: "pointe", expr: "malin", parle: parle(0) }} />
+            <A a={{ ...leve(kenzo, vol(frame, hics) * 0.35), pose: "pointe", expr: "malin", parle: parle(0) }} />
           </Monde>
         )}
       >
