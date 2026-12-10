@@ -1,4 +1,4 @@
-# « La tortue qui a le hoquet » : script v1 (2026-12-10)
+# « La tortue qui a le hoquet » : script v2 (2026-12-10, validé)
 
 Fichier voix : `scripts/episodes/hoquet.mjs` (le texte exact, bloc par bloc).
 
@@ -37,7 +37,7 @@ Fichier voix : `scripts/episodes/hoquet.mjs` (le texte exact, bloc par bloc).
 ## Le script scène par scène (le narrateur, c'est Kenzo)
 | # | Scène (`id`) ≈ début | Texte dit (une phrase = un plan) | Qui parle | À l'écran | Mot jaune |
 |---|---|---|---|---|---|
-| 1 | **La loi** (`loi`) 0 s | « Dans cette ville, on vit sur le dos d'une tortue géante qui a le hoquet. » / « À chaque hoquet, toutes les maisons sautent. » / « Et personne ne sait comment l'arrêter. » | Kenzo | La tortue de 3/4, la ville sur son dos ; HIC, tout décolle | TORTUE, SAUTENT, SAIT |
+| 1 | **La loi** (`loi`) 0 s | « Dans cette ville, toutes les maisons sautent toutes les neuf secondes, parce que notre tortue a le hoquet. » / « Eh oui. On vit sur le dos d'une tortue géante. » / « Et personne ne sait comment l'arrêter. » | Kenzo | La tortue de 3/4, la ville sur son dos ; HIC, tout décolle | SAUTENT, TORTUE, SAIT |
 | 2 | **2 exemples** (`exemples`) 8 s | « Le boulanger ne vend plus que des crêpes : elles se retournent toutes seules. » / « Et mamie Ginette a scotché ses douze tasses à la table. » | Kenzo | La boulangerie, crêpe en l'air ; mamie et ses tasses scotchées | CRÊPES, DOUZE |
 | 3 | **Sauf moi** (`moi`) 15 s | « Tout le monde tombe dix fois par jour. » / « Sauf moi. Moi, je compte. » / « Neuf secondes entre deux hoquets. Jamais une de plus. » | Kenzo | Les habitants par terre ; Kenzo debout qui compte sur ses doigts | DIX, MOI, NEUF |
 | 4 | **Problème + indice** (`probleme`) 22 s | « Le problème, c'est la maison de mamie, tout au bord de la carapace. » / « À chaque hoquet, elle glisse d'un mètre. Il en reste trois. » / « Le maire, lui, vend des casques. » / **« Vingt pièces le casque. C'est pas gratuit ! »** / « Il a même vidé la fontaine pour remplir sa piscine. » | Kenzo / M. Pognon | La maison bleue au bord ; le stand de casques ; la fontaine à sec | CARAPACE, TROIS, CASQUES, GRATUIT, FONTAINE |
@@ -48,7 +48,7 @@ Fichier voix : `scripts/episodes/hoquet.mjs` (le texte exact, bloc par bloc).
 | 9 | **La chute** (`chute`) 70 s | « Depuis, plus un seul hoquet. » / « Par contre, hier… elle a commencé à éternuer. » | Kenzo | La ville calme au couchant ; gros plan sur le nez de la tortue qui frémit | SEUL, ÉTERNUER |
 
 ## Accroches alternatives (1re phrase)
-- « Dans cette ville, toutes les maisons sautent toutes les neuf secondes, parce que notre tortue a le hoquet. »
+- « Dans cette ville, on vit sur le dos d'une tortue géante qui a le hoquet. » (accroche de la v1)
 - « Dans ma ville, il ne faut jamais poser son verre : on vit sur une tortue géante qui a le hoquet. »
 
 ---

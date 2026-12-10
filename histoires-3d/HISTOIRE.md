@@ -9,7 +9,7 @@
 - **Durée visée** : 70 à 80 s ; **fin** : chute (gag) avec porte ouverte vers une partie 2
 
 ## Le hook (1re phrase, mot pour mot)
-« Dans cette ville, on vit sur le dos d'une tortue qui a le hoquet : à chaque hoquet, toutes les maisons sautent. »
+« Dans cette ville, toutes les maisons sautent toutes les neuf secondes, parce que notre tortue a le hoquet. »
 
 ## Titres proposés (sans « # »)
 1. Dans cette ville, la tortue a le hoquet

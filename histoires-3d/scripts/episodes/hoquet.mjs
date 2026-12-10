@@ -7,8 +7,8 @@ export const persos = {
 const b = (dit, affiche, qui) => (qui ? { qui, dit, affiche } : { dit, affiche });
 export const scenes = [
   { id: "loi", blocs: [
-    b("[playful, clear] Dans cette ville, on vit sur le dos d'une tortue géante qui a le hoquet.", "UNE *TORTUE* GÉANTE"),
-    b("[amused] À chaque hoquet, toutes les maisons sautent.", "LES MAISONS *SAUTENT*"),
+    b("[playful, clear] Dans cette ville, toutes les maisons sautent toutes les neuf secondes, parce que notre tortue a le hoquet.", "LES MAISONS *SAUTENT*"),
+    b("[amused] Eh oui. On vit sur le dos d'une tortue géante.", "UNE *TORTUE* GÉANTE"),
     b("[low] Et personne ne sait comment l'arrêter.", "PERSONNE NE *SAIT*"),
   ]},
   { id: "exemples", blocs: [

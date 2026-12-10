@@ -20,7 +20,7 @@ Publication : à la main (par défaut) / Upload-Post (option, s'il a déjà une 
 - [x] 1. L'idée : `HISTOIRE.md`  ·  date : 2026-12-10  ·  porte B ; HISTOIRE.md : La tortue qui a le hoquet (hoquet, GEA-1) ; inspiration : aucune
 - [x] 2. Le studio : installé et testé (images, vidéo 3 s, carte d'abonnement), chaîne remplie, ElevenLabs OK, pas de musique dans le fichier (son ajouté dans l'appli)  ·  date : 2026-12-10
 - [x] 3. Ta troupe : Kenzo, Romy, Sandra, Mamie Ginette, M. Pognon, Roger ; `out/casting/troupe.jpg` validée ; voix du héros choisie (audition, A) ; autres voix à choisir ; pas de connecteur ElevenLabs  ·  date : 2026-12-10
-- [ ] 4. Le script : `SCRIPT-<id>.md` validé (… s, … plans, CTA vers 75 %)  ·  date : …
+- [x] 4. Le script : `SCRIPT-hoquet.md` v2 validé (moule A, standard ; 256 mots, ≈ 77 s, 9 scènes, bascule 61 %, CTA 72 %, 1 691 caractères ; accroche « toutes les maisons sautent toutes les neuf secondes » ; `maire` = M. Pognon, voix à choisir ; fin ouverte vers une partie 2)  ·  date : 2026-12-10
 - [ ] 5. Décor et lieux : planche du décor et des persos de l'épisode validée  ·  date : …
 - [ ] 6. La voix et la musique : voix générée, accélérée ×1,2, montée de 3 demi-tons, bruitages, musique  ·  date : …
 - [ ] 7. Le montage : planche de contrôle de chaque scène validée  ·  date : …
@@ -28,7 +28,7 @@ Publication : à la main (par défaut) / Upload-Post (option, s'il a déjà une 
 - [ ] 9. Miniature et publication : textes + heure validés, publié ou fichier prêt  ·  date : …
 
 ## Où on en est
-Étapes 1 à 3 faites. Étape 4 : script v1 écrit (`SCRIPT-hoquet.md`, 250 mots, ≈ 75 s, bascule 60 %, CTA 72 %, 1 655 caractères), en attente du OK de l'utilisateur.
+Script validé. Prochaine étape : décor et lieux (étape 5), lieu `dos-tortue`.
 
 ## Fichiers clés
 | Quoi | Fichier |
