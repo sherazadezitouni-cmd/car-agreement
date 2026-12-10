@@ -477,12 +477,12 @@ const Exemples: React.FC = () => {
 const Moi: React.FC = () => {
   const { frame, b, parle } = useScene(voix.moi);
   const hics = [10, 172];
-  const kenzo: Acteur = { d: KENZO, p: [0.9, 0, 11.8], r: 0.08 };
+  const kenzo: Acteur = { d: KENZO, p: [1.9, 0, 12.2], r: 0.0 };
   const tombe = frame >= 26 && frame < b[2];
   const autres: Acteur[] = [
-    { d: SANDRA, p: [-1.3, 0, 8.6], r: 0.3 },
-    { d: ROGER, p: [2.0, 0, 7.4], r: -0.3 },
-    { d: ROMY, p: [-0.6, 0, 10.2], r: 0.5 },
+    { d: SANDRA, p: [-1.7, 0, 8.4], r: 0.3 },
+    { d: ROGER, p: [1.2, 0, 6.6], r: -0.3 },
+    { d: ROMY, p: [-0.7, 0, 11.2], r: 0.5 },
   ];
   const compte = Math.min(9, 1 + Math.floor((frame - b[2]) / 6.6));
   const face = vue(T(kenzo), 0.2, 3.8, 0.05, 46, -0.2);
@@ -493,7 +493,7 @@ const Moi: React.FC = () => {
         {...SOUS}
         plans={dyn(
           [
-            { a: 0, brut: true, ...vif(cadre([1.6, 2.6, 16.4], [0, 0.9, 9], 52), cadre([1.4, 2.4, 15.6], [0, 0.9, 9], 52)), punchs: [10] },
+            { a: 0, brut: true, ...vif(cadre([1.4, 7.2, 19.5], [0, 0.6, 9.4], 56), cadre([1.2, 6.8, 18.6], [0, 0.6, 9.4], 56)), punchs: [10] },
             { a: b[1], brut: true, ...vif(face, rapproche(face, 0.9)) },
             { a: b[2], brut: true, ...vif(vue(T(kenzo), -0.25, 4.6, 0.2, 46, 0.7), vue(T(kenzo), -0.25, 4.2, 0.2, 46, 0.7)), punchs: [172] },
           ],
