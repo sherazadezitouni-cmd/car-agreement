@@ -399,8 +399,8 @@ const DEHORS = cadre([28, 11, -82], [0, -1, -16], 50);
 const DEHORS2 = cadre([33, 13, -91], [0, -1, -16], 50);
 const FACE = cadre([-6, 5.5, -63], [0, 3.8, -42], 52);
 const FACE2 = cadre([-5, 5.0, -59], [0, 3.8, -42], 52);
-const BORD = cadre([-2.8, 4.8, -8.6], [6.6, 1.6, -18.6], 56);
-const BORD2 = cadre([-1.6, 4.2, -9.8], [6.6, 1.6, -18.6], 56);
+const BORD = cadre([16, 4.6, -31], [6.0, 0.6, -18.4], 54);
+const BORD2 = cadre([15, 4.2, -29.5], [6.0, 0.6, -18.4], 54);
 
 // ═════════════ 1. La loi ═════════════
 const Loi: React.FC = () => {
@@ -528,10 +528,10 @@ const Probleme: React.FC = () => {
   const { frame, b, parle } = useScene(voix.probleme);
   const hics = [110];
   const z = Z_3M + 0.9 - 0.9 * k01(frame, 110, 124);
-  const ginette: Acteur = { d: GINETTE, p: [4.2, 0, -16.2], r: -0.6 };
-  const maire: Acteur = { d: POGNON, p: [STAND[0], 0, STAND[2] - 0.95], r: 0.05 };
+  const ginette: Acteur = { d: GINETTE, p: [9.0, 0, -18.3], r: 2.63 };
+  const maire: Acteur = { d: POGNON, p: [STAND[0] - 2.9, 0, STAND[2] + 0.4], r: 0.25 };
   const bain: Acteur = { d: POGNON, p: [PISCINE[0], 0.12, PISCINE[2]], r: -PI / 2 + 0.5 };
-  const stand = cadre([1.8, 3.4, 2.2], [3.9, 2.3, -8.2], 54);
+  const stand = cadre([1.2, 3.4, 2.6], [2.7, 2.3, -8.0], 54);
   const pisc = 362;
   return (
     <RenduForce.Provider value={1}>
@@ -600,7 +600,7 @@ const Essais: React.FC = () => {
             <A a={{ ...leve(kenzo, vol(frame, hics) * 0.5), pose: bouh ? "joie" : frame >= b[1] ? "choc" : "penche", expr: bouh ? "colere" : frame >= b[1] ? "gene" : "malin" }} />
             <A a={{ ...leve(romy, vol(frame, hics) * 0.5), pose: bouh ? "joie" : frame >= b[1] ? "tete_basse" : "penche", expr: bouh ? "colere" : frame >= b[1] ? "gene" : "malin" }} />
             {frame >= b[2] ? <Matelas p={[0, 2.6 + h * 0.5 - vole * vole * 14, -42.6 - vole * 9]} r={[-vole * 2.4, 0, vole * 0.6]} /> : null}
-            <A a={{ d: GINETTE, p: [4.2, 0, -16.6], r: -0.6, pose: "choc", expr: "panique" }} />
+            <A a={{ d: GINETTE, p: [9.0, 0, -18.3], r: 2.63, pose: "choc", expr: "panique" }} />
           </Monde>
         )}
       >
@@ -726,7 +726,7 @@ const Victoire: React.FC = () => {
                 <A a={{ d: ROMY, p: [-2.0, 0, -3.6], r: 2.2, pose: "joie", expr: "joie" }} />
               </>
             ) : null}
-            {frame >= b[4] ? <A a={{ d: GINETTE, p: [4.2, 0, -16.6], r: -0.6, pose: "joie", expr: "joie" }} /> : null}
+            {frame >= b[4] ? <A a={{ d: GINETTE, p: [9.0, 0, -18.3], r: 2.63, pose: "joie", expr: "joie" }} /> : null}
           </Monde>
         )}
       >
