@@ -439,7 +439,7 @@ const Exemples: React.FC = () => {
   const hics = [61, 139];
   const boulanger: Acteur = { d: BOULANGER, p: [-3.3, 0, 10], r: PI / 2 - 0.5 };
   const main = mains(boulanger, 1.25, -0.75);
-  const camB = vue(T(boulanger), PI / 2 - 0.25, 7.6, 0.2, 54, 0.0);
+  const camB = vue(T(boulanger), PI / 2 - 0.25, 6.7, 0.2, 54, 0.0);
   const camG = cadre([-3.4, 4.4, -9.2], [TABLE[0], 1.5, TABLE[2]], 58);
   const t = k01(frame, 61, 87);
   const crepeY = frame >= 61 && frame < 87 ? Math.sin(t * PI) * 2.0 : 0;
@@ -544,7 +544,7 @@ const Probleme: React.FC = () => {
             { a: b[1], brut: true, ...vif(BORD2, rapproche(BORD2, 0.9)), punchs: [110] },
             { a: b[2], brut: true, ...vif(stand, rapproche(stand, 0.92)) },
             { a: b[3], brut: true, ...vif(vue(T(maire), 0.25, 4.6, 0, 46, -0.3), vue(T(maire), 0.25, 4.1, 0, 46, -0.3)) },
-            { a: b[4], brut: true, ...vif(cadre([-4.6, 6.6, 3.6], [0, 1.0, -5.5], 54), cadre([-4.0, 6.0, 2.6], [0, 1.0, -5.5], 54)) },
+            { a: b[4], brut: true, ...vif(cadre([-3.5, 5.8, 2.4], [0, 1.0, -5.5], 54), cadre([-3.1, 5.4, 1.8], [0, 1.0, -5.5], 54)) },
             { a: pisc, brut: true, ...vif(cadre([0.8, 5.4, -10.2], [8.7, 1.6, -2.6], 54), cadre([1.6, 5.0, -9.4], [8.7, 1.6, -2.6], 54)) },
           ],
           duree(voix.probleme, 0.1),
@@ -632,7 +632,7 @@ const Compris: React.FC = () => {
           [
             { a: 0, brut: true, ...vif(VERS_TETE, rapproche(VERS_TETE, 0.9)) },
             { a: b[1], brut: true, ...vif(cadre([3.5, 10.5, -3.5], [13.0, 4.4, -16.6], 52), cadre([4.5, 10.0, -5.0], [13.0, 4.2, -16.6], 52)) },
-            { a: 149, brut: true, ...vif(cadre([-4.6, 6.6, 3.6], [0, 1.0, -5.5], 54), cadre([-4.0, 6.0, 2.6], [0, 1.0, -5.5], 54)) },
+            { a: 149, brut: true, ...vif(cadre([-3.5, 5.8, 2.4], [0, 1.0, -5.5], 54), cadre([-3.1, 5.4, 1.8], [0, 1.0, -5.5], 54)) },
             { a: b[2], brut: true, ...vif(face, rapproche(face, 0.88)), punchs: [254] },
           ],
           duree(voix.compris, 0.1),

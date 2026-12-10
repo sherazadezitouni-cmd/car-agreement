@@ -21,7 +21,7 @@ if (V === S) {
   console.error("❌ La sortie doit être un autre fichier que la vidéo d'entrée.");
   process.exit(1);
 }
-const lire = (champ) => ffprobe("-select_streams", "v:0", "-show_entries", `stream=${champ}`, "-of", "csv=p=0", V).split(/\r?\n/)[0].trim();
+const lire = (champ) => ffprobe("-select_streams", "v:0", "-show_entries", `stream=${champ}`, "-of", "csv=p=0", V).split(/\r?\n/)[0].trim().replace(/,+$/, "");
 const FPS = lire("r_frame_rate"); // ex. 30/1
 const W = lire("width");
 const H = lire("height");
