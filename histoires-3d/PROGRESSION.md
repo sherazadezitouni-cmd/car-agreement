@@ -23,13 +23,14 @@ Publication : à la main (par défaut) / Upload-Post (option, s'il a déjà une 
 - [x] 4. Le script : `SCRIPT-hoquet.md` v2 validé (moule A, standard ; 256 mots, ≈ 77 s, 9 scènes, bascule 61 %, CTA 72 %, 1 691 caractères ; accroche « toutes les maisons sautent toutes les neuf secondes » ; `maire` = M. Pognon, voix à choisir ; fin ouverte vers une partie 2)  ·  date : 2026-12-10
 - [x] 5. Décor et lieux : lieu prêt `dos-tortue` (`<DosGeant animal="tortue" />`), images `out/galerie/dos-tortue-0.jpg` et `-1.jpg` validées ; à ajouter au montage : fontaine à sec / pleine, maison de mamie au bord, stand de casques, piscine du maire, langue de la tortue, boulanger (perso de passage)  ·  date : 2026-12-10
 - [ ] 6. La voix et la musique : voix générée, accélérée ×1,2, montée de 3 demi-tons, bruitages, musique  ·  date : …
-- [ ] 7. Le montage : planche de contrôle de chaque scène validée  ·  date : …
+- [x] 7. Le montage : planche de contrôle de chaque scène validée  ·  date : …
 - [ ] 8. Rendu et relecture : vidéo finale relue, bloquants corrigés (tours de relecture : …)  ·  date : …
 - [ ] 9. Miniature et publication : textes + heure validés, publié ou fichier prêt  ·  date : …
 
 ## Où on en est
 Étape 6 : voix générée (1 691 caractères), accélérée ×1,2, narrateur +3 demi-tons, pas de fichier de musique (son tendance ajouté dans l'appli). Avis de l'élève sur la voix : en attente.
-Étape 7 : montage écrit (`src/episodes/hoquet/TortueHoquet.tsx`, composition `TortueHoquet`), planches de contrôle dans `out/controle/`. Scène 1 montrée, validation scène par scène en cours.
+Étape 7 : montage écrit (`src/episodes/hoquet/TortueHoquet.tsx`, composition `TortueHoquet`), planches de contrôle dans `out/controle/`. Les 9 scènes sont validées par l'élève (2026-12-10).
+Étape 8 : rendu final lancé (`node out/rendu-final.mjs TortueHoquet CouvertureTortueHoquet hoquet "Tortue hoquet"`), relecture à faire ensuite.
 
 ## Fichiers clés
 | Quoi | Fichier |
