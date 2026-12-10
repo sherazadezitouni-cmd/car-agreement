@@ -70,3 +70,10 @@ Publication : à la main (par défaut) / Upload-Post (option, s'il a déjà une 
 ## Idées d'histoires en réserve
 - `AMO-3` « Dans cette ville, chaque fois que quelqu'un pense à toi, une fleur pousse dans ton jardin. » (quartier, émotion)
 - `PHY-5` « Dans cette tour, l'escalier a une marche de plus chaque soir. » (tour, mystère)
+
+
+## Étape 8 (2026-12-10)
+- Vidéo : `out/Tortue hoquet.mp4` (73,5 s, 1080×1920, −14,1 LUFS), couverture `out/couverture-hoquet.png` (validée par l'élève).
+- 2 tours de relecture. Corrigé : caméra dans un toit à 0:31 et 0:47 (plan fontaine), barre rouge devant le boulanger à 0:08.
+- Mineurs assumés : le maire flotte allongé dans la piscine ; plan de la langue un peu serré.
+- Étape 9 en cours : textes proposés (3 variantes), l'élève a demandé des hashtags ; choix des textes en attente.
