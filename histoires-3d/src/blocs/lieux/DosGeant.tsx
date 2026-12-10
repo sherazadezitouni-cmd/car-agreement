@@ -1,6 +1,7 @@
 import React, { useMemo } from "react";
 import { useCurrentFrame } from "remotion";
 import { Panneau } from "../Lieux";
+import type { V3 } from "../poses";
 import { AmbianceLieu, type Ciel, choix, figurant, hasard, Lot, Maillage, NuagesBlocs } from "./outils";
 import { arbre, cloture, FLEURS, lampadaire, maison } from "./pieces";
 
@@ -33,7 +34,7 @@ const MER_Y = -4; // niveau de la mer
 const SOL_Y = -16; // niveau du sol (tortue qui marche)
 
 // ───────────── La ville du plateau ─────────────
-const ville = (lot: Lot, lum: Lot, nuit: boolean, gens: boolean) => {
+const ville = (lot: Lot, lum: Lot, nuit: boolean, gens: boolean, eau = true) => {
   // plateau : terre (côtés), herbe, rue pavée, place
   lot.boite([22.4, 0.9, 42.4], [0, -0.45, 1], "#7a5a3a");
   lot.boite([22.2, 0.12, 42.2], [0, -0.04, 1], "#69b04f");
@@ -60,11 +61,13 @@ const ville = (lot: Lot, lum: Lot, nuit: boolean, gens: boolean) => {
     }
   }
   lot.cylindre(1.9, 0.6, [0, 0.3, -5.5], "#bdb6a8", undefined, true);
-  lot.cylindre(1.6, 0.1, [0, 0.62, -5.5], "#5fb8e8", undefined, true);
+  lot.cylindre(1.6, 0.1, [0, eau ? 0.62 : 0.2, -5.5], eau ? "#5fb8e8" : "#8f887a", undefined, true);
   lot.cylindre(0.35, 1.6, [0, 1.2, -5.5], "#bdb6a8", undefined, true);
   lot.cylindre(0.8, 0.2, [0, 2.0, -5.5], "#bdb6a8", undefined, true);
-  lot.boule([0.5, 0.9, 0.5], [0, 2.5, -5.5], "#bfe9ff");
-  for (let k = 0; k < 8; k++) lot.boule([0.22, 0.22, 0.22], [Math.sin(k) * 0.7, 1.4 + (k % 3) * 0.25, -5.5 + Math.cos(k) * 0.7], "#d8f2ff");
+  if (eau) {
+    lot.boule([0.5, 0.9, 0.5], [0, 2.5, -5.5], "#bfe9ff");
+    for (let k = 0; k < 8; k++) lot.boule([0.22, 0.22, 0.22], [Math.sin(k) * 0.7, 1.4 + (k % 3) * 0.25, -5.5 + Math.cos(k) * 0.7], "#d8f2ff");
+  }
   // bancs, arbres, stand de marché sur la place
   for (const s of [-1, 1]) {
     lot.dans([s * 5.4, 0, -5.5], (s * PI) / 2, () => {
@@ -236,7 +239,55 @@ const baleine = (lot: Lot, lum: Lot) => {
 };
 
 // ───────────── La tortue ─────────────
-const tortue = (lot: Lot, lum: Lot, milieu: "mer" | "sol") => {
+// La tête de la tortue, dans son propre repère (centre de la tête). `langue` 0 → 1 : elle tire la langue.
+const teteTortue = (lot: Lot, lum: Lot, langue = 0) => {
+  const PEAU = "#8fa86a";
+  const PEAU2 = "#748c52";
+  lot.boite([9, 6.6, 9], [0, 0, 0], PEAU);
+  lot.boite([8.2, 1.2, 8.4], [0, 3.6, 0.2], PEAU2);
+  lot.boite([8.6, 2.2, 3], [0, -2.4, -3.4], "#c8d89a");
+  const av = -4.55; // face avant de la tête
+  for (const s of [-1, 1]) {
+    lot.boite([2.5, 2.6, 0.2], [s * 2.3, 1.3, av], "#ffffff");
+    lot.boite([1.4, 1.6, 0.24], [s * 2.1, 1.1, av - 0.04], "#0f1420");
+    lum.boite([0.45, 0.45, 0.1], [s * 1.75, 1.6, av - 0.2], "#ffffff");
+    lot.boite([2.8, 0.5, 0.3], [s * 2.3, 2.85, av - 0.02], PEAU2, [0, 0, s * -0.15]);
+    lot.boite([1.2, 0.6, 0.12], [s * 3.3, -0.9, av - 0.04], "#f2a0a0");
+    lot.boite([0.4, 0.3, 0.14], [s * 0.6, -0.2, av - 0.06], "#2a3020");
+  }
+  // sourire : une bande sombre qui remonte aux deux bouts
+  lot.boite([4.6, 0.4, 0.14], [0, -1.6, av - 0.05], "#2a3020");
+  for (const s of [-1, 1]) lot.boite([0.9, 0.4, 0.14], [s * 2.6, -1.35, av - 0.05], "#2a3020", [0, 0, s * 0.5]);
+  if (langue > 0) {
+    // bouche ouverte et langue rose qui pend
+    lot.boite([3.2, 1.3, 0.16], [0, -2.1, av - 0.08], "#2a1418");
+    lot.boite([2.2, 0.5, 1.2 + langue * 2.2], [0, -2.5, av - 0.6 - langue * 1.1], "#ff7a9a");
+    lot.boite([2.2, 1.0 + langue * 2.6, 0.5], [0, -3.0 - langue * 1.3, av - 1.2 - langue * 2.2], "#ff7a9a");
+    lot.boite([0.12, 0.8 + langue * 2.2, 0.52], [0, -3.0 - langue * 1.2, av - 1.22 - langue * 2.2], "#e0587a");
+  }
+  for (let k = 0; k < 18; k++) lot.boite([0.9, 0.7, 0.9], [(hasard(k) - 0.5) * 7, 3.3 + hasard(k * 5) * 0.3, (hasard(k * 2) - 0.5) * 7], k % 2 ? PEAU2 : "#a0b87a");
+};
+export const TETE_TORTUE: V3 = [0, 3.2, -37.5];
+// La tête seule, pour l'animer dans un épisode (avec <DosGeant animal="tortue" tete={false} />) :
+// `tourne` = rotation autour de la verticale (radians), `penche` = vers le bas, `langue` 0 → 1, `saut` = décalage vertical.
+export const TeteTortue: React.FC<{ readonly tourne?: number; readonly penche?: number; readonly langue?: number; readonly saut?: number }> = ({ tourne = 0, penche = 0, langue = 0, saut = 0 }) => {
+  const l = Math.round(langue * 10) / 10;
+  const { mat, lum } = useMemo(() => {
+    const lumi = new Lot();
+    const lot = new Lot().lier(lumi);
+    teteTortue(lot, lumi, l);
+    return { mat: lot.geometrie(), lum: lumi.geometrie() };
+  }, [l]);
+  return (
+    <group position={[TETE_TORTUE[0], TETE_TORTUE[1] + saut, TETE_TORTUE[2] + 2.5]} rotation={[penche, tourne, 0]}>
+      <group position={[0, 0, -2.5]}>
+        <Maillage geo={mat} />
+        <Maillage geo={lum} lumineux force={1.1} />
+      </group>
+    </group>
+  );
+};
+const tortue = (lot: Lot, lum: Lot, milieu: "mer" | "sol", tete = true) => {
   const PEAU = "#8fa86a";
   const PEAU2 = "#748c52";
   const ECAILLE = ["#6b8e3a", "#5a7c30", "#7a9a44"];
@@ -269,24 +320,7 @@ const tortue = (lot: Lot, lum: Lot, milieu: "mer" | "sol") => {
   lot.boite([28, 3, 48], [0, -7.9, 1], "#d8c890");
   // cou (qui remonte) et grosse tête qui regarde devant : yeux sur la face avant, sourire, joues roses
   for (let k = 0; k < 5; k++) lot.boite([6.4 - k * 0.2, 4.6, 3.4], [0, -4.6 + k * 1.3, -25.5 - k * 2.0], k % 2 ? PEAU2 : PEAU, [-0.5, 0, 0]);
-  lot.dans([0, 3.2, -37.5], 0, () => {
-    lot.boite([9, 6.6, 9], [0, 0, 0], PEAU);
-    lot.boite([8.2, 1.2, 8.4], [0, 3.6, 0.2], PEAU2);
-    lot.boite([8.6, 2.2, 3], [0, -2.4, -3.4], "#c8d89a");
-    const av = -4.55; // face avant de la tête
-    for (const s of [-1, 1]) {
-      lot.boite([2.5, 2.6, 0.2], [s * 2.3, 1.3, av], "#ffffff");
-      lot.boite([1.4, 1.6, 0.24], [s * 2.1, 1.1, av - 0.04], "#0f1420");
-      lum.boite([0.45, 0.45, 0.1], [s * 1.75, 1.6, av - 0.2], "#ffffff");
-      lot.boite([2.8, 0.5, 0.3], [s * 2.3, 2.85, av - 0.02], PEAU2, [0, 0, s * -0.15]);
-      lot.boite([1.2, 0.6, 0.12], [s * 3.3, -0.9, av - 0.04], "#f2a0a0");
-      lot.boite([0.4, 0.3, 0.14], [s * 0.6, -0.2, av - 0.06], "#2a3020");
-    }
-    // sourire : une bande sombre qui remonte aux deux bouts
-    lot.boite([4.6, 0.4, 0.14], [0, -1.6, av - 0.05], "#2a3020");
-    for (const s of [-1, 1]) lot.boite([0.9, 0.4, 0.14], [s * 2.6, -1.35, av - 0.05], "#2a3020", [0, 0, s * 0.5]);
-    for (let k = 0; k < 18; k++) lot.boite([0.9, 0.7, 0.9], [(hasard(k) - 0.5) * 7, 3.3 + hasard(k * 5) * 0.3, (hasard(k * 2) - 0.5) * 7], k % 2 ? PEAU2 : "#a0b87a");
-  });
+  if (tete) lot.dans([0, 3.2, -37.5], 0, () => teteTortue(lot, lum));
   // pattes (sol) ou nageoires (mer)
   for (const sx of [-1, 1]) {
     for (const sz of [-1, 1]) {
@@ -369,7 +403,7 @@ const mer = (lot: Lot, animal: AnimalGeant) => {
   }
 };
 
-const sol = (lot: Lot) => {
+const sol = (lot: Lot, collines = true) => {
   lot.boite([700, 1, 700], [0, SOL_Y - 0.5, 0], "#d8c08a");
   // chemin de terre que suit la tortue, cailloux, buissons, petits arbres (pour l'échelle), traces de pas
   lot.boite([40, 0.1, 500], [0, SOL_Y + 0.05, 0], "#c9a870");
@@ -409,7 +443,7 @@ const sol = (lot: Lot) => {
   }
   for (let k = 0; k < 8; k++) figurant(lot, [(k % 2 ? 1 : -1) * (24 + hasard(k) * 8), SOL_Y, -70 + k * 9], (k % 2 ? -1 : 1) * PI / 2, k * 11 + 70, 1);
   // collines au loin
-  for (let k = 0; k < 18; k++) {
+  for (let k = 0; collines && k < 18; k++) {
     const a = (k / 18) * PI * 2;
     lot.boule([90, 30 + hasard(k) * 30, 60], [Math.sin(a) * 300, SOL_Y, Math.cos(a) * 300], choix(["#c9a870", "#b8986a", "#a8b878"], k));
   }
@@ -447,23 +481,26 @@ export const DosGeant: React.FC<{
   readonly jet?: number;
   readonly gens?: boolean;
   readonly enseignes?: boolean;
-}> = ({ animal = "baleine", milieu = "mer", ambiance = "jour", jet = 1, gens = true, enseignes = true }) => {
+  readonly eau?: boolean; // false = fontaine de la place à sec
+  readonly tete?: boolean; // false = tortue sans tête (à poser à part avec <TeteTortue />)
+  readonly nuages?: boolean; // false = sans les nuages ni les collines du fond (pour poser les siens)
+}> = ({ animal = "baleine", milieu = "mer", ambiance = "jour", jet = 1, gens = true, enseignes = true, eau = true, tete = true, nuages = true }) => {
   const ou = animal === "baleine" ? "mer" : milieu;
   const nuit = ambiance === "nuit";
   const { mat, lum } = useMemo(() => {
     const lumi = new Lot();
     const lot = new Lot().lier(lumi);
-    ville(lot, lumi, nuit, gens);
+    ville(lot, lumi, nuit, gens, eau);
     if (animal === "baleine") baleine(lot, lumi);
-    else tortue(lot, lumi, ou);
+    else tortue(lot, lumi, ou, tete);
     if (ou === "mer") mer(lot, animal);
-    else sol(lot);
+    else sol(lot, nuages);
     return { mat: lot.geometrie(), lum: lumi.geometrie() };
-  }, [animal, ou, nuit, gens]);
+  }, [animal, ou, nuit, gens, eau, tete, nuages]);
   return (
     <>
       <AmbianceLieu ciel={ambiance} soleil={ambiance === "couchant" ? [-60, 30, -50] : [50, 70, 40]} zone={34} />
-      <NuagesBlocs couleur={ambiance === "couchant" ? "#ffd2c0" : nuit ? "#3a4580" : "#ffffff"} />
+      {nuages ? <NuagesBlocs couleur={ambiance === "couchant" ? "#ffd2c0" : nuit ? "#3a4580" : "#ffffff"} /> : null}
       <Maillage geo={mat} />
       <Maillage geo={lum} lumineux force={nuit ? 2.2 : 1.1} />
       {ou === "mer" ? (

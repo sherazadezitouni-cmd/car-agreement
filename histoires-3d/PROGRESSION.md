@@ -28,7 +28,8 @@ Publication : à la main (par défaut) / Upload-Post (option, s'il a déjà une 
 - [ ] 9. Miniature et publication : textes + heure validés, publié ou fichier prêt  ·  date : …
 
 ## Où on en est
-Décor validé. Étape 6 : devis de la voix présenté, en attente du OK.
+Étape 6 : voix générée (1 691 caractères), accélérée ×1,2, narrateur +3 demi-tons, pas de fichier de musique (son tendance ajouté dans l'appli). Avis de l'élève sur la voix : en attente.
+Étape 7 : montage écrit (`src/episodes/hoquet/TortueHoquet.tsx`, composition `TortueHoquet`), planches de contrôle dans `out/controle/`. Scène 1 montrée, validation scène par scène en cours.
 
 ## Fichiers clés
 | Quoi | Fichier |

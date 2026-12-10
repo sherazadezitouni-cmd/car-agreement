@@ -3,6 +3,7 @@ import { Composition, Still } from "remotion";
 // Chaque histoire = un dossier src/episodes/<id>/ qui exporte sa composition, sa durée et sa couverture.
 // Pour ajouter une histoire : une ligne d'import + une <Composition> + une <Still> (voir l'exemple du géant).
 import { CouvertureGeant, dureeGeantNoir, GeantNoir } from "./episodes/geant/Geant";
+import { CouvertureTortueHoquet, dureeTortueHoquet, TortueHoquet } from "./episodes/hoquet/TortueHoquet";
 // Galerie des lieux (une image fixe par lieu) : node out/galerie.mjs out/galerie
 import { COMPOSANTS_GALERIE } from "./atelier/Galerie";
 // Images de casting de MA troupe (src/troupe/ma-troupe.ts) : node out/casting.mjs troupe|propositions|portrait …
@@ -15,6 +16,8 @@ export const RemotionRoot: React.FC = () => (
     {/* Exemple de référence : « Dans ma ville, il y a un géant qui ne bouge que dans le noir » */}
     <Composition id="GeantNoir" component={GeantNoir} durationInFrames={dureeGeantNoir(30)} fps={30} width={1080} height={1920} />
     <Still id="CouvertureGeant" component={CouvertureGeant} width={1080} height={1920} />
+    <Composition id="TortueHoquet" component={TortueHoquet} durationInFrames={dureeTortueHoquet(30)} fps={30} width={1080} height={1920} />
+    <Still id="CouvertureTortueHoquet" component={CouvertureTortueHoquet} width={1080} height={1920} />
     {/* NOUVELLES HISTOIRES ICI */}
     {/* Casting : la planche de la troupe, des propositions de looks (A, B, C…), le portrait d'un perso */}
     <Still id="Casting" component={Casting} width={1080} height={1920} defaultProps={{ titre: "Ta troupe" }} />
