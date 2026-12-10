@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════════════════════════════════════════
 // MA TROUPE : les personnages récurrents de TES histoires.
-// Troupe de départ, neutre : elle est remplacée à l'étape « Ta troupe » (prénoms, looks, voix choisis avec toi).
+// Troupe créée le 2026-12-10 à l'étape Ta troupe.
 //
 // Les nouvelles histoires importent leurs persos d'ici (pas de src/blocs/troupe.ts, qui garde ceux de l'exemple) :
 //   import { HEROS, AMI, MECHANT } from "../../troupe/ma-troupe";
@@ -22,140 +22,133 @@ export type MembreTroupe = {
 };
 
 // Le héros, enfant, qui raconte (couleur signature : vert pomme, personne d'autre ne la porte).
-const MALO: DefPerso = {
-  id: "malo",
-  nom: "Malo",
+const KENZO: DefPerso = {
+  id: "kenzo",
+  nom: "Kenzo",
   echelle: 0.74,
   largeurTorse: 0.96,
-  peau: "#c68a5e",
+  peau: "#c98f62",
   iris: "#3a2a1a",
-  sourcils: "#1e1a18",
-  cheveux: "#1e1a18",
-  coiffure: "crete",
+  sourcils: "#1a1410",
+  cheveux: "#1a1410",
+  coiffure: "plat",
+  chapeau: "casquette",
+  couleurChapeau: "#ffd23a",
+  echarpe: "#ffd23a",
   haut: "#4cc94a",
   manche: "#4cc94a",
   avantBras: "#4cc94a",
-  pantalon: "#2c3e66",
-  chaussure: "#ff8a1f",
-  semelle: "#f4f4f2",
+  pantalon: "#3a3f4a",
+  chaussure: "#f4f4f2",
   torse: "sweat",
-  sacADos: "#ff8a1f",
 };
 
-// Sa meilleure amie.
-const INES: DefPerso = {
-  id: "ines",
-  nom: "Inès",
-  echelle: 0.72,
+// Sa meilleure amie (couleur signature : violet).
+const ROMY: DefPerso = {
+  id: "romy",
+  nom: "Romy",
+  echelle: 0.73,
   largeurTorse: 0.92,
-  peau: "#8d5a3c",
-  iris: "#2a1a10",
+  peau: "#f2c7a2",
+  iris: "#4a6a3a",
+  sourcils: "#e2453c",
+  cheveux: "#e2453c",
+  coiffure: "queue",
+  chouchou: "#16b3a6",
+  cils: true,
+  rousseur: true,
+  echarpe: "#16b3a6",
+  haut: "#7a4fd6",
+  manche: "#7a4fd6",
+  avantBras: "#7a4fd6",
+  pantalon: "#3a3f4a",
+  chaussure: "#f4f4f2",
+  torse: "sweat",
+};
+
+// Sa maman (couleur signature : orange ; même peau et mêmes cheveux que Kenzo).
+const SANDRA: DefPerso = {
+  id: "sandra",
+  nom: "Sandra",
+  echelle: 0.96,
+  largeurTorse: 0.94,
+  peau: "#c98f62",
+  iris: "#3a2a1a",
   sourcils: "#1a1410",
-  cheveux: "#2a1a12",
-  coiffure: "afro",
-  chapeau: "serre-tete",
-  couleurChapeau: "#ffd23a",
+  cheveux: "#1a1410",
+  coiffure: "chignon",
   cils: true,
   levres: "#b0405a",
-  haut: "#16b3a6",
-  manche: "#16b3a6",
-  avantBras: "#16b3a6",
-  pantalon: "#3a3f4a",
-  chaussure: "#ff6fa8",
-  semelle: "#f4f4f2",
+  bouclesOreilles: true,
+  haut: "#ff8a1f",
+  manche: "#ff8a1f",
+  avantBras: "#ff8a1f",
+  pantalon: "#2c3e66",
+  chaussure: "#f4f4f2",
   torse: "gilet-court",
 };
 
-// Sa maman.
-const NADIA: DefPerso = {
-  id: "nadia",
-  nom: "Nadia",
-  echelle: 0.96,
-  largeurTorse: 0.94,
-  peau: "#e8b48a",
-  iris: "#4a6a3a",
-  sourcils: "#5a2a14",
-  cheveux: "#7a2e14",
-  coiffure: "longs",
-  cils: true,
-  levres: "#c0506a",
-  haut: "#9b2d4a",
-  manche: "#9b2d4a",
-  avantBras: "#9b2d4a",
-  pantalon: "#2c2f3a",
-  chaussure: "#6b3a1e",
-  semelle: "#3a2a20",
-  torse: "sweat",
-  echarpe: "#e9b22e",
-};
-
-// Sa grand-mère.
-const ODETTE: DefPerso = {
-  id: "odette",
-  nom: "Mamie Odette",
+// Sa grand-mère (couleur signature : bleu).
+const GINETTE: DefPerso = {
+  id: "ginette",
+  nom: "Mamie Ginette",
   echelle: 0.86,
   largeurTorse: 1.08,
-  peau: "#f2cdb0",
+  peau: "#c98f62",
   joues: "#ff9a9a",
-  iris: "#5a7ab0",
+  iris: "#3a2a1a",
   sourcils: "#cfcfcf",
   cheveux: "#dadae2",
-  coiffure: "couettes",
-  chouchou: "#ff6fa8",
+  coiffure: "chignon",
   cils: true,
-  lunettes: "#3a7bd5",
-  haut: "#e86fa5",
-  manche: "#e86fa5",
-  avantBras: "#e86fa5",
-  basGilet: "#e86fa5",
+  lunettes: "#e2453c",
+  haut: "#2d6fd1",
+  manche: "#2d6fd1",
+  avantBras: "#2d6fd1",
+  basGilet: "#2d6fd1",
   pantalon: "#5a4a6a",
   chaussure: "#d9c3a0",
   torse: "gilet-long",
 };
 
-// Le maire : le méchant comique, qui revient d'histoire en histoire.
-const DUCROC: DefPerso = {
-  id: "ducroc",
-  nom: "M. Ducroc",
-  echelle: 1.06,
-  largeurTorse: 1.26,
-  peau: "#f0bfa0",
-  joues: "#ff8a8a",
-  iris: "#3a3a2a",
-  sourcils: "#1a1410",
-  cheveux: "#1a1410",
+// Le maire : le méchant comique, qui revient d'histoire en histoire (couleur signature : bordeaux).
+const POGNON: DefPerso = {
+  id: "pognon",
+  nom: "M. Pognon",
+  echelle: 1.04,
+  largeurTorse: 1.3,
+  peau: "#e8b48c",
+  iris: "#4a3a2a",
+  sourcils: "#d8d8d8",
+  cheveux: "#d8d8d8",
   coiffure: "plaque",
-  barbeCourte: true,
-  chapeau: "haut-de-forme",
-  couleurChapeau: "#1a1a1e",
-  chouchou: "#e2453c", // ruban du haut-de-forme
-  haut: "#5b2a86",
-  manche: "#5b2a86",
-  avantBras: "#5b2a86",
+  barbe: "#d8d8d8",
+  lunettes: "#ffd23a",
   montre: true,
-  pantalon: "#5b2a86",
-  chaussure: "#1a1410",
+  haut: "#9b2d4a",
+  manche: "#9b2d4a",
+  avantBras: "#9b2d4a",
+  pantalon: "#3a3f4a",
+  chaussure: "#f4f4f2",
   torse: "costume",
 };
 
-// Le voisin.
-const RAOUL: DefPerso = {
-  id: "raoul",
-  nom: "Raoul",
+// Le voisin (couleur signature : rose).
+const ROGER: DefPerso = {
+  id: "roger",
+  nom: "Roger",
   echelle: 1.0,
   largeurTorse: 1.14,
-  peau: "#d9a07a",
+  peau: "#f0c4a4",
   iris: "#3a2a1a",
-  sourcils: "#4a3a2a",
-  cheveux: "#4a3a2a",
-  coiffure: "plat",
+  sourcils: "#7a4a22",
+  cheveux: "#7a4a22",
+  coiffure: "chauve",
   barbeCourte: true,
   dentsBonheur: true,
-  chapeau: "casquette",
-  couleurChapeau: "#e2453c",
-  haut: "#6fb6e8",
-  manche: "#6fb6e8",
-  avantBras: "#d9a07a",
+  haut: "#ff6fa8",
+  manche: "#ff6fa8",
+  avantBras: "#f0c4a4",
   pantalon: "#6b7a3a",
   revers: "#7d8c4a",
   chaussure: "#7a4a24",
@@ -164,21 +157,21 @@ const RAOUL: DefPerso = {
 
 // Ordre : héros, ami(e), parent, grand-parent, méchant, voisin (la planche « Casting » les montre dans cet ordre).
 export const MA_TROUPE: readonly MembreTroupe[] = [
-  { role: "le héros (il raconte)", def: MALO, age: 9, caractere: "curieux, un peu froussard, toujours partant" },
-  { role: "sa meilleure amie", def: INES, age: 9, caractere: "maligne, n'a peur de rien, rit de tout" },
-  { role: "sa maman", def: NADIA, age: 38, caractere: "douce, mais très stricte avec les règles de la ville" },
-  { role: "sa grand-mère", def: ODETTE, age: 78, caractere: "farceuse, connaît tous les secrets de la ville" },
-  { role: "le maire (le méchant)", def: DUCROC, age: 55, caractere: "gonflé, invente des lois absurdes, toujours puni à la fin" },
-  { role: "le voisin", def: RAOUL, age: 45, caractere: "bavard, toujours dans son jardin, voit tout" },
+  { role: "le héros (il raconte)", def: KENZO, age: 10, caractere: "distrait mais malin, il compte tout sur ses doigts" },
+  { role: "sa meilleure amie", def: ROMY, age: 10, caractere: "fonceuse, n'a peur de rien" },
+  { role: "sa maman", def: SANDRA, age: 38, caractere: "débordée et tendre" },
+  { role: "sa grand-mère", def: GINETTE, age: 76, caractere: "farceuse, connaît tous les secrets de la ville" },
+  { role: "le maire (le méchant)", def: POGNON, age: 60, caractere: "radin et frimeur, toujours puni à la fin" },
+  { role: "le voisin", def: ROGER, age: 50, caractere: "bavard, toujours au courant de tout… en retard" },
 ];
 
 // Raccourcis par rôle (ils gardent leur nom quand la troupe change : les histoires n'ont rien à modifier).
-export const HEROS = MALO;
-export const AMI = INES;
-export const PARENT = NADIA;
-export const GRAND_PARENT = ODETTE;
-export const MECHANT = DUCROC;
-export const VOISIN = RAOUL;
+export const HEROS = KENZO;
+export const AMI = ROMY;
+export const PARENT = SANDRA;
+export const GRAND_PARENT = GINETTE;
+export const MECHANT = POGNON;
+export const VOISIN = ROGER;
 
 // Un membre de la troupe par son id (ex. membre("malo")).
 export const membre = (id: string) => MA_TROUPE.find((m) => m.def.id === id);
