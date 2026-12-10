@@ -1,0 +1,11 @@
+node_modules
+node_modules.nosync
+.env
+out/*.mp4
+out/*.png
+out/envoi-*.json
+out/envoi-*.rid
+out/controle
+out/relecture
+.venv
+__pycache__

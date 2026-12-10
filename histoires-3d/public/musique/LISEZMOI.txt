@@ -1,0 +1,24 @@
+LA MUSIQUE DE FOND DE TES HISTOIRES
+
+Le studio cherche un seul fichier : public/musique/fond.mp3
+Aucune musique n'est fournie avec le studio. Sans ce fichier, tout marche quand même :
+les vidéos sortent simplement sans musique de fond.
+
+Ce qu'il faut : une petite musique instrumentale (sans paroles), style hip-hop / trap,
+ambiance sombre, mystérieuse ou dramatique, qui boucle bien, d'au moins 1 min 30.
+Pas de violon, pas de bruit de pièces.
+
+Où la trouver gratuitement et libre de droits : la bibliothèque audio de YouTube.
+1. Va sur studio.youtube.com (il faut une chaîne YouTube, même vide).
+2. Dans le menu de gauche, clique « Bibliothèque audio » (en anglais : « Audio Library »).
+3. Onglet « Musique gratuite ». Filtres :
+   - Genre : « Hip-hop et rap » ;
+   - Ambiance : « Sombre » ou « Dramatique » ;
+   - Licence : « Aucune attribution requise » (comme ça, rien à écrire en description) ;
+   - Durée : plus de 1:50.
+4. Écoute quelques morceaux (bouton lecture), garde celui qui donne envie de connaître la suite.
+5. Clique « Télécharger » : le mp3 arrive dans ton dossier Téléchargements.
+6. Renomme-le « fond.mp3 » et mets-le dans ce dossier (public/musique/).
+   Ou dis simplement à Claude « la musique est dans mes Téléchargements » : il la range pour toi.
+
+Tu as déjà une autre musique dont tu as les droits ? Même chose : renomme-la fond.mp3 et mets-la ici.

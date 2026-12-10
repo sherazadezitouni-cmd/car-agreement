@@ -1,0 +1,8 @@
+{
+  "titre": "Quel look pour ton héros ?",
+  "persos": [
+    { "echelle": 0.74, "coiffure": "crete", "cheveux": "#3a2418", "peau": "#c68a5e", "haut": "#4cc94a", "sacADos": "#ff8a1f" },
+    { "echelle": 0.74, "coiffure": "couettes", "cheveux": "#c0632a", "rousseur": true, "haut": "#ff6fa8", "torse": "gilet-court", "chapeau": "noeud", "couleurChapeau": "#ffd23a" },
+    { "echelle": 0.74, "coiffure": "plat", "cheveux": "#e0b860", "haut": "#2d6fd1", "chapeau": "bonnet", "couleurChapeau": "#e2453c", "echarpe": "#f2c230" }
+  ]
+}

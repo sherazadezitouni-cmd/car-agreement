@@ -1,0 +1,40 @@
+{
+  "name": "studio-roblox",
+  "version": "1.0.0",
+  "description": "Studio d'histoires 3D en blocs (style Roblox) : Remotion + Three.js + ElevenLabs",
+  "license": "UNLICENSED",
+  "private": true,
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "dependencies": {
+    "@react-three/drei": "10.0.8",
+    "@react-three/fiber": "9.1.2",
+    "@react-three/postprocessing": "3.0.4",
+    "@remotion/bundler": "4.0.540",
+    "@remotion/cli": "4.0.540",
+    "@remotion/google-fonts": "4.0.540",
+    "@remotion/media": "4.0.540",
+    "@remotion/renderer": "4.0.540",
+    "@remotion/three": "4.0.540",
+    "@types/three": "0.170.0",
+    "postprocessing": "6.36.7",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.540",
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/web": "0.0.166",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "studio": "remotion studio",
+    "voix": "node scripts/voix.mjs",
+    "verifier": "tsc --noEmit"
+  },
+  "allowScripts": {
+    "esbuild": false
+  }
+}
