@@ -1,0 +1,6 @@
+{ "titre": "Quel look pour Kenzo ?", "persos": [
+  { "nom": "afro + bonnet", "echelle": 0.74, "coiffure": "afro", "cheveux": "#2a1a12", "peau": "#a8714c", "haut": "#ff8a1f", "chapeau": "bonnet", "couleurChapeau": "#2d6fd1", "sacADos": "#2d6fd1" },
+  { "nom": "crête + sac", "echelle": 0.74, "coiffure": "crete", "cheveux": "#ffd23a", "peau": "#e8b48c", "haut": "#16b3a6", "sacADos": "#e2453c", "rousseur": true },
+  { "nom": "casquette + écharpe", "echelle": 0.74, "coiffure": "plat", "cheveux": "#1a1410", "peau": "#c98f62", "haut": "#4cc94a", "chapeau": "casquette", "couleurChapeau": "#ffd23a", "echarpe": "#ffd23a" },
+  { "nom": "lunettes + polo", "echelle": 0.74, "coiffure": "plaque", "cheveux": "#7a4a22", "peau": "#f2c7a2", "haut": "#e2453c", "torse": "polo", "lunettes": "#1a1a1a", "dentsBonheur": true, "sacADos": "#4cc94a" }
+]}
