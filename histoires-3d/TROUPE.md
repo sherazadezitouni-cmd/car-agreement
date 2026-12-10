@@ -54,7 +54,7 @@ Règles de la troupe :
 - **Phrase type** : « Vingt pièces. C'est pas gratuit ! »
 - **Look** : cheveux et barbe blancs, lunettes dorées, costume bordeaux, montre (lettre B sur `out/casting/looks-maire.jpg`)
 - **Couleur signature** : bordeaux (`#9b2d4a`)
-- **Voix** : voix à choisir (il parle dans `hoquet` : à choisir à l'étape 6)
+- **Voix** : Nicolas - Narrator · `voice_id` : `aQROLel5sQbj1vuIVi6B` · source : déjà dans le compte · demi-tons : 0 (proposée le 2026-12-10, sans audition)
 
 ## Roger : le voisin
 - **id** : `roger`  ·  **Âge** : 50 ans

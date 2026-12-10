@@ -21,14 +21,14 @@ Publication : à la main (par défaut) / Upload-Post (option, s'il a déjà une 
 - [x] 2. Le studio : installé et testé (images, vidéo 3 s, carte d'abonnement), chaîne remplie, ElevenLabs OK, pas de musique dans le fichier (son ajouté dans l'appli)  ·  date : 2026-12-10
 - [x] 3. Ta troupe : Kenzo, Romy, Sandra, Mamie Ginette, M. Pognon, Roger ; `out/casting/troupe.jpg` validée ; voix du héros choisie (audition, A) ; autres voix à choisir ; pas de connecteur ElevenLabs  ·  date : 2026-12-10
 - [x] 4. Le script : `SCRIPT-hoquet.md` v2 validé (moule A, standard ; 256 mots, ≈ 77 s, 9 scènes, bascule 61 %, CTA 72 %, 1 691 caractères ; accroche « toutes les maisons sautent toutes les neuf secondes » ; `maire` = M. Pognon, voix à choisir ; fin ouverte vers une partie 2)  ·  date : 2026-12-10
-- [ ] 5. Décor et lieux : planche du décor et des persos de l'épisode validée  ·  date : …
+- [x] 5. Décor et lieux : lieu prêt `dos-tortue` (`<DosGeant animal="tortue" />`), images `out/galerie/dos-tortue-0.jpg` et `-1.jpg` validées ; à ajouter au montage : fontaine à sec / pleine, maison de mamie au bord, stand de casques, piscine du maire, langue de la tortue, boulanger (perso de passage)  ·  date : 2026-12-10
 - [ ] 6. La voix et la musique : voix générée, accélérée ×1,2, montée de 3 demi-tons, bruitages, musique  ·  date : …
 - [ ] 7. Le montage : planche de contrôle de chaque scène validée  ·  date : …
 - [ ] 8. Rendu et relecture : vidéo finale relue, bloquants corrigés (tours de relecture : …)  ·  date : …
 - [ ] 9. Miniature et publication : textes + heure validés, publié ou fichier prêt  ·  date : …
 
 ## Où on en est
-Script validé. Prochaine étape : décor et lieux (étape 5), lieu `dos-tortue`.
+Décor validé. Étape 6 : devis de la voix présenté, en attente du OK.
 
 ## Fichiers clés
 | Quoi | Fichier |

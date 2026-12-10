@@ -2,7 +2,7 @@
 export const voix = "IHngRooVccHyPqB4uQkG"; // le narrateur = Kenzo (Corentin, TROUPE.md ; montée de 3 demi-tons à l'étape 6)
 export const vitesse = 1.15;
 export const persos = {
-  maire: "<à choisir>", // M. Pognon : voix à choisir à l'étape 6
+  maire: "aQROLel5sQbj1vuIVi6B", // M. Pognon : Nicolas - Narrator (TROUPE.md)
 };
 const b = (dit, affiche, qui) => (qui ? { qui, dit, affiche } : { dit, affiche });
 export const scenes = [
