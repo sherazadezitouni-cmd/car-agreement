@@ -157,7 +157,7 @@ const ROGER: DefPerso = {
 
 // Ordre : héros, ami(e), parent, grand-parent, méchant, voisin (la planche « Casting » les montre dans cet ordre).
 export const MA_TROUPE: readonly MembreTroupe[] = [
-  { role: "le héros (il raconte)", def: KENZO, age: 10, caractere: "distrait mais malin, il compte tout sur ses doigts" },
+  { role: "le héros (il raconte)", def: KENZO, voix: "IHngRooVccHyPqB4uQkG", age: 10, caractere: "distrait mais malin, il compte tout sur ses doigts" },
   { role: "sa meilleure amie", def: ROMY, age: 10, caractere: "fonceuse, n'a peur de rien" },
   { role: "sa maman", def: SANDRA, age: 38, caractere: "débordée et tendre" },
   { role: "sa grand-mère", def: GINETTE, age: 76, caractere: "farceuse, connaît tous les secrets de la ville" },

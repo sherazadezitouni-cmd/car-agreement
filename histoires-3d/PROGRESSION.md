@@ -5,7 +5,7 @@ Studio : `~/Projets/histoires-3d` (raccourci vers le dépôt `car-agreement/hist
 Chaîne : nom « Dans cette ville », @danscetteville_roblox (dans `src/chaine.ts`), pastille DCV
 Musique de fond : aucune dans le fichier (choix du 2026-12-10) ; le son tendance est ajouté dans TikTok / YouTube Shorts à la publication (étape 9), volume bas
 Clé ElevenLabs : ✅ compte déjà branché à la session cloud (forfait Starter, 29 488 caractères restants le 2026-12-10) ; pas de clé dans `.env` : lancer les scripts avec `NODE_USE_ENV_PROXY=1` et une clé factice `ELEVENLABS_API_KEY`
-Troupe : ⬜ à créer (étape 3) / ✅ `TROUPE.md` (héros : …, voix : … / à choisir)
+Troupe : ✅ `TROUPE.md` (héros : Kenzo, voix : Corentin `IHngRooVccHyPqB4uQkG`, +3 demi-tons)
 Publication : à la main (par défaut) / Upload-Post (option, s'il a déjà une clé)
 
 ## Histoire en cours
@@ -19,7 +19,7 @@ Publication : à la main (par défaut) / Upload-Post (option, s'il a déjà une 
 (L'étape 2 et l'étape 3 ne se font qu'une fois par studio ; pour une nouvelle histoire : 1, puis 4 à 9.)
 - [x] 1. L'idée : `HISTOIRE.md`  ·  date : 2026-12-10  ·  porte B ; HISTOIRE.md : La tortue qui a le hoquet (hoquet, GEA-1) ; inspiration : aucune
 - [x] 2. Le studio : installé et testé (images, vidéo 3 s, carte d'abonnement), chaîne remplie, ElevenLabs OK, pas de musique dans le fichier (son ajouté dans l'appli)  ·  date : 2026-12-10
-- [ ] 3. Ta troupe : prénoms neufs, looks choisis, `out/casting/troupe.jpg` validée, `TROUPE.md`, voix du héros  ·  date : …
+- [x] 3. Ta troupe : Kenzo, Romy, Sandra, Mamie Ginette, M. Pognon, Roger ; `out/casting/troupe.jpg` validée ; voix du héros choisie (audition, A) ; autres voix à choisir ; pas de connecteur ElevenLabs  ·  date : 2026-12-10
 - [ ] 4. Le script : `SCRIPT-<id>.md` validé (… s, … plans, CTA vers 75 %)  ·  date : …
 - [ ] 5. Décor et lieux : planche du décor et des persos de l'épisode validée  ·  date : …
 - [ ] 6. La voix et la musique : voix générée, accélérée ×1,2, montée de 3 demi-tons, bruitages, musique  ·  date : …
@@ -28,7 +28,7 @@ Publication : à la main (par défaut) / Upload-Post (option, s'il a déjà une 
 - [ ] 9. Miniature et publication : textes + heure validés, publié ou fichier prêt  ·  date : …
 
 ## Où on en est
-Étapes 1 et 2 faites. Prochaine : étape 3, la troupe (prénoms, looks, voix du héros).
+Étapes 1 à 3 faites. Étape 4 : script v1 écrit (`SCRIPT-hoquet.md`, 250 mots, ≈ 75 s, bascule 60 %, CTA 72 %, 1 655 caractères), en attente du OK de l'utilisateur.
 
 ## Fichiers clés
 | Quoi | Fichier |
