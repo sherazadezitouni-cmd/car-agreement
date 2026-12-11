@@ -59,6 +59,16 @@ const Brume: React.FC<{ t: number; n?: number; box: [number, number, number, num
   );
 };
 
+/** Halo lumineux (faux « bloom ») : un disque doux, additif, toujours face à la caméra. */
+const Halo: React.FC<{ p?: Vec3; s?: number; c?: string; o?: number }> = ({ p = [0, 0, 0], s = 1, c = '#ffffff', o = 0.5 }) => {
+  const tex = useMemo(softTexture, []);
+  return (
+    <sprite position={p} scale={[s, s, 1]}>
+      <spriteMaterial map={tex} color={c} transparent opacity={o} depthWrite={false} blending={THREE.AdditiveBlending} fog={false} toneMapped={false} />
+    </sprite>
+  );
+};
+
 // ---------------------------------------------------------------------------------------------
 // La banshee
 const ROBE = '#44605a';
@@ -133,6 +143,10 @@ export const Banshee: BatchProp = ({ spec, t }) => {
   const headTilt = -scream * 0.12 - look * 0.3 + (comb ? 0.1 : 0);
   return (
     <At s={k}>
+      <Halo p={[0, 1.25, -0.35]} s={3.4} c="#4f8fe0" o={0.13 + scream * 0.1} />
+      
+      <pointLight position={[0, 1.7, 0.9]} color="#9fd0ff" intensity={0.5 + scream * 0.5} distance={4.5} decay={1.6} />
+      <pointLight position={[0, 0.3, 0.6]} color="#6fb4ff" intensity={0.9} distance={3} decay={1.8} />
       <group position={[tremble, float, 0]} rotation={[0, 0, sway]}>
         {/* la robe : longue, évasée, l'ourlet en lambeaux qui flotte */}
         {sit ? (
@@ -229,7 +243,8 @@ export const Peigne: BatchProp = ({ spec, t }) => (
     {spec.glint !== false && (
       <group position={[0.05, 0.05, 0]}>
         <Eclat t={t} />
-        <pointLight color="#cfe6ff" intensity={0.25} distance={1.6} decay={2} />
+        <Halo s={0.6} c="#bfe0ff" o={0.2} />
+        <pointLight position={[0, 0.25, 0]} color="#cfe6ff" intensity={0.35} distance={1.6} decay={2} />
       </group>
     )}
   </group>
@@ -329,7 +344,11 @@ const Chaumiere: React.FC<{ p: Vec3; lit: boolean }> = ({ p, lit }) => (
         <Box p={[x, 0.84, 2.16]} s={[1.14, 0.07, 0.14]} c="#b9bcc0" />
       </group>
     ))}
-    {lit && <pointLight position={[-1.9, 1.4, 3.0]} color="#ffa850" intensity={9} distance={9} decay={2} />}
+    {lit && <pointLight position={[-1.9, 1.4, 3.0]} color="#ffa850" intensity={6} distance={9} decay={1.8} />}
+    {lit && <pointLight position={[2.2, 1.4, 3.0]} color="#ffa850" intensity={4.5} distance={8} decay={1.8} />}
+    {lit && [-1.9, 2.2].map(x => <Halo key={x} p={[x, 1.35, 2.3]} s={3.2} c="#ff9a3c" o={0.26} />)}
+    {/* fumée de la cheminée */}
+    {[0, 1, 2].map(k => <Halo key={k} p={[2.2 + k * 0.35, 4.5 + k * 0.7, 0]} s={1.1 + k * 0.5} c="#8fa4c8" o={0.1} />)}
   </At>
 );
 
@@ -338,11 +357,19 @@ const Chemin: React.FC<SetProps> = ({ t, variant }) => {
     const rand = rng(5);
     return Array.from({ length: 140 }, () => ({ x: -30 + rand() * 60, z: -14 + rand() * 26, s: 0.18 + rand() * 0.3 })).filter(h => Math.abs(h.z - 0.1) > 2.4);
   }, []);
+  const herbes = useMemo(() => {
+    const rand = rng(77);
+    return Array.from({ length: 260 }, () => {
+      const side = rand();
+      const z = side < 0.4 ? -1.35 + rand() * 0.25 : side < 0.8 ? 1.5 + rand() * 0.25 : side < 0.9 ? -2.1 - rand() * 0.4 : 2.35 + rand() * 0.4;
+      return { x: -16 + rand() * 32, z, s: 0.25 + rand() * 0.45, a: (rand() - 0.5) * 0.5 };
+    });
+  }, []);
   return (
     <group>
       <mesh rotation={[-Math.PI / 2, 0, 0]} receiveShadow>
         <planeGeometry args={[500, 500]} />
-        <meshStandardMaterial color="#1d4a36" />
+        <meshStandardMaterial color="#173a2c" />
       </mesh>
       {/* le chemin de terre, deux ornières, de l'herbe au milieu */}
       <Box p={[0, 0.01, 0.1]} s={[140, 0.02, 2.6]} c="#4a443c" />
@@ -364,7 +391,25 @@ const Chemin: React.FC<SetProps> = ({ t, variant }) => {
       <Ball p={[-40, -6, -70]} s={[60, 16, 30]} c="#182e2a" ico />
       <Ball p={[35, -8, -85]} s={[70, 22, 30]} c="#14282a" ico />
       <Ball p={[0, -10, -110]} s={[90, 24, 30]} c="#10222a" ico />
-      <Brume t={t} n={18} box={[-16, 16, -9, 8]} />
+      {/* flaques qui renvoient la lune */}
+      {[[-3.4, -0.7, 0.9], [1.9, 0.95, 0.7], [5.2, -0.6, 1.1], [-8.5, 0.9, 0.8]].map(([x, z, r], k) => (
+        <mesh key={k} rotation={[-Math.PI / 2, 0, k]} position={[x, 0.026, z]} scale={[r, r * 0.42, 1]}>
+          <circleGeometry args={[0.5, 20]} />
+          <meshBasicMaterial color="#5f86c4" transparent opacity={0.55} />
+        </mesh>
+      ))}
+      {/* hautes herbes au pied des murets */}
+      {herbes.map((h, k) => <Cone key={'h' + k} p={[h.x, h.s / 2, h.z]} r={[0, 0, h.a]} s={[0.035, h.s, 0.035]} c={k % 3 ? '#2f5a48' : '#3d6c56'} shadow={false} />)}
+      {/* arbre mort, piquets : des silhouettes au premier plan */}
+      <At p={[6.5, 0, 3.6]}>
+        <Cyl p={[0, 1.3, 0]} r={[0, 0, 0.1]} s={[0.2, 2.7, 0.2]} c="#14100e" seg8 />
+        {[[0.2, 2.4, 0.9, -0.8], [-0.3, 2.2, 1.1, 0.9], [0.1, 2.9, 1.0, -0.2], [-0.1, 2.7, 0.8, 0.5]].map(([x, y, l, a], k) => (
+          <group key={k} position={[x, y, 0]} rotation={[0, k * 1.1, a]}><Cyl p={[0, l / 2, 0]} s={[0.06, l, 0.06]} c="#14100e" seg8 /><Cyl p={[0.1, l, 0]} r={[0, 0, -0.9]} s={[0.03, l * 0.6, 0.03]} c="#14100e" seg8 /></group>
+        ))}
+      </At>
+      <Halo p={[-60, 100, -200]} s={150} c="#8fb0e8" o={0.22} />
+      <Brume t={t} n={30} box={[-18, 18, -9, 6]} o={0.2} />
+      <Brume t={t} n={10} box={[-14, 14, -0.9, 1.1]} c="#9fc0ee" o={0.12} />
     </group>
   );
 };
@@ -373,7 +418,7 @@ const Chemin: React.FC<SetProps> = ({ t, variant }) => {
 // L'intérieur de la chaumière
 const X0 = -3, X1 = 3, Z0 = -2.6, HGT = 2.6;
 const WX = -0.6, WY = 1.5, WW = 1.1, WH = 1.1; // la fenêtre du fond
-const MUR = '#b3a892';
+const MUR = '#8f8776';
 
 const Interieur: React.FC<SetProps> = ({ t, variant }) => {
   const feu = variant === 0 || variant === undefined ? 1 : 0.22;
@@ -414,8 +459,8 @@ const Interieur: React.FC<SetProps> = ({ t, variant }) => {
       <Ball p={[8, -1.5, -14]} s={[10, 3.0, 2]} c="#102028" ico />
       <Muret z={-7.5} x0={-9} x1={9} seed={41} h={0.7} />
       {/* murs latéraux, plafond, poutres */}
-      <Box p={[X0 - 0.15, HGT / 2, 0.2]} s={[0.3, HGT, 5.6]} c="#a89d88" />
-      <Box p={[X1 + 0.15, HGT / 2, 0.2]} s={[0.3, HGT, 5.6]} c="#a89d88" />
+      <Box p={[X0 - 0.15, HGT / 2, 0.2]} s={[0.3, HGT, 5.6]} c="#857d6c" />
+      <Box p={[X1 + 0.15, HGT / 2, 0.2]} s={[0.3, HGT, 5.6]} c="#857d6c" />
       <Box p={[0, HGT + 0.1, 0.2]} s={[X1 - X0 + 0.6, 0.2, 5.6]} c="#3a2c22" />
       {[-1.6, 0.2, 2.0].map(z => <Box key={z} p={[0, HGT - 0.1, z]} s={[X1 - X0, 0.18, 0.16]} c="#33261c" />)}
       {/* l'âtre dans le mur gauche */}
@@ -428,7 +473,7 @@ const Interieur: React.FC<SetProps> = ({ t, variant }) => {
           const h = (0.22 + Math.abs(Math.sin(t * 6 + k * 1.9)) * 0.22) * (0.25 + feu * 0.75);
           return <Cone key={k} p={[0.44, 0.14 + h / 2, -0.24 + k * 0.16]} s={[0.07, h, 0.07]} c={k % 2 ? '#ffb23a' : '#ff7a2a'} glow shadow={false} />;
         })}
-        <pointLight position={[0.9, 0.5, 0]} color="#ff9440" intensity={15 * feu * fl} distance={9} decay={1.6} />
+        <pointLight position={[0.9, 0.5, 0]} color="#ff9440" intensity={(feu > 0.5 ? 22 : 4) * fl} distance={9} decay={1.6} />
         {/* bouilloire, chandelier sur le manteau */}
         <Ball p={[0.3, 1.85, -0.6]} s={[0.12, 0.1, 0.12]} c="#3a3e46" />
         <Cyl p={[0.3, 1.86, 0.5]} s={[0.03, 0.24, 0.03]} c="#e8e2d0" />
@@ -462,13 +507,31 @@ const Interieur: React.FC<SetProps> = ({ t, variant }) => {
       <Box p={[1.6, 1.9, Z0 + 0.02]} s={[0.4, 0.05, 0.02]} c="#b89a52" />
       <Box p={[1.6, 1.9, Z0 + 0.02]} s={[0.05, 0.4, 0.02]} c="#b89a52" />
       {/* la lune entre par la fenêtre : un carré de lumière au sol */}
+      {/* la lune entre par la fenêtre : un rayon dans la poussière */}
       {feu < 0.5 && (
-        <mesh rotation={[-Math.PI / 2, 0, 0.1]} position={[WX - 0.1, 0.013, -1.0]}>
-          <planeGeometry args={[1.0, 1.5]} />
-          <meshBasicMaterial color="#8fa8d8" transparent opacity={0.3} toneMapped={false} />
-        </mesh>
+        <group position={[WX, WY, Z0]} rotation={[0.464, 0.11, 0]}>
+          {[0.92, 0.6].map((w, k) => (
+            <mesh key={k} position={[0, 0, 1.85]} scale={[w, w, 3.7]}>
+              <boxGeometry args={[1, 1, 1]} />
+              <meshBasicMaterial color="#7fa4ec" transparent opacity={0.055} depthWrite={false} blending={THREE.AdditiveBlending} fog={false} toneMapped={false} />
+            </mesh>
+          ))}
+        </group>
       )}
-      {feu < 0.5 && <pointLight position={[WX, 1.6, -1.6]} color="#9db8f0" intensity={6} distance={6} decay={1.8} />}
+      {feu < 0.5 && <Halo p={[WX, WY, Z0 - 0.3]} s={2.4} c="#6f9cf0" o={0.1} />}
+      {feu < 0.5 && <pointLight position={[WX, 1.6, -1.4]} color="#9db8f0" intensity={1.0} distance={5} decay={1.8} />}
+      {/* braises / feu : halo chaud */}
+      <Halo p={[X0 + 0.5, 0.35, 0.4]} s={feu > 0.5 ? 3.2 : 1.6} c="#ff7a2a" o={feu > 0.5 ? 0.35 : 0.2} />
+      {/* étagère, pots, manteau accroché, seau : de la vie sur les murs */}
+      <Box p={[2.0, 1.75, Z0 + 0.1]} s={[1.2, 0.04, 0.2]} c="#4a3626" />
+      {[1.55, 1.85, 2.15, 2.4].map((x, k) => <Cyl key={x} p={[x, 1.86 + (k % 2) * 0.02, Z0 + 0.1]} s={[0.07, 0.18 + (k % 2) * 0.05, 0.07]} c={['#7a5a3a', '#4a6a7a', '#8a4a3a', '#6a6a5a'][k]} seg8 />)}
+      <Box p={[X1 - 0.03, 1.35, -1.2]} s={[0.06, 0.7, 0.5]} c="#3a4a3a" />
+      <Ball p={[X1 - 0.05, 1.75, -1.2]} s={0.035} c="#2a1c14" />
+      <Cyl p={[2.5, 0.16, 1.3]} s={[0.17, 0.32, 0.17]} c="#4a4038" seg8 />
+      {/* taches et fissures sur la chaux */}
+      {[[-2.2, 1.9, 0.5, 0.3], [-1.9, 0.5, 0.8, 0.5], [2.4, 0.9, 0.6, 0.7], [0.9, 2.2, 0.7, 0.25], [-2.6, 1.1, 0.35, 0.6]].map(([x, y, w, h], k) => (
+        <Box key={k} p={[x, y, Z0 + 0.004]} s={[w, h, 0.01]} c={k % 2 ? '#827a69' : '#9a917f'} shadow={false} />
+      ))}
       <Brume t={t} n={8} box={[-8, 8, -8, -3.4]} o={0.16} />
     </group>
   );

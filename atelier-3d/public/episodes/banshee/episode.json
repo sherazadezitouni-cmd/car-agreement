@@ -122,7 +122,7 @@
     }
    ],
    "fx": {
-    "grade": "lune",
+    "grade": "cine",
     "dof": true
    }
   },
@@ -183,7 +183,7 @@
    ],
    "cut": "whip",
    "fx": {
-    "grade": "lune"
+    "grade": "cine"
    }
   },
   {
@@ -244,7 +244,7 @@
    "time": "chaumiereNuit",
    "variant": 1,
    "fx": {
-    "grade": "lune"
+    "grade": "cine"
    }
   },
   {
@@ -291,7 +291,7 @@
    ],
    "hold": 0.5,
    "fx": {
-    "grade": "lune"
+    "grade": "cine"
    }
   },
   {
@@ -369,7 +369,7 @@
     }
    ],
    "fx": {
-    "grade": "lune"
+    "grade": "cine"
    }
   },
   {
@@ -464,7 +464,7 @@
     }
    ],
    "fx": {
-    "grade": "lune"
+    "grade": "cine"
    }
   },
   {
@@ -560,7 +560,7 @@
     }
    ],
    "fx": {
-    "grade": "lune"
+    "grade": "cine"
    }
   },
   {
@@ -629,7 +629,7 @@
    "time": "chaumiereNuit",
    "variant": 1,
    "fx": {
-    "grade": "lune"
+    "grade": "cine"
    }
   },
   {
@@ -690,7 +690,7 @@
    "time": "chaumiereNuit",
    "variant": 1,
    "fx": {
-    "grade": "lune",
+    "grade": "cine",
     "shake": 0.25
    }
   },
@@ -776,7 +776,7 @@
    "variant": 1,
    "cut": "flash",
    "fx": {
-    "grade": "lune",
+    "grade": "cine",
     "shake": 0.6
    }
   },
@@ -836,7 +836,7 @@
    "time": "chaumiereNuit",
    "variant": 1,
    "fx": {
-    "grade": "lune"
+    "grade": "cine"
    }
   },
   {
@@ -921,7 +921,7 @@
     }
    ],
    "fx": {
-    "grade": "flashback"
+    "grade": "cineChaud"
    }
   },
   {
@@ -980,7 +980,7 @@
     }
    ],
    "fx": {
-    "grade": "lune"
+    "grade": "cine"
    }
   },
   {
@@ -1035,7 +1035,7 @@
     }
    ],
    "fx": {
-    "grade": "lune",
+    "grade": "cine",
     "shake": 0.3
    }
   },
@@ -1092,7 +1092,7 @@
    "time": "chaumiereNuit",
    "variant": 1,
    "fx": {
-    "grade": "lune"
+    "grade": "cine"
    }
   },
   {
@@ -1170,7 +1170,7 @@
    "time": "chaumiereNuit",
    "variant": 2,
    "fx": {
-    "grade": "lune"
+    "grade": "cine"
    }
   },
   {
@@ -1244,7 +1244,7 @@
    "time": "chaumiereNuit",
    "variant": 2,
    "fx": {
-    "grade": "lune"
+    "grade": "cine"
    }
   },
   {
@@ -1305,7 +1305,7 @@
    "time": "chaumiereNuit",
    "variant": 2,
    "fx": {
-    "grade": "lune"
+    "grade": "cine"
    }
   },
   {
@@ -1391,7 +1391,7 @@
    "time": "chaumiereNuit",
    "variant": 2,
    "fx": {
-    "grade": "lune"
+    "grade": "cine"
    }
   },
   {
@@ -1461,7 +1461,7 @@
     }
    ],
    "fx": {
-    "grade": "lune"
+    "grade": "cine"
    }
   },
   {
@@ -1516,7 +1516,7 @@
    "time": "chaumiereNuit",
    "variant": 2,
    "fx": {
-    "grade": "lune"
+    "grade": "cine"
    }
   },
   {
@@ -1574,7 +1574,7 @@
    "time": "chaumiereNuit",
    "variant": 2,
    "fx": {
-    "grade": "lune"
+    "grade": "cine"
    }
   },
   {
@@ -1639,7 +1639,7 @@
    "time": "chaumiereNuit",
    "variant": 2,
    "fx": {
-    "grade": "lune"
+    "grade": "cine"
    }
   }
  ]

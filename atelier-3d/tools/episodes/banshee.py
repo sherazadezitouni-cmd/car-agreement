@@ -36,7 +36,7 @@ def S(set, vo, actors=None, camera=None, **kw):
         s['actors'] = actors
     if camera:
         s['camera'] = camera
-    fx = {'grade': 'lune'}
+    fx = {'grade': 'cine'}
     fx.update(kw.pop('fx', {}))
     s.update(kw)
     s['fx'] = fx
@@ -152,7 +152,7 @@ S('chaumiere', "Sa grand-mère parlait de la banshee.",
    A('petit', PETIT, -80, pose='sitFloor', face='surprised', look=tete(MAMIE, assis=True, taille=0.75))],
   cam([-0.7, 1.3, 5.0], [-1.0, 0.6, 0.75], 38, to={'pos': [-0.8, 1.2, 4.4], 'look': [-1.0, 0.6, 0.75]}),
   overlays=[{'type': 'stamp', 'text': 'LA BANSHEE', 'at': '@banshee'}],
-  fx={'grade': 'flashback'}, sfx=[{'t': '@banshee', 'name': 'boom'}])
+  fx={'grade': 'cineChaud'}, sfx=[{'t': '@banshee', 'name': 'boom'}])
 
 MURET = [-1.0, 0, -2.25]
 S('chemin', "Une femme aux longs cheveux blancs, qui se coiffe en pleurant,",

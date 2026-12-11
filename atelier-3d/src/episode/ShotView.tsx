@@ -14,6 +14,7 @@ import { CARDS } from '../cards';
 import { Lighting, PALETTES } from '../sets/look';
 import { WorldProp } from '../sets/props';
 import { Flash, SpeedLines } from '../overlays/Energy';
+import { Grade } from '../overlays/Grade';
 import type { CardShot, CastMember, Shot, Shot3D, Vec3 } from '../types';
 import { OverlayLayer } from './overlays';
 import { cue, type Words } from './cue';
@@ -33,6 +34,8 @@ const GRADES: Record<string, string> = {
   flashback: 'sepia(0.45) saturate(0.8) contrast(0.95) brightness(1.05)',
   horreur: 'saturate(0.7) contrast(1.12)',
   lune: 'saturate(1.25) contrast(1.14) brightness(1.04)',
+  cine: 'contrast(1.16) saturate(1.18) brightness(1.03)',
+  cineChaud: 'sepia(0.28) contrast(1.14) saturate(1.2) brightness(1.02)',
 };
 
 const moteGeo = new THREE.SphereGeometry(1, 6, 4);
@@ -112,6 +115,7 @@ const Scene3D: React.FC<{ ctx: ShotCtx; t: number; cast: Record<string, CastMemb
           </React.Fragment>
         ))}
       </Stage>
+      {(shot.fx?.grade || '').startsWith('cine') && <Grade vignette={0.8} grain={0.05} />}
       {shot.fx?.speedLines && <SpeedLines t={t} opacity={0.55} />}
       {sw && <Flash t={t} at={sw.t} dur={0.14} color="#c9a6ff" peak={0.45} />}
       <OverlayLayer overlays={(shot.overlays || []).map(o => {
