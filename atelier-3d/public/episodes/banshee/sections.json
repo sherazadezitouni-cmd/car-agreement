@@ -10,8 +10,9 @@
   "voice_id": "RINb2PsSYGXD07PG6mx3",
   "model": "eleven_v4",
   "text": "[français de France, conteur grave, voix basse et inquiétante, lent] Si tu trouves un peigne par terre, la nuit, tu le ramasses ? Liam l'a ramassé. Et à minuit, on a frappé à sa fenêtre. Irlande. Vingt-deux heures.",
-  "url": null,
-  "file": null
+  "url": "/home/user/car-agreement/atelier-3d/public/episodes/banshee/vo/s01_elevenlabs.mp3",
+  "file": "vo/s01.wav",
+  "tempo": 1
  },
  {
   "id": "s02",
@@ -39,7 +40,8 @@
   "voice_id": "RINb2PsSYGXD07PG6mx3",
   "model": "eleven_v4",
   "text": "[français de France, conteur grave, voix basse et inquiétante, lent] Liam rentre par le chemin, entre les murets de pierre. Par terre, quelque chose brille. Un peigne. En argent. Joli. Ça doit valoir cher. Il le met dans sa poche. Minuit. Liam dort. Toc. Toc. Toc. À la fenêtre. Puis un cri. Long. Aigu. Un cri de femme. Et Liam se souvient. Sa grand-mère parlait de la banshee. Une femme aux longs cheveux blancs, qui se coiffe en pleurant, et qui crie devant la maison où quelqu'un va mourir. Et son peigne, personne ne doit y toucher. Liam ouvre la fenêtre. Il va lui rendre. Il tend la main. Puis il s'arrête. Pas la main. Jamais la main. Il pose le peigne sur la pince du feu, et il la passe dehors. Le cri s'arrête. Le peigne a disparu. Liam rentre la pince. Elle est tordue. Écrasée. Comme du papier. Là où il aurait mis sa main.",
-  "url": null,
-  "file": null
+  "url": "/home/user/car-agreement/atelier-3d/public/episodes/banshee/vo/s02_elevenlabs.mp3",
+  "file": "vo/s02.wav",
+  "tempo": 1
  }
 ]

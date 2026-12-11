@@ -72,7 +72,7 @@ ASSIS = [1.5, 0.57, -1.85]       # assis dans le lit
 # 1. La question (0-6 s).
 S('chemin', "Si tu trouves un peigne par terre, la nuit, tu le ramasses ?",
   camera={'path': [{'t': 0, 'pos': [2.6, 0.75, 2.6], 'look': [1.0, 0.1, 0.35], 'fov': 40},
-                   {'t': 4.6, 'pos': [1.7, 0.42, 1.5], 'look': [1.0, 0.08, 0.35], 'fov': 40, 'ease': 'inOut'}]},
+                   {'t': 4.2, 'pos': [1.7, 0.42, 1.5], 'look': [1.0, 0.08, 0.35], 'fov': 40, 'ease': 'inOut'}]},
   props=[{'type': 'peigne', 'pos': PEIGNE_SOL, 'rot': 25, 'scale': 1.4}],
   sfx=[{'t': 0, 'name': 'wind', 'dur': 3.5}, {'t': '@peigne', 'name': 'glint'}], fx={'dof': True})
 
@@ -95,10 +95,10 @@ S('chemin', "Irlande. Vingt-deux heures.",
 
 S('chemin', "Liam rentre par le chemin, entre les murets de pierre.",
   [A('hero', [-7, 0, 0.2], 90, gait='walk', face='neutral',
-     path=[{'t': 0, 'pos': [-7, 0, 0.2]}, {'t': 4.4, 'pos': [-2.4, 0, 0.2]}])],
+     path=[{'t': 0, 'pos': [-7, 0, 0.2]}, {'t': 3.75, 'pos': [-2.4, 0, 0.2]}])],
   {'path': [{'t': 0, 'pos': [-3.2, 1.3, 0.95], 'look': [-7, 1.28, 0.2], 'fov': 42},
-            {'t': 4.4, 'pos': [1.4, 1.3, 0.95], 'look': [-2.4, 1.28, 0.2], 'fov': 42, 'ease': 'cruise'}]},
-  sfx=[{'t': 0.2, 'name': 'footsteps', 'dur': 3.8}])
+            {'t': 3.75, 'pos': [1.4, 1.3, 0.95], 'look': [-2.4, 1.28, 0.2], 'fov': 42, 'ease': 'cruise'}]},
+  sfx=[{'t': 0.2, 'name': 'footsteps', 'dur': 3.3}])
 
 P1 = [0.3, 0, 0.3]
 S('chemin', "Par terre, quelque chose brille. Un peigne. En argent.",
@@ -134,7 +134,7 @@ S('chaumiere', "Toc. Toc. Toc. À la fenêtre.",
 S('chemin', "Puis un cri. Long. Aigu. Un cri de femme.",
   camera={'path': [{'t': 0, 'pos': [0.9, 1.35, 4.4], 'look': [0, 1.5, 0], 'fov': 42},
                    {'t': 0.9, 'pos': [0.5, 1.5, 2.5], 'look': [0, 1.62, 0], 'fov': 42, 'ease': 'out'},
-                   {'t': 4.4, 'pos': [0.3, 1.55, 2.0], 'look': [0, 1.66, 0], 'fov': 42}]},
+                   {'t': 3.6, 'pos': [0.3, 1.55, 2.0], 'look': [0, 1.66, 0], 'fov': 42}]},
   props=[B([0, 0, 0], 8, scream=0.35, wind=0.3)],
   sfx=[{'t': 0.3, 'name': 'riser', 'dur': 1.4}, {'t': '@cri', 'name': 'swell'}, {'t': '@aigu', 'name': 'wind', 'dur': 2.2}],
   fx={'shake': 0.6}, variant=1, cut='flash')
@@ -157,7 +157,7 @@ S('chaumiere', "Sa grand-mère parlait de la banshee.",
 MURET = [-1.0, 0, -2.25]
 S('chemin', "Une femme aux longs cheveux blancs, qui se coiffe en pleurant,",
   camera={'path': [{'t': 0, 'pos': [1.4, 1.5, 1.6], 'look': [-1.0, 1.55, -2.25], 'fov': 40},
-                   {'t': 4.6, 'pos': [-0.3, 1.6, 0.2], 'look': [-1.0, 1.62, -2.25], 'fov': 40, 'ease': 'inOut'}]},
+                   {'t': 2.9, 'pos': [-0.3, 1.6, 0.2], 'look': [-1.0, 1.62, -2.25], 'fov': 40, 'ease': 'inOut'}]},
   props=[B(MURET, 12, comb=True, wind=0.3)],
   sfx=[{'t': '@cheveux', 'name': 'chime'}])
 
@@ -199,7 +199,7 @@ S('chaumiere', "Il pose le peigne sur la pince du feu, et il la passe dehors.",
 
 S('chemin', "Le cri s'arrête. Le peigne a disparu.",
   camera=cam([-2.5, 1.5, 0.9], [6, 1.2, 0.0], 44, to={'pos': [-1.5, 1.45, 0.8], 'look': [6, 1.2, 0.0]}),
-  props=[B([4.5, 0, 0.1], 90, wind=0.6, path=[{'t': 0, 'pos': [4.5, 0, 0.1]}, {'t': 3.2, 'pos': [6.6, 0, 0.1]}])],
+  props=[B([4.5, 0, 0.1], 90, wind=0.6, path=[{'t': 0, 'pos': [4.5, 0, 0.1]}, {'t': 2.9, 'pos': [6.6, 0, 0.1]}])],
   variant=1, sfx=[{'t': 0, 'name': 'wind', 'dur': 3}])
 
 S('chaumiere', "Liam rentre la pince.",
