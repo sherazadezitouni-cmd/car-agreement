@@ -72,7 +72,7 @@ Chaque vidéo raconte une légende qui fait peur, d'un pays différent, à la de
 3. La Llorona (Mexique) — épisode 7 (3D)
 4. L'Ankou (Bretagne) — épisode 2 (fait)
 5. La Dame de midi (Pologne) — épisode 3 (fait)
-6. La Banshee (Irlande)
+6. La Banshee (Irlande) — épisode 10 (3D, fait)
 7. Le Wendigo (Canada, peuples algonquiens) — épisode 6 (3D)
 8. Baba Yaga (Russie)
 9. Le Nøkken (Norvège)

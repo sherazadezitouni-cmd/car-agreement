@@ -91,3 +91,11 @@ Référence envoyée : vidéo Krampus (@alexs.stories, 3 min 08). Repris : date 
 - Livré : `atelier-3d/final/Teke Teke.mp4` (63,3 s, sans musique) + miniature « AU JAPON, TEKE… TEKE… ? COURS ».
 - Teke Teke est faite : ne plus la proposer. Restent dans la banque : Banshee, Baba Yaga, Nøkken.
 - Technique : `ALIGN=elevenlabs` + proxy aussi pour `episode.mjs align` ; l'accessoire train s'appelle `densha` (« train » est déjà pris).
+
+## Épisode 10 (3D) — La Banshee (Irlande)
+- Demande de l'élève (11/12) : même format « question + histoire », mais images à améliorer (« c'est bof »), en s'inspirant de vidéos 3D virales.
+- TikTok et YouTube ne sont pas joignables depuis la session, vidIQ et Composio n'ont plus de crédits : référence utilisée = les images déjà capturées du compte @monsieur.minuit0 (sombre, très contrasté, taches de lumière colorée, cadrages serrés).
+- Nouveau look « cinéma » : palettes de nuit sombres avec lune forte (`lande`, `chaumiere`, `chaumiereNuit` dans `src/sets/look.tsx`), halos lumineux (`Halo` dans `src/sets/irlande.tsx`), rayon de lune, brume, flaques, herbes, étalonnage `cine` / `cineChaud` (vignette + grain) dans `ShotView.tsx`.
+- Livré : `atelier-3d/final/La Banshee.mp4` (65,3 s, sans musique) + miniature.
+- La Banshee est faite : ne plus la proposer. Restent dans la banque : Baba Yaga, Nøkken.
+- Piège : sur le chemin, le muret sud est à z = 2.0 ; une caméra basse à z > 1.7 se retrouve dans le mur (premier plan refait pour ça).

@@ -71,8 +71,8 @@ ASSIS = [1.5, 0.57, -1.85]       # assis dans le lit
 
 # 1. La question (0-6 s).
 S('chemin', "Si tu trouves un peigne par terre, la nuit, tu le ramasses ?",
-  camera={'path': [{'t': 0, 'pos': [2.6, 0.75, 2.6], 'look': [1.0, 0.1, 0.35], 'fov': 40},
-                   {'t': 4.2, 'pos': [1.7, 0.42, 1.5], 'look': [1.0, 0.08, 0.35], 'fov': 40, 'ease': 'inOut'}]},
+  camera={'path': [{'t': 0, 'pos': [2.7, 0.7, 1.55], 'look': [1.0, 0.1, 0.35], 'fov': 40},
+                   {'t': 4.2, 'pos': [1.75, 0.42, 1.3], 'look': [1.0, 0.08, 0.35], 'fov': 40, 'ease': 'inOut'}]},
   props=[{'type': 'peigne', 'pos': PEIGNE_SOL, 'rot': 25, 'scale': 1.4}],
   sfx=[{'t': 0, 'name': 'wind', 'dur': 3.5}, {'t': '@peigne', 'name': 'glint'}], fx={'dof': True})
 
