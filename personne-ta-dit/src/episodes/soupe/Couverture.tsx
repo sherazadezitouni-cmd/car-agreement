@@ -4,7 +4,8 @@ import { NUIT, policeLegende } from "../../legendes/Kandicha";
 import { Petit } from "../../legendes/Style2";
 
 // Couverture du thread horreur n°1 : l'étiquette du format, le nom de l'histoire, la question.
-// L'image ne montre que ce qu'on sait dans les 10 premières secondes : le bol, la porte du 4e… et l'œil au judas.
+// RÈGLE DE L'ÉLÈVE : la miniature ne dévoile RIEN (ni créature, ni indice, ni question qui met sur la piste).
+// On montre seulement la situation de départ : il pose le bol devant la porte du 4e.
 export const CouvertureSoupe: React.FC = () => (
   <AbsoluteFill style={{ background: "#04050a" }}>
     <svg width={1080} height={1920} viewBox="40 330 760 1351" style={{ position: "absolute" }}>
@@ -12,13 +13,6 @@ export const CouvertureSoupe: React.FC = () => (
         id="cv"
         etage={4}
         lampe={0.8}
-        devant={
-          <g>
-            <circle cx={310} cy={860} r={30} fill="#bcd2ff" opacity={0.3} />
-            <circle cx={310} cy={860} r={11} fill="#f4f8ff" />
-            <circle cx={310} cy={860} r={5} fill="#07080c" />
-          </g>
-        }
       >
         <Bol x={310} y={1392} plein />
         <Petit tenue={MOI} x={600} y={1420} echelle={1.3} miroir bras="tendu" />
@@ -46,7 +40,7 @@ export const CouvertureSoupe: React.FC = () => (
         </tspan>
       </text>
       <text x={540} y={580} textAnchor="middle" fontFamily={policeLegende} fontWeight={700} fontSize={92} letterSpacing={5} fill="#fffdf4" stroke="#04060f" strokeWidth={14} paintOrder="stroke fill">
-        <tspan fill={NUIT.rouge}>QUI</tspan> LAVE LE BOL ?
+        TOUS LES <tspan fill={NUIT.rouge}>SOIRS</tspan>
       </text>
     </svg>
   </AbsoluteFill>
