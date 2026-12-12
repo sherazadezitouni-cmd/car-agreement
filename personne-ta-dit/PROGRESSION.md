@@ -111,3 +111,7 @@ Référence envoyée : vidéo Krampus (@alexs.stories, 3 min 08). Repris : date 
 - La miniature ne spoile JAMAIS : pas de créature, pas d'indice de la chute (œil au judas, silhouette, mot), pas de question ou de phrase qui met sur la piste (« QUI LAVE LE BOL ? », « NE RAMASSE JAMAIS CE PEIGNE », « N'OUVRE PAS »).
 - Elle montre seulement la situation de départ (ce qu'on voit dans les 5 premières secondes) + l'étiquette du format (« THREAD HORREUR » ou « LÉGENDE ») + le nom de l'histoire, 2 à 5 mots.
 - Même règle pour la légende TikTok et le titre YouTube : ne pas écrire la chute.
+
+## 13/12 : retour aux LÉGENDES en 2D
+- L'élève : le thread horreur « La soupe du 4e » n'a pas marché → on revient aux légendes du monde, en 2D (style 2), format « question + histoire ». Mettre « LÉGENDE » sur la miniature (demande du 12/12), sans spoiler.
+- Jamais faites : Baba Yaga, Nøkken, Tokoloshe. Proposées le 13/12 : Tokoloshe, la Dame blanche (France), Nøkken.
