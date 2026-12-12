@@ -66,8 +66,9 @@ export const Palier: React.FC<{
   readonly lampe?: number;
   readonly lumiereDedans?: boolean;
   readonly devant?: React.ReactNode;
+  readonly jour?: boolean;
   readonly children?: React.ReactNode;
-}> = ({ id, etage, porte = "#2c4a40", ouverte = 0, lampe = 1, lumiereDedans = false, devant, children }) => {
+}> = ({ id, etage, porte = "#2c4a40", ouverte = 0, lampe = 1, lumiereDedans = false, devant, jour = false, children }) => {
   const frame = useCurrentFrame();
   const gresille = lampe * (0.9 + Math.sin(frame * 0.9) * 0.04 + (frame % 47 < 2 ? -0.35 : 0));
   const marches = Array.from({ length: 9 }, (_, k) => k);
@@ -151,7 +152,7 @@ export const Palier: React.FC<{
       <path d="M170 1368 H452 M160 1388 H470" stroke="#52371f" strokeWidth={5} />
       {children}
       {/* la nuit par-dessus : seul le rond de l'applique reste éclairé */}
-      <rect x={-400} y={-200} width={1900} height={2400} fill={`url(#${id}-nuit)`} />
+      <rect x={-400} y={-200} width={1900} height={2400} fill={jour ? "#8fb0d8" : `url(#${id}-nuit)`} opacity={jour ? 0.1 : 1} />
       {/* l'applique */}
       <rect x={598} y={520} width={44} height={20} fill="#1a1410" />
       <path d="M580 540 H660 L640 610 H600 Z" fill="#ffe2a0" opacity={0.25 + gresille * 0.75} stroke="#1a1410" strokeWidth={5} />
@@ -160,6 +161,87 @@ export const Palier: React.FC<{
     </>
   );
 };
+
+export const COLETTE: Tenue = { peau: "#e8c7ab", haut: "#6a5a86", bas: "#3a3346", cheveux: "#e4e4ea", coiffe: "chignon", lunettes: true, chale: "#b9a6d6" };
+
+// Le salon de Madame Colette (souvenir, lumière chaude du soir). Elle est dans son fauteuil, sa canne à côté.
+export const Salon: React.FC<{ readonly id: string }> = ({ id }) => (
+  <>
+    <defs>
+      <radialGradient id={`${id}-abat`} cx="0.5" cy="0.5" r="0.5">
+        <stop offset="0" stopColor="#ffdf9a" stopOpacity="0.8" />
+        <stop offset="1" stopColor="#ffdf9a" stopOpacity="0" />
+      </radialGradient>
+    </defs>
+    <rect x={-400} y={-200} width={1900} height={SOL + 200} fill="#8a5f52" />
+    {Array.from({ length: 22 }, (_, k) => (
+      <path key={k} d={`M${-360 + k * 84} -200 V${SOL}`} stroke="#7d5448" strokeWidth={10} />
+    ))}
+    {/* fenêtre : le soir tombe */}
+    <rect x={90} y={560} width={300} height={400} fill="#2a2f52" stroke="#3b2619" strokeWidth={16} />
+    <path d="M240 560 V960 M90 760 H390" stroke="#3b2619" strokeWidth={10} />
+    <path d="M70 540 Q130 760 80 980 M410 540 Q350 760 400 980" stroke="#c9a67a" strokeWidth={40} strokeLinecap="round" fill="none" />
+    {/* cadre : une vieille photo */}
+    <rect x={520} y={600} width={150} height={190} fill="#e8dcc0" stroke="#3b2619" strokeWidth={12} />
+    <circle cx={595} cy={670} r={30} fill="#9a8a70" />
+    <path d="M550 770 Q595 700 640 770 Z" fill="#9a8a70" />
+    {/* lampadaire */}
+    <path d="M880 1340 V820" stroke="#3b2619" strokeWidth={12} />
+    <path d="M820 820 H940 L910 700 H850 Z" fill="#ffe2a0" stroke="#3b2619" strokeWidth={6} />
+    <circle cx={880} cy={800} r={420} fill={`url(#${id}-abat)`} />
+    <rect x={-400} y={SOL} width={1900} height={700} fill="#4a3228" />
+    <ellipse cx={540} cy={1440} rx={420} ry={70} fill="#7a3b3b" />
+    {/* fauteuil */}
+    <path d="M440 1340 V1010 Q440 960 500 960 H700 Q760 960 760 1010 V1340 Z" fill="#3f6a5a" stroke={C} strokeWidth={6} />
+    <rect x={410} y={1150} width={70} height={190} rx={24} fill="#4a7a68" stroke={C} strokeWidth={6} />
+    <rect x={720} y={1150} width={70} height={190} rx={24} fill="#4a7a68" stroke={C} strokeWidth={6} />
+    <Petit tenue={COLETTE} x={590} y={1338} echelle={1.05} assis />
+    {/* la canne */}
+    <path d="M830 1340 V1090 q0 -40 -36 -40" stroke="#5a3a22" strokeWidth={14} fill="none" strokeLinecap="round" />
+    <rect x={-400} y={-200} width={1900} height={2400} fill="#2a1408" opacity={0.28} />
+  </>
+);
+
+// Le hall de l'immeuble, le matin : boîtes aux lettres, calendrier des Postes, la porte vitrée.
+export const Hall: React.FC<{ readonly id: string; readonly entoure?: number }> = ({ id, entoure = 0 }) => (
+  <>
+    <rect x={-400} y={-200} width={1900} height={SOL + 200} fill="#b9b3a2" />
+    <rect x={-400} y={1010} width={1900} height={SOL - 1010} fill="#6f7f76" />
+    <rect x={-400} y={1000} width={1900} height={18} fill="#56635c" />
+    {/* porte vitrée, la rue dehors */}
+    <rect x={-60} y={520} width={300} height={SOL - 520} fill="#dfeaf2" stroke="#2a2f3a" strokeWidth={16} />
+    <path d="M90 520 V1340" stroke="#2a2f3a" strokeWidth={12} />
+    <path d="M-40 1180 H220" stroke="#b7c7d3" strokeWidth={60} />
+    {/* boîtes aux lettres */}
+    {Array.from({ length: 12 }, (_, k) => (
+      <g key={k} transform={`translate(${330 + (k % 4) * 96} ${640 + Math.floor(k / 4) * 86})`}>
+        <rect width={88} height={78} fill="#7a5a3a" stroke="#3b2619" strokeWidth={5} />
+        <rect x={14} y={14} width={60} height={10} fill="#1c1410" />
+        <rect x={20} y={40} width={48} height={22} fill={k === 9 ? "#fbf6e4" : "#e8dcc0"} />
+      </g>
+    ))}
+    {/* calendrier */}
+    <g transform="translate(800 600)">
+      <rect width={220} height={280} fill="#fbf6e4" stroke="#3b2619" strokeWidth={6} />
+      <rect width={220} height={60} fill="#c9463c" />
+      {Array.from({ length: 30 }, (_, k) => (
+        <text key={k} x={24 + (k % 6) * 34} y={104 + Math.floor(k / 6) * 38} fontSize={22} fontFamily="Georgia, serif" fontWeight={700} fill="#3b2619" textAnchor="middle">
+          {k + 1}
+        </text>
+      ))}
+      {/* le 2 barré, le 23 entouré */}
+      <path d="M46 84 L70 108 M70 84 L46 108" stroke="#14121a" strokeWidth={5} opacity={entoure} />
+      <circle cx={160} cy={211} r={20} fill="none" stroke="#c9463c" strokeWidth={6} opacity={entoure} />
+    </g>
+    <rect x={-400} y={SOL} width={1900} height={700} fill="#8d8778" />
+    {Array.from({ length: 6 }, (_, r) => (
+      <path key={r} d={`M-400 ${SOL + 50 + r * 80} H1500`} stroke="#77715f" strokeWidth={5} />
+    ))}
+    <rect x={-400} y={SOL} width={1900} height={10} fill="#56503f" />
+    <rect x={-400} y={-200} width={1900} height={2400} fill="#3a4a6a" opacity={0.16} />
+    <rect id={id} width={0} height={0} />
+  </>
+);
 
 // Aperçu du style, avant la voix (images fixes). n = 1, 2 ou 3.
 export const ApercuSoupe: React.FC<{ readonly n?: number }> = ({ n = 1 }) => (
