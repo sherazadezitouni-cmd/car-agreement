@@ -34,7 +34,7 @@ export const CouvertureSoupe: React.FC = () => (
       </defs>
       <rect x={0} y={0} width={1080} height={760} fill="url(#cv-voile)" />
       <g transform="translate(540 250)">
-        <rect x={-270} y={-52} width={540} height={104} rx={16} fill={NUIT.rouge} stroke="#04060f" strokeWidth={8} />
+        <rect x={-330} y={-56} width={660} height={112} rx={16} fill={NUIT.rouge} stroke="#04060f" strokeWidth={8} />
         <text x={0} y={22} textAnchor="middle" fontFamily={policeLegende} fontWeight={700} fontSize={64} letterSpacing={5} fill="#fffdf4">
           THREAD HORREUR
         </text>

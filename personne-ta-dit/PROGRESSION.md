@@ -99,3 +99,10 @@ Référence envoyée : vidéo Krampus (@alexs.stories, 3 min 08). Repris : date 
 - Livré : `atelier-3d/final/La Banshee.mp4` (65,3 s, sans musique) + miniature.
 - La Banshee est faite : ne plus la proposer. Restent dans la banque : Baba Yaga, Nøkken.
 - Piège : sur le chemin, le muret sud est à z = 2.0 ; une caméra basse à z > 1.7 se retrouve dans le mur (premier plan refait pour ça).
+
+## 12/12 : changement de cap — THREAD HORREUR en 2D
+- L'élève : les 3 dernières vidéos 3D ont fait un flop (la mieux : la Pontianak, « un bébé pleure »), « le graphisme c'est bof ». Décision de l'élève : on repasse en 2D (style 2) et on fait du « thread horreur » (histoire inventée, 1re personne) sur le même compte.
+- TOUJOURS ouvrir la skill `histoires-originales-tiktok-ia` avant de proposer une histoire (l'élève l'a demandé) : proposer plusieurs histoires au format de la skill (la phrase à deux moitiés, qui on aime, ce que le public sait, dernière réplique), elle choisit un numéro.
+- Thread n°1 : « La soupe du 4e » (choisie parmi 3 ; non retenues : « Le 3e étage », « Les deux garçons » ; rejetée : « Le babyphone », jugée nulle). Texte scripts/episodes/soupe.mjs, voix générée (975 caractères, 58 s), scènes src/episodes/soupe/ (composition « Soupe », 61 s), décor src/legendes/Immeuble.tsx (Palier, Salon, Hall, Bol, Ombre), bruitages public/sfx/horreur/ (faits avec ffmpeg), étiquette « THREAD HORREUR » en haut de la vidéo.
+- Livré : out/thread-soupe-du-4e.mp4 + couvertures/soupe-du-4e.png (« THREAD HORREUR · LA SOUPE DU 4E · QUI LAVE LE BOL ? »). Avis de l'élève en attente.
+- Cadrage : les sous-titres couvrent l'écran de 62 à 76 % ; placer le sol du palier vers 60 % (vue.y ≈ 1230 pour z 1,3).
