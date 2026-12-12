@@ -6,7 +6,7 @@ import { R5, Route } from "../../legendes/Route";
 // On montre seulement le départ : une voiture, la nuit, sur la route. Ni la femme, ni le virage, ni la fin.
 export const CouvertureDameBlanche: React.FC = () => (
   <AbsoluteFill style={{ background: "#050818" }}>
-    <svg width={1080} height={1920} viewBox="90 520 900 1600" style={{ position: "absolute" }}>
+    <svg width={1080} height={1920} viewBox="90 190 900 1600" style={{ position: "absolute" }}>
       <Route id="cdb" />
       <R5 id="cdba" x={470} e={1.2} roule={0} />
     </svg>

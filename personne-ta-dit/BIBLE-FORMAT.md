@@ -79,3 +79,4 @@ Chaque vidéo raconte une légende qui fait peur, d'un pays différent, à la de
 10. Teke Teke (Japon)
 11. La Pontianak (Malaisie / Indonésie)
 12. Le Tokoloshe (Afrique du Sud)
+13. La Dame blanche (France, Palavas 1981) — fait (2D)
