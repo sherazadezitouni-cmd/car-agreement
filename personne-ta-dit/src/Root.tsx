@@ -1,4 +1,5 @@
 import { Composition, Folder, Still } from "remotion";
+import { ApercuSoupe } from "./legendes/Immeuble";
 import { CouvertureAnkou } from "./episodes/ankou/Couverture";
 import { ShortAnkou, dureeAnkou } from "./episodes/ankou/Short";
 import { CouvertureAnkou2 } from "./episodes/ankou2/Couverture";
@@ -46,6 +47,7 @@ export const RemotionRoot: React.FC = () => {
         />
       </Folder>
       <Folder name="Formats">
+        <Still id="ApercuSoupe" component={ApercuSoupe} width={1080} height={1920} defaultProps={{ n: 1 }} />
         <Still id="DemoFront" component={DemoFront} width={1080} height={1920} />
         <Still id="DemoSerie" component={DemoSerie} width={1080} height={1920} />
         <Still id="DemoSerieFilm" component={DemoSerieFilm} width={1920} height={1080} />
