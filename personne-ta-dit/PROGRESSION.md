@@ -125,3 +125,4 @@ Référence envoyée : vidéo Krampus (@alexs.stories, 3 min 08). Repris : date 
 - Sous-titres comme dans cet épisode : courts, en MAJUSCULES, un mot en rouge (champ `affiche` avec *étoiles*), un plan ou une action par phrase.
 - Mon interprétation (à confirmer par l'élève) : « format » = la construction du texte + les sous-titres + l'image de cet épisode (moteur style 1 : src/legendes/Moteur.tsx, Gens.tsx, Champs.tsx).
 - Toujours : miniature sans spoiler, étiquette « LÉGENDE », faits vérifiés avec sources, voix après accord.
+- Précision de l'élève : la phrase d'ouverture peut commencer par le pays : « En [pays], il existe une légende… » (ou « Il existe une légende où… »). Les mots « il existe une légende » sont toujours dans la première phrase.
