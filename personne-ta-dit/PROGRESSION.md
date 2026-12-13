@@ -118,3 +118,10 @@ Référence envoyée : vidéo Krampus (@alexs.stories, 3 min 08). Repris : date 
 - Légende « La Dame blanche » (France, affaire de Palavas, 20 mai 1981) : choisie par l'élève (n°2). Texte + sources scripts/episodes/dameblanche.mjs, voix générée (1 058 caractères, 59 s), scènes src/episodes/dameblanche/ (composition « DameBlanche », 62 s), décors src/legendes/Route.tsx (Route, R5, Dame, Habitacle, Parebrise, Commissariat). Étiquette « LÉGENDE · FRANCE » en haut.
 - Livré : out/legende-dame-blanche.mp4 + couvertures/dame-blanche.png (sans spoiler : « LÉGENDE · LA DAME BLANCHE · FRANCE, 1981 », la voiture seule). Avis de l'élève en attente. La Dame blanche est faite : ne plus la proposer.
 - Outil de contrôle : une image par phrase (remotion still --scale=0.4 au milieu de chaque bloc, assemblées avec ffmpeg tile) avant le rendu complet.
+
+## 13/12 (suite) : FORMAT FIXE = celui de la Dame de midi (demande de l'élève, valable pour toutes les prochaines vidéos)
+- Chaque vidéo COMMENCE par la phrase « Il existe une légende où… » (toujours ces mots-là en premier).
+- Ensuite, la construction de l'épisode 3 (scripts/episodes/midi.mjs) : la règle + le nom de la créature (≈ 10 s) → récit à la 1re personne (« J'avais 14 ans… ») → ce que l'ancien avait dit (comment elle attaque, la seule chose qui la retient) → l'épreuve → la délivrance → l'épilogue qui glace. 70 à 80 s.
+- Sous-titres comme dans cet épisode : courts, en MAJUSCULES, un mot en rouge (champ `affiche` avec *étoiles*), un plan ou une action par phrase.
+- Mon interprétation (à confirmer par l'élève) : « format » = la construction du texte + les sous-titres + l'image de cet épisode (moteur style 1 : src/legendes/Moteur.tsx, Gens.tsx, Champs.tsx).
+- Toujours : miniature sans spoiler, étiquette « LÉGENDE », faits vérifiés avec sources, voix après accord.
