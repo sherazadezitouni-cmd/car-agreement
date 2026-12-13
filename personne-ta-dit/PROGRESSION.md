@@ -126,3 +126,9 @@ Référence envoyée : vidéo Krampus (@alexs.stories, 3 min 08). Repris : date 
 - Mon interprétation (à confirmer par l'élève) : « format » = la construction du texte + les sous-titres + l'image de cet épisode (moteur style 1 : src/legendes/Moteur.tsx, Gens.tsx, Champs.tsx).
 - Toujours : miniature sans spoiler, étiquette « LÉGENDE », faits vérifiés avec sources, voix après accord.
 - Précision de l'élève : la phrase d'ouverture peut commencer par le pays : « En [pays], il existe une légende… » (ou « Il existe une légende où… »). Les mots « il existe une légende » sont toujours dans la première phrase.
+
+## 13/12 (suite) : légende « Le Tokoloshe » (Afrique du Sud) — premier épisode au format fixe
+- Choisie par l'élève (n°1). Ouverture : « En Afrique du Sud, il existe une légende qui interdit de dormir près du sol. »
+- Texte + sources : scripts/episodes/tokoloshe.mjs (1 189 caractères, voix 71 s, vidéo 75 s). Vérifié : petit esprit mauvais, lits surélevés sur des briques car il ne sait pas grimper. Inventé : la fille, la grand-mère, la voix imitée, la brique retirée.
+- Scènes : src/episodes/tokoloshe/ (composition « Tokoloshe »), décors src/legendes/Chambre.tsx (Chambre, Lit, Pile, Brique, Tok, Yeux, Main, Dehors, looks FILLE et MAMIE). Moteur style 1 (comme la Dame de midi).
+- Livré : out/legende-tokoloshe.mp4 + couvertures/tokoloshe.png (sans spoiler : « LÉGENDE · LE TOKOLOSHE · AFRIQUE DU SUD », la fille dans le lit sur briques, pas de créature). Le Tokoloshe est fait : ne plus le proposer. Restent jamais faites : Baba Yaga, Nøkken.
