@@ -15,6 +15,12 @@ import { CouvertureChat } from "./episodes/chat/Couverture";
 import { ShortChat, dureeChat } from "./episodes/chat/Short";
 import { ShortKelpie, dureeKelpie } from "./episodes/kelpie/Short";
 import { ShortKevin } from "./episodes/kevin/Short";
+import { CouvertureKuchisake } from "./episodes/kuchisake/Couverture";
+import { ShortKuchisake, dureeKuchisake } from "./episodes/kuchisake/Short";
+import { CouvertureAswang } from "./episodes/aswang/Couverture";
+import { ShortAswang, dureeAswang } from "./episodes/aswang/Short";
+import { CouvertureNokken } from "./episodes/nokken/Couverture";
+import { ShortNokken, dureeNokken } from "./episodes/nokken/Short";
 import { CouvertureTokoloshe } from "./episodes/tokoloshe/Couverture";
 import { ShortTokoloshe, dureeTokoloshe } from "./episodes/tokoloshe/Short";
 import { CouvertureMidi } from "./episodes/midi/Couverture";
@@ -72,6 +78,12 @@ export const RemotionRoot: React.FC = () => {
         <Composition id="CouvertureKelpie" component={CouvertureKelpie} durationInFrames={60} fps={30} width={1080} height={1920} />
         <Composition id="Kelpie" component={ShortKelpie} durationInFrames={dureeKelpie(30)} fps={30} width={1080} height={1920} />
         <Composition id="CouvertureKandicha" component={CouvertureKandicha} durationInFrames={60} fps={30} width={1080} height={1920} />
+        <Still id="CouvertureKuchisake" component={CouvertureKuchisake} width={1080} height={1920} />
+        <Composition id="Kuchisake" component={ShortKuchisake} durationInFrames={dureeKuchisake(30)} fps={30} width={1080} height={1920} />
+        <Still id="CouvertureAswang" component={CouvertureAswang} width={1080} height={1920} />
+        <Composition id="Aswang" component={ShortAswang} durationInFrames={dureeAswang(30)} fps={30} width={1080} height={1920} />
+        <Still id="CouvertureNokken" component={CouvertureNokken} width={1080} height={1920} />
+        <Composition id="Nokken" component={ShortNokken} durationInFrames={dureeNokken(30)} fps={30} width={1080} height={1920} />
         <Still id="CouvertureTokoloshe" component={CouvertureTokoloshe} width={1080} height={1920} />
         <Composition id="Tokoloshe" component={ShortTokoloshe} durationInFrames={dureeTokoloshe(30)} fps={30} width={1080} height={1920} />
         <Still id="CouvertureMidi" component={CouvertureMidi} width={1080} height={1920} />

@@ -75,8 +75,11 @@ Chaque vidéo raconte une légende qui fait peur, d'un pays différent, à la de
 6. La Banshee (Irlande) — épisode 10 (3D, fait)
 7. Le Wendigo (Canada, peuples algonquiens) — épisode 6 (3D)
 8. Baba Yaga (Russie)
-9. Le Nøkken (Norvège)
+9. Le Nøkken (Norvège) — fait (2D, format Dame de midi)
 10. Teke Teke (Japon)
 11. La Pontianak (Malaisie / Indonésie)
 12. Le Tokoloshe (Afrique du Sud) — fait (2D, format Dame de midi)
 13. La Dame blanche (France, Palavas 1981) — fait (2D)
+14. Kuchisake-onna (Japon, 1979) — fait (2D, format Dame de midi)
+15. L'Aswang (Philippines) — fait (2D, format Dame de midi)
+16. Le Chat de Noël (Islande) — fait

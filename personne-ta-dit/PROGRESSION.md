@@ -132,3 +132,14 @@ Référence envoyée : vidéo Krampus (@alexs.stories, 3 min 08). Repris : date 
 - Texte + sources : scripts/episodes/tokoloshe.mjs (1 189 caractères, voix 71 s, vidéo 75 s). Vérifié : petit esprit mauvais, lits surélevés sur des briques car il ne sait pas grimper. Inventé : la fille, la grand-mère, la voix imitée, la brique retirée.
 - Scènes : src/episodes/tokoloshe/ (composition « Tokoloshe »), décors src/legendes/Chambre.tsx (Chambre, Lit, Pile, Brique, Tok, Yeux, Main, Dehors, looks FILLE et MAMIE). Moteur style 1 (comme la Dame de midi).
 - Livré : out/legende-tokoloshe.mp4 + couvertures/tokoloshe.png (sans spoiler : « LÉGENDE · LE TOKOLOSHE · AFRIQUE DU SUD », la fille dans le lit sur briques, pas de créature). Le Tokoloshe est fait : ne plus le proposer. Restent jamais faites : Baba Yaga, Nøkken.
+
+## 13/12 (suite) : YouTube
+- L'élève a des légendes pas encore sur YouTube. Chaîne @lheuredeslegendes reliée via Composio (compte « youtube_cade-widish »), mais l'API YouTube a répondu « quota dépassé » (quota partagé de l'outil). Repli : vidéos SANS musique + fiche YOUTUBE-BROUILLONS.md (titres, descriptions sans spoiler) envoyées ; l'élève les met elle-même en brouillon. Elle ajoute sa musique elle-même (ne pas ajouter de musique).
+- Musique d'horreur originale possible : scripts/musique_horreur.py (wav régénérables, non versionnés).
+
+## 22-23/12 : trois légendes 2D au format fixe (demande « 3 légendes qui font peur en 2D »)
+- Le skill histoires-originales-tiktok-ia n'était plus disponible dans la session : textes écrits dans le format habituel.
+- Kuchisake-onna (Japon, 1979) : scripts/episodes/kuchisake.mjs, décors src/legendes/Japon.tsx (Rue, Masquee, Cartable, Bonbon, Ecole, Casiers, Maison), composition « Kuchisake », out/legende-kuchisake-onna.mp4 (70 s), couvertures/kuchisake-onna.png.
+- L'Aswang (Philippines) : scripts/episodes/aswang.mjs, décors src/legendes/Philippines.tsx (Interieur, Dehors, Couchee, Fil, Sel, BolSel, Ail, Oiseau), composition « Aswang », out/legende-aswang.mp4, couvertures/aswang.png.
+- Le Nøkken (Norvège) : scripts/episodes/nokken.mjs, décors src/legendes/Norvege.tsx (Lac, Cheval, Notes, EauDevant), composition « Nokken », out/legende-nokken.mp4, couvertures/nokken.png.
+- Les trois sont faites : ne plus les proposer. Reste jamais faite dans la banque : Baba Yaga.
